@@ -1,461 +1,389 @@
 {
-  "generated_at": "2026-12-01T08:19:23.898Z",
+  "generated_at": "2026-12-02T09:53:08.383Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "hn_url": "https://news.ycombinator.com/item?id=50704595",
-      "points": 151,
-      "comments": 65,
-      "created_ts": 1796066294,
-      "author": "devicedaw"
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50713581",
+      "points": 208,
+      "comments": 96,
+      "created_ts": 1796124590,
+      "author": "rane"
     },
     {
-      "title": "Show HN: Web app to practice piano from a MIDI file",
-      "url": "https://piano.alexitc.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50699112",
-      "points": 43,
-      "comments": 17,
-      "created_ts": 1796042963,
-      "author": "AlexITC"
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "hn_url": "https://news.ycombinator.com/item?id=50715415",
+      "points": 60,
+      "comments": 35,
+      "created_ts": 1796135092,
+      "author": "santiago-pl"
     },
     {
-      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
-      "url": "https://symphony.stavros.io",
-      "hn_url": "https://news.ycombinator.com/item?id=50699367",
-      "points": 42,
-      "comments": 15,
-      "created_ts": 1796044379,
-      "author": "stavros"
-    },
-    {
-      "title": "Show HN: ZAR – A new archive format with history, deduplication, encryption",
-      "url": "https://github.com/brmmm3/zar-rs",
-      "hn_url": "https://news.ycombinator.com/item?id=50701857",
-      "points": 34,
-      "comments": 16,
-      "created_ts": 1796055792,
-      "author": "brmmm3"
-    },
-    {
-      "title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
-      "url": "https://github.com/satviksinha/dictate",
-      "hn_url": "https://news.ycombinator.com/item?id=50701582",
-      "points": 30,
-      "comments": 13,
-      "created_ts": 1796054670,
-      "author": "satviksinha2002"
-    },
-    {
-      "title": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
-      "url": "https://gh-stats.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50699285",
-      "points": 25,
-      "comments": 8,
-      "created_ts": 1796043936,
-      "author": "s_manor"
-    },
-    {
-      "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
-      "url": "https://books.opendb.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=50699148",
-      "points": 19,
-      "comments": 6,
-      "created_ts": 1796043192,
-      "author": "xh2012"
-    },
-    {
-      "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
-      "url": "https://localbakery.co",
-      "hn_url": "https://news.ycombinator.com/item?id=50701055",
-      "points": 17,
-      "comments": 3,
-      "created_ts": 1796052636,
-      "author": "zztopisgreat"
-    },
-    {
-      "title": "Show HN: Infino – BM25, vector and SQL search where the index is a Parquet file",
-      "url": "https://github.com/infino-ai/infino",
-      "hn_url": "https://news.ycombinator.com/item?id=50699579",
+      "title": "Show HN: Age of Empires II HD decompiled to C++, playable in the browser",
+      "url": "https://shellbear.me/aoe2/",
+      "hn_url": "https://news.ycombinator.com/item?id=50713008",
       "points": 14,
-      "comments": 0,
-      "created_ts": 1796045622,
-      "author": "tatvamasi"
+      "comments": 15,
+      "created_ts": 1796119971,
+      "author": "shellbear"
     },
     {
-      "title": "Show HN: Comentr – community+forum based discussions and deeply nested comments",
-      "url": "https://www.comentr.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50709791",
-      "points": 11,
-      "comments": 4,
-      "created_ts": 1796090378,
-      "author": "hoodied"
-    },
-    {
-      "title": "Show HN: Factorio but with Unreliable Components",
-      "url": "https://think-twice.me/public/rely/",
-      "hn_url": "https://news.ycombinator.com/item?id=50700168",
-      "points": 11,
-      "comments": 2,
-      "created_ts": 1796048200,
-      "author": "zug_zug"
+      "title": "Show HN: Type anything, knit a real sweater",
+      "url": "https://artspark.ai/knit",
+      "hn_url": "https://news.ycombinator.com/item?id=50718669",
+      "points": 12,
+      "comments": 3,
+      "created_ts": 1796148626,
+      "author": "hanibash"
     }
   ],
   "hn_front": [
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "hn_url": "https://news.ycombinator.com/item?id=50698903",
-      "points": 871,
-      "comments": 431,
-      "created_ts": 1796041487,
-      "author": "rreyes1979"
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50722317",
+      "points": 1819,
+      "comments": 678,
+      "created_ts": 1796166252,
+      "author": "United857"
     },
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "hn_url": "https://news.ycombinator.com/item?id=50707834",
-      "points": 588,
-      "comments": 307,
-      "created_ts": 1796079332,
-      "author": "nwcs"
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn_url": "https://news.ycombinator.com/item?id=50718402",
+      "points": 1469,
+      "comments": 594,
+      "created_ts": 1796147550,
+      "author": "mtw14"
     },
     {
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "hn_url": "https://news.ycombinator.com/item?id=50699609",
-      "points": 481,
-      "comments": 950,
-      "created_ts": 1796045752,
-      "author": "denysvitali"
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "hn_url": "https://news.ycombinator.com/item?id=50716305",
+      "points": 610,
+      "comments": 321,
+      "created_ts": 1796139469,
+      "author": "_delirium"
     },
     {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "hn_url": "https://news.ycombinator.com/item?id=50705136",
-      "points": 426,
-      "comments": 162,
-      "created_ts": 1796068081,
-      "author": "Vxtzq"
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50717444",
+      "points": 592,
+      "comments": 137,
+      "created_ts": 1796144120,
+      "author": "burntsushi"
     },
     {
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "hn_url": "https://news.ycombinator.com/item?id=50707866",
-      "points": 387,
-      "comments": 251,
-      "created_ts": 1796079506,
-      "author": "kartik147"
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "hn_url": "https://news.ycombinator.com/item?id=50717029",
+      "points": 402,
+      "comments": 174,
+      "created_ts": 1796142479,
+      "author": "danvdb"
     },
     {
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "hn_url": "https://news.ycombinator.com/item?id=50699391",
-      "points": 367,
-      "comments": 45,
-      "created_ts": 1796044532,
-      "author": "josefinaspidlen"
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "hn_url": "https://news.ycombinator.com/item?id=50715275",
+      "points": 365,
+      "comments": 188,
+      "created_ts": 1796134439,
+      "author": "montenegrohugo"
     },
     {
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "hn_url": "https://news.ycombinator.com/item?id=50702171",
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "hn_url": "https://news.ycombinator.com/item?id=50719485",
+      "points": 321,
+      "comments": 141,
+      "created_ts": 1796152057,
+      "author": "pfraze"
+    },
+    {
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "hn_url": "https://news.ycombinator.com/item?id=50720734",
       "points": 266,
-      "comments": 45,
-      "created_ts": 1796057117,
-      "author": "mariuz"
+      "comments": 94,
+      "created_ts": 1796157585,
+      "author": "gmays"
     },
     {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "hn_url": "https://news.ycombinator.com/item?id=50707904",
-      "points": 247,
-      "comments": 122,
-      "created_ts": 1796079642,
-      "author": "Skrillor"
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "hn_url": "https://news.ycombinator.com/item?id=50723511",
+      "points": 262,
+      "comments": 191,
+      "created_ts": 1796172741,
+      "author": "infosecau"
     },
     {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "url": "https://usb2shell.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50706614",
-      "points": 245,
-      "comments": 104,
-      "created_ts": 1796073964,
-      "author": "matanyall"
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "hn_url": "https://news.ycombinator.com/item?id=50717614",
+      "points": 244,
+      "comments": 71,
+      "created_ts": 1796144787,
+      "author": "carlesonielfa"
     },
     {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "hn_url": "https://news.ycombinator.com/item?id=50704063",
-      "points": 229,
-      "comments": 352,
-      "created_ts": 1796064546,
-      "author": "j4mie"
-    },
-    {
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "hn_url": "https://news.ycombinator.com/item?id=50703563",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "hn_url": "https://news.ycombinator.com/item?id=50724017",
       "points": 214,
-      "comments": 178,
-      "created_ts": 1796062305,
-      "author": "ersinesen"
+      "comments": 116,
+      "created_ts": 1796176571,
+      "author": "gmays"
     },
     {
-      "title": "Writing a paper is no longer a signal",
-      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-      "hn_url": "https://news.ycombinator.com/item?id=50706635",
-      "points": 211,
-      "comments": 189,
-      "created_ts": 1796074033,
-      "author": "zdw"
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "hn_url": "https://news.ycombinator.com/item?id=50718594",
+      "points": 196,
+      "comments": 134,
+      "created_ts": 1796148355,
+      "author": "ivell"
     },
     {
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "url": "https://adventofpuzzles.io/",
-      "hn_url": "https://news.ycombinator.com/item?id=50708657",
-      "points": 200,
-      "comments": 52,
-      "created_ts": 1796083271,
-      "author": "ruslan5t"
-    },
-    {
-      "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
-      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-      "hn_url": "https://news.ycombinator.com/item?id=50704184",
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50724381",
       "points": 174,
-      "comments": 130,
-      "created_ts": 1796064997,
-      "author": "mfrw"
-    },
-    {
-      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "hn_url": "https://news.ycombinator.com/item?id=50701430",
-      "points": 156,
-      "comments": 65,
-      "created_ts": 1796053925,
-      "author": "lumpa"
-    },
-    {
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "hn_url": "https://news.ycombinator.com/item?id=50704595",
-      "points": 151,
-      "comments": 65,
-      "created_ts": 1796066294,
-      "author": "devicedaw"
-    },
-    {
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "url": "https://bel.belfortlabs.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50707490",
-      "points": 150,
       "comments": 55,
-      "created_ts": 1796077639,
-      "author": "solyin"
+      "created_ts": 1796179806,
+      "author": "hn-aarvin"
     },
     {
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-      "hn_url": "https://news.ycombinator.com/item?id=50709211",
-      "points": 136,
-      "comments": 82,
-      "created_ts": 1796086251,
-      "author": "illidan1000"
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "hn_url": "https://news.ycombinator.com/item?id=50724245",
+      "points": 158,
+      "comments": 14,
+      "created_ts": 1796178649,
+      "author": "jacquesm"
     },
     {
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "hn_url": "https://news.ycombinator.com/item?id=50710269",
-      "points": 117,
-      "comments": 28,
-      "created_ts": 1796094538,
-      "author": "reddmachine"
+      "title": "TinyGo 0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50724771",
+      "points": 153,
+      "comments": 14,
+      "created_ts": 1796183399,
+      "author": "iaaan"
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "hn_url": "https://news.ycombinator.com/item?id=50721160",
+      "points": 124,
+      "comments": 18,
+      "created_ts": 1796160001,
+      "author": "cobychapple"
+    },
+    {
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "hn_url": "https://news.ycombinator.com/item?id=50721097",
+      "points": 119,
+      "comments": 42,
+      "created_ts": 1796159661,
+      "author": "danso"
+    },
+    {
+      "title": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "hn_url": "https://news.ycombinator.com/item?id=50723105",
+      "points": 118,
+      "comments": 42,
+      "created_ts": 1796170109,
+      "author": "8organicbits"
     }
   ],
   "ph_today": [
     {
-      "title": "Xiaomi-Lens-0",
-      "url": "https://www.producthunt.com/products/xiaomi-lens-0",
+      "title": "Buildrship",
+      "url": "https://www.producthunt.com/products/buildrship",
       "tagline": "",
-      "pub_date": "2026-11-30T05:23:32-08:00"
+      "pub_date": "2026-11-14T06:16:45-08:00"
     },
     {
-      "title": "Excellent",
-      "url": "https://www.producthunt.com/products/excellent-for-mac",
+      "title": "Phanera",
+      "url": "https://www.producthunt.com/products/phanera",
       "tagline": "",
-      "pub_date": "2026-11-23T19:54:22-08:00"
+      "pub_date": "2026-12-01T08:29:29-08:00"
     },
     {
-      "title": "Raybeam",
-      "url": "https://www.producthunt.com/products/raybeam",
+      "title": "Friday",
+      "url": "https://www.producthunt.com/products/friday-work",
       "tagline": "",
-      "pub_date": "2026-11-30T08:40:46-08:00"
+      "pub_date": "2026-12-01T17:25:36-08:00"
     },
     {
-      "title": "Mistral Clipstral",
-      "url": "https://www.producthunt.com/products/mistral-7b",
+      "title": "Ritemark",
+      "url": "https://www.producthunt.com/products/ritemark",
       "tagline": "",
-      "pub_date": "2026-11-30T06:13:10-08:00"
+      "pub_date": "2026-12-01T11:00:03-08:00"
     },
     {
-      "title": "Dear Santa",
-      "url": "https://www.producthunt.com/products/dear-santa-2",
+      "title": "Rebound",
+      "url": "https://www.producthunt.com/products/rebound-3",
       "tagline": "",
-      "pub_date": "2026-11-20T10:33:20-08:00"
+      "pub_date": "2026-12-01T05:42:02-08:00"
     },
     {
-      "title": "RecPix",
-      "url": "https://www.producthunt.com/products/recpix",
+      "title": "GWork",
+      "url": "https://www.producthunt.com/products/gptbots-ai",
       "tagline": "",
-      "pub_date": "2026-11-24T20:00:48-08:00"
+      "pub_date": "2026-11-27T01:45:53-08:00"
     },
     {
-      "title": "Wrap",
-      "url": "https://www.producthunt.com/products/wrap-for-mac",
+      "title": "Software Factory Security",
+      "url": "https://www.producthunt.com/products/permit-io",
       "tagline": "",
-      "pub_date": "2026-11-30T05:27:10-08:00"
+      "pub_date": "2026-11-30T13:17:08-08:00"
     },
     {
-      "title": "Reckon",
-      "url": "https://www.producthunt.com/products/reckon-2",
+      "title": "Wellows 2.0",
+      "url": "https://www.producthunt.com/products/wellows-3",
       "tagline": "",
-      "pub_date": "2026-11-30T06:30:52-08:00"
+      "pub_date": "2026-11-27T04:08:36-08:00"
     },
     {
-      "title": "Tally",
-      "url": "https://www.producthunt.com/products/tally-15",
+      "title": "readywhen",
+      "url": "https://www.producthunt.com/products/readywhen",
       "tagline": "",
-      "pub_date": "2026-11-30T12:58:52-08:00"
+      "pub_date": "2026-11-25T05:56:27-08:00"
     },
     {
-      "title": "Bare Page",
-      "url": "https://www.producthunt.com/products/bare-page",
+      "title": "Offreel",
+      "url": "https://www.producthunt.com/products/offreel",
       "tagline": "",
-      "pub_date": "2026-11-30T13:45:37-08:00"
+      "pub_date": "2026-12-01T12:46:37-08:00"
     },
     {
-      "title": "Obvious",
-      "url": "https://www.producthunt.com/products/obvious",
+      "title": "Atelier by Drippy",
+      "url": "https://www.producthunt.com/products/drippy-beta",
       "tagline": "",
-      "pub_date": "2026-11-26T07:16:52-08:00"
+      "pub_date": "2026-11-27T04:33:05-08:00"
     },
     {
-      "title": "Hexby.ai",
-      "url": "https://www.producthunt.com/products/hexby-ai",
+      "title": "REA Cloud",
+      "url": "https://www.producthunt.com/products/rea-cloud",
       "tagline": "",
-      "pub_date": "2026-11-24T21:40:03-08:00"
+      "pub_date": "2026-12-01T14:32:14-08:00"
     },
     {
-      "title": "TrueDraft CAD",
-      "url": "https://www.producthunt.com/products/truedraft-cad",
+      "title": "Landbase",
+      "url": "https://www.producthunt.com/products/landbase",
       "tagline": "",
-      "pub_date": "2026-11-29T06:30:34-08:00"
+      "pub_date": "2026-11-18T11:25:37-08:00"
     },
     {
-      "title": "Gander",
-      "url": "https://www.producthunt.com/products/gander",
+      "title": "Thrivea",
+      "url": "https://www.producthunt.com/products/thrivea",
       "tagline": "",
-      "pub_date": "2026-10-13T06:48:58-07:00"
+      "pub_date": "2026-11-20T09:53:34-08:00"
     },
     {
-      "title": "ViNote",
-      "url": "https://www.producthunt.com/products/vinote",
+      "title": "Snuggly",
+      "url": "https://www.producthunt.com/products/snuggly",
       "tagline": "",
-      "pub_date": "2026-11-30T16:17:22-08:00"
+      "pub_date": "2026-12-01T16:09:33-08:00"
     },
     {
-      "title": "Besydr",
-      "url": "https://www.producthunt.com/products/besydr",
+      "title": "HobCrew",
+      "url": "https://www.producthunt.com/products/hobcrew",
       "tagline": "",
-      "pub_date": "2026-11-30T17:59:56-08:00"
+      "pub_date": "2026-12-01T11:09:38-08:00"
     },
     {
-      "title": "Tably",
-      "url": "https://www.producthunt.com/products/tably-5",
+      "title": "Localhero.ai",
+      "url": "https://www.producthunt.com/products/localhero-ai",
       "tagline": "",
-      "pub_date": "2026-11-30T11:38:17-08:00"
+      "pub_date": "2026-11-23T14:12:21-08:00"
     },
     {
-      "title": "Inba",
-      "url": "https://www.producthunt.com/products/inba",
+      "title": "Atelier Social MCP",
+      "url": "https://www.producthunt.com/products/atelier-social-mcp",
       "tagline": "",
-      "pub_date": "2026-11-30T14:58:20-08:00"
+      "pub_date": "2026-12-01T15:03:56-08:00"
     },
     {
-      "title": "AWS Quick Docs, Sheets &amp; Slides",
-      "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+      "title": "Amazon Ergo",
+      "url": "https://www.producthunt.com/products/amazon-ergo",
       "tagline": "",
-      "pub_date": "2026-11-30T19:08:02-08:00"
+      "pub_date": "2026-12-01T17:51:30-08:00"
     },
     {
-      "title": "VideoGen ChatGPT Plugin",
-      "url": "https://www.producthunt.com/products/videogen",
+      "title": "Keynod",
+      "url": "https://www.producthunt.com/products/keynod",
       "tagline": "",
-      "pub_date": "2026-11-25T13:03:59-08:00"
+      "pub_date": "2026-11-23T03:40:53-08:00"
     },
     {
-      "title": "keypaste",
-      "url": "https://www.producthunt.com/products/keypaste-2",
+      "title": "MacRelay",
+      "url": "https://www.producthunt.com/products/macrelay",
       "tagline": "",
-      "pub_date": "2026-11-19T08:50:26-08:00"
+      "pub_date": "2026-12-01T06:36:56-08:00"
     },
     {
-      "title": "Aulopolis 2.0",
-      "url": "https://www.producthunt.com/products/aulopolis-slides",
+      "title": "Keyclash",
+      "url": "https://www.producthunt.com/products/keyclash-2",
       "tagline": "",
-      "pub_date": "2026-11-30T17:42:33-08:00"
+      "pub_date": "2026-11-21T14:00:26-08:00"
     },
     {
-      "title": "RELAI Agent Eval Loop",
-      "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "title": "jager.social",
+      "url": "https://www.producthunt.com/products/jager-social",
       "tagline": "",
-      "pub_date": "2026-11-20T12:24:14-08:00"
+      "pub_date": "2026-11-29T04:59:03-08:00"
     },
     {
-      "title": "Hope You Come",
-      "url": "https://www.producthunt.com/products/hope-you-come",
+      "title": "Tailwing",
+      "url": "https://www.producthunt.com/products/tailwing",
       "tagline": "",
-      "pub_date": "2026-11-19T16:41:34-08:00"
+      "pub_date": "2026-11-30T18:26:01-08:00"
     },
     {
-      "title": "QuickVOC",
-      "url": "https://www.producthunt.com/products/quickvoc",
+      "title": "Cloud for prod",
+      "url": "https://www.producthunt.com/products/better-stack",
       "tagline": "",
-      "pub_date": "2026-11-25T18:15:58-08:00"
+      "pub_date": "2026-12-01T05:47:32-08:00"
     },
     {
-      "title": "PeTal Memory",
-      "url": "https://www.producthunt.com/products/petal-memory",
+      "title": "Tethered",
+      "url": "https://www.producthunt.com/products/tethered",
       "tagline": "",
-      "pub_date": "2026-11-27T02:29:07-08:00"
+      "pub_date": "2026-10-29T12:16:19-07:00"
     },
     {
-      "title": "returnmd",
-      "url": "https://www.producthunt.com/products/returnmd",
+      "title": "Squire",
+      "url": "https://www.producthunt.com/products/squire-7",
       "tagline": "",
-      "pub_date": "2026-11-19T03:55:55-08:00"
+      "pub_date": "2026-12-01T11:40:40-08:00"
     },
     {
-      "title": "Upgaze",
-      "url": "https://www.producthunt.com/products/upgaze",
+      "title": "withvibe",
+      "url": "https://www.producthunt.com/products/withvibe",
       "tagline": "",
-      "pub_date": "2026-11-30T11:54:23-08:00"
+      "pub_date": "2026-11-27T09:21:32-08:00"
     },
     {
-      "title": "KCAP Desktop App",
-      "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
+      "title": "HRun",
+      "url": "https://www.producthunt.com/products/hrun",
       "tagline": "",
-      "pub_date": "2026-11-23T08:56:27-08:00"
+      "pub_date": "2026-12-01T07:28:36-08:00"
     },
     {
-      "title": "Human+",
-      "url": "https://www.producthunt.com/products/human-6",
+      "title": "Wafflenote",
+      "url": "https://www.producthunt.com/products/wafflenote",
       "tagline": "",
-      "pub_date": "2026-11-17T03:58:27-08:00"
+      "pub_date": "2026-12-01T20:23:44-08:00"
     }
   ]
 }

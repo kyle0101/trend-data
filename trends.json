@@ -1,407 +1,416 @@
 {
-  "generated_at": "2026-12-03T14:15:34.235Z",
+  "generated_at": "2026-12-04T09:25:47.642Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "url": "https://guitarist.tools",
-      "hn_url": "https://news.ycombinator.com/item?id=50735795",
-      "points": 161,
-      "comments": 47,
-      "created_ts": 1796244038,
-      "author": "mgechev"
-    },
-    {
-      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-      "url": "https://pryzmera.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50730306",
-      "points": 155,
-      "comments": 59,
-      "created_ts": 1796225235,
-      "author": "RedMindZ"
-    },
-    {
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "hn_url": "https://news.ycombinator.com/item?id=50742379",
-      "points": 129,
-      "comments": 39,
-      "created_ts": 1796285271,
-      "author": "nonadhocproblem"
-    },
-    {
-      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-      "hn_url": "https://news.ycombinator.com/item?id=50730725",
-      "points": 99,
-      "comments": 19,
-      "created_ts": 1796226679,
-      "author": "praveenperera"
-    },
-    {
-      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-      "url": "https://github.com/dellarb/registreasy",
-      "hn_url": "https://news.ycombinator.com/item?id=50740889",
-      "points": 42,
-      "comments": 22,
-      "created_ts": 1796273614,
-      "author": "dellarb"
-    },
-    {
-      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
-      "url": "https://scene.p10node.org/en",
-      "hn_url": "https://news.ycombinator.com/item?id=50734761",
-      "points": 36,
-      "comments": 0,
-      "created_ts": 1796240606,
-      "author": "pierreneter"
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "hn_url": "https://news.ycombinator.com/item?id=50746009",
+      "points": 137,
+      "comments": 52,
+      "created_ts": 1796307312,
+      "author": "zener79"
     },
     {
       "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
       "url": "https://github.com/hyscaler/HyScribe",
       "hn_url": "https://news.ycombinator.com/item?id=50744619",
-      "points": 33,
-      "comments": 25,
+      "points": 92,
+      "comments": 76,
       "created_ts": 1796300880,
       "author": "Sid_Lmao"
     },
     {
-      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
-      "url": "https://pumpup.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50733032",
-      "points": 19,
-      "comments": 17,
-      "created_ts": 1796235160,
-      "author": "pea"
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50749041",
+      "points": 41,
+      "comments": 13,
+      "created_ts": 1796318140,
+      "author": "ssalbdivad"
     },
     {
-      "title": "Show HN: Sovrain, single sign on where each company is one file",
-      "url": "https://www.sovrain.app",
-      "hn_url": "https://news.ycombinator.com/item?id=50729419",
-      "points": 14,
-      "comments": 0,
-      "created_ts": 1796221560,
-      "author": "kpbogdan"
+      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+      "url": "https://github.com/parterburn/even-more-gestures",
+      "hn_url": "https://news.ycombinator.com/item?id=50747906",
+      "points": 21,
+      "comments": 4,
+      "created_ts": 1796314058,
+      "author": "parterburn"
+    },
+    {
+      "title": "Show HN: Fuck it – how I surrendered my privacy to agents",
+      "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+      "hn_url": "https://news.ycombinator.com/item?id=50746660",
+      "points": 19,
+      "comments": 7,
+      "created_ts": 1796309793,
+      "author": "frabjoused"
     }
   ],
   "hn_front": [
     {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "hn_url": "https://news.ycombinator.com/item?id=50730738",
-      "points": 2457,
-      "comments": 1195,
-      "created_ts": 1796226747,
-      "author": "intunderflow"
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "hn_url": "https://news.ycombinator.com/item?id=50749376",
+      "points": 890,
+      "comments": 229,
+      "created_ts": 1796319171,
+      "author": "magru"
     },
     {
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "hn_url": "https://news.ycombinator.com/item?id=50734452",
-      "points": 1021,
-      "comments": 291,
-      "created_ts": 1796239481,
-      "author": "jvdheyden"
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50736464",
-      "points": 898,
-      "comments": 202,
-      "created_ts": 1796246760,
-      "author": "cpach"
-    },
-    {
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "hn_url": "https://news.ycombinator.com/item?id=50732864",
-      "points": 566,
-      "comments": 476,
-      "created_ts": 1796234441,
-      "author": "vishnugupta"
-    },
-    {
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "hn_url": "https://news.ycombinator.com/item?id=50730556",
-      "points": 511,
-      "comments": 1470,
-      "created_ts": 1796226111,
-      "author": "jonbaer"
-    },
-    {
-      "title": "Stop It. Just Stop It",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-      "hn_url": "https://news.ycombinator.com/item?id=50744748",
-      "points": 427,
-      "comments": 177,
-      "created_ts": 1796301615,
-      "author": "surprisetalk"
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "hn_url": "https://news.ycombinator.com/item?id=50740554",
-      "points": 413,
-      "comments": 383,
-      "created_ts": 1796270280,
-      "author": "thomasm6m6"
-    },
-    {
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
-      "hn_url": "https://news.ycombinator.com/item?id=50742477",
-      "points": 342,
-      "comments": 242,
-      "created_ts": 1796285918,
-      "author": "tastyface"
-    },
-    {
-      "title": "Laravel Go",
-      "url": "https://github.com/laravel/go",
-      "hn_url": "https://news.ycombinator.com/item?id=50733083",
-      "points": 270,
-      "comments": 194,
-      "created_ts": 1796235371,
-      "author": "adrianthedev"
-    },
-    {
-      "title": "After a year of tinkering, my factory is finally running smoothly",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "hn_url": "https://news.ycombinator.com/item?id=50736864",
-      "points": 268,
-      "comments": 332,
-      "created_ts": 1796248363,
-      "author": "flimp"
-    },
-    {
-      "title": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "hn_url": "https://news.ycombinator.com/item?id=50733624",
-      "points": 264,
-      "comments": 62,
-      "created_ts": 1796236941,
-      "author": "Retro_Dev"
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "hn_url": "https://news.ycombinator.com/item?id=50749139",
+      "points": 861,
+      "comments": 292,
+      "created_ts": 1796318453,
+      "author": "kylebarron"
     },
     {
       "title": "Cloudflare will be fully post-quantum in 2027",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "hn_url": "https://news.ycombinator.com/item?id=50744609",
-      "points": 233,
-      "comments": 131,
+      "points": 846,
+      "comments": 425,
       "created_ts": 1796300798,
       "author": "jupenur"
     },
     {
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "hn_url": "https://news.ycombinator.com/item?id=50740535",
-      "points": 217,
-      "comments": 53,
-      "created_ts": 1796270154,
-      "author": "ronyw7"
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "hn_url": "https://news.ycombinator.com/item?id=50755448",
+      "points": 674,
+      "comments": 146,
+      "created_ts": 1796350332,
+      "author": "Philpax"
     },
     {
-      "title": "Why the NSA Wants You to Hurry",
-      "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
-      "hn_url": "https://news.ycombinator.com/item?id=50739205",
-      "points": 136,
-      "comments": 75,
-      "created_ts": 1796260062,
-      "author": "hasheddan"
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50748168",
+      "points": 666,
+      "comments": 529,
+      "created_ts": 1796314977,
+      "author": "ModelForge"
     },
     {
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "hn_url": "https://news.ycombinator.com/item?id=50742379",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50754860",
+      "points": 569,
+      "comments": 273,
+      "created_ts": 1796345748,
+      "author": "James_Stryker_D"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "hn_url": "https://news.ycombinator.com/item?id=50747624",
+      "points": 493,
+      "comments": 169,
+      "created_ts": 1796313154,
+      "author": "cmrdporcupine"
+    },
+    {
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "hn_url": "https://news.ycombinator.com/item?id=50748433",
+      "points": 435,
+      "comments": 137,
+      "created_ts": 1796315864,
+      "author": "choult"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "hn_url": "https://news.ycombinator.com/item?id=50750276",
+      "points": 425,
+      "comments": 72,
+      "created_ts": 1796322542,
+      "author": "tatersolid"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "hn_url": "https://news.ycombinator.com/item?id=50751970",
+      "points": 329,
+      "comments": 69,
+      "created_ts": 1796329854,
+      "author": "bobbitybobob"
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "hn_url": "https://news.ycombinator.com/item?id=50752861",
+      "points": 303,
+      "comments": 207,
+      "created_ts": 1796334078,
+      "author": "latexr"
+    },
+    {
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "hn_url": "https://news.ycombinator.com/item?id=50753804",
+      "points": 214,
+      "comments": 612,
+      "created_ts": 1796339387,
+      "author": "JumpCrisscross"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "hn_url": "https://news.ycombinator.com/item?id=50756729",
+      "points": 212,
+      "comments": 104,
+      "created_ts": 1796361416,
+      "author": "arwt"
+    },
+    {
+      "title": "All software sucks (2007)",
+      "url": "https://harmful.cat-v.org/software/",
+      "hn_url": "https://news.ycombinator.com/item?id=50745164",
+      "points": 202,
+      "comments": 247,
+      "created_ts": 1796303816,
+      "author": "archargelod"
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "hn_url": "https://news.ycombinator.com/item?id=50756365",
+      "points": 186,
+      "comments": 168,
+      "created_ts": 1796357652,
+      "author": "ryan_j_naughton"
+    },
+    {
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "hn_url": "https://news.ycombinator.com/item?id=50754549",
+      "points": 164,
+      "comments": 157,
+      "created_ts": 1796343785,
+      "author": "alwillis"
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "hn_url": "https://news.ycombinator.com/item?id=50751763",
+      "points": 164,
+      "comments": 61,
+      "created_ts": 1796328919,
+      "author": "olaird25"
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "hn_url": "https://news.ycombinator.com/item?id=50750293",
+      "points": 147,
+      "comments": 46,
+      "created_ts": 1796322620,
+      "author": "leumon"
+    },
+    {
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "hn_url": "https://news.ycombinator.com/item?id=50747426",
       "points": 129,
-      "comments": 39,
-      "created_ts": 1796285271,
-      "author": "nonadhocproblem"
+      "comments": 41,
+      "created_ts": 1796312453,
+      "author": "healeycodes"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50757517",
+      "points": 114,
+      "comments": 70,
+      "created_ts": 1796369084,
+      "author": "theanonymousone"
     }
   ],
   "ph_today": [
     {
-      "title": "Rook for Agent Assurance",
-      "url": "https://www.producthunt.com/products/lambdatest",
+      "title": "MiniMax M4",
+      "url": "https://www.producthunt.com/products/minimax",
       "tagline": "",
-      "pub_date": "2026-11-26T04:56:24-08:00"
+      "pub_date": "2026-12-03T17:07:34-08:00"
     },
     {
-      "title": "Wiro AI",
-      "url": "https://www.producthunt.com/products/wiro-ai",
+      "title": "Doodle 1.0 for Windows",
+      "url": "https://www.producthunt.com/products/doodle-5",
       "tagline": "",
-      "pub_date": "2026-11-20T18:07:31-08:00"
+      "pub_date": "2026-12-03T22:58:20-08:00"
     },
     {
-      "title": "hiCreator",
-      "url": "https://www.producthunt.com/products/hicreator",
+      "title": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
       "tagline": "",
-      "pub_date": "2026-11-23T00:40:08-08:00"
+      "pub_date": "2026-11-03T03:31:14-08:00"
     },
     {
-      "title": "Aera",
-      "url": "https://www.producthunt.com/products/aera-browser",
+      "title": "Ripply Notes",
+      "url": "https://www.producthunt.com/products/ripply-notes",
       "tagline": "",
-      "pub_date": "2026-12-02T19:48:26-08:00"
+      "pub_date": "2026-12-03T08:59:03-08:00"
     },
     {
-      "title": "Chui: AI Meeting Notes",
-      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+      "title": "Dots for ChatGPT Plus",
+      "url": "https://www.producthunt.com/products/dots-by-openai",
       "tagline": "",
-      "pub_date": "2026-12-02T11:32:49-08:00"
+      "pub_date": "2026-12-03T08:13:35-08:00"
     },
     {
-      "title": "CreateOS Sandbox OSS",
-      "url": "https://www.producthunt.com/products/createos",
+      "title": "Padistry",
+      "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
       "tagline": "",
-      "pub_date": "2026-12-01T07:12:25-08:00"
+      "pub_date": "2026-12-03T07:31:12-08:00"
     },
     {
-      "title": "SPHEREx Space",
-      "url": "https://www.producthunt.com/products/spherex-space",
+      "title": "Otari by Mozilla AI",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
       "tagline": "",
-      "pub_date": "2026-11-15T14:09:32-08:00"
+      "pub_date": "2026-07-02T06:33:06-07:00"
     },
     {
-      "title": "Reverbot",
-      "url": "https://www.producthunt.com/products/reverbot",
+      "title": "Google Search Console AI Insights",
+      "url": "https://www.producthunt.com/products/google",
       "tagline": "",
-      "pub_date": "2026-12-02T12:37:47-08:00"
+      "pub_date": "2026-12-02T09:19:13-08:00"
     },
     {
-      "title": "Muse Charm",
-      "url": "https://www.producthunt.com/products/meta",
+      "title": "finerd split",
+      "url": "https://www.producthunt.com/products/finerd-split",
       "tagline": "",
-      "pub_date": "2026-12-02T19:50:16-08:00"
+      "pub_date": "2026-11-27T02:48:43-08:00"
     },
     {
-      "title": "siliXon",
-      "url": "https://www.producthunt.com/products/silixon",
+      "title": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
       "tagline": "",
-      "pub_date": "2026-12-02T07:54:39-08:00"
+      "pub_date": "2026-11-27T03:30:36-08:00"
     },
     {
-      "title": "athletedata MCP",
-      "url": "https://www.producthunt.com/products/athletedata-mcp",
+      "title": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
       "tagline": "",
-      "pub_date": "2026-11-30T09:14:23-08:00"
+      "pub_date": "2026-12-02T04:16:28-08:00"
     },
     {
-      "title": "Dark Studio",
-      "url": "https://www.producthunt.com/products/dark-studio",
+      "title": "Capies",
+      "url": "https://www.producthunt.com/products/capies",
       "tagline": "",
-      "pub_date": "2026-12-02T08:13:38-08:00"
+      "pub_date": "2026-12-03T10:09:39-08:00"
     },
     {
-      "title": "Faraday for iPhone",
-      "url": "https://www.producthunt.com/products/faraday-4",
+      "title": "Notchy",
+      "url": "https://www.producthunt.com/products/notchy-2",
       "tagline": "",
-      "pub_date": "2026-11-30T03:48:15-08:00"
+      "pub_date": "2026-12-03T08:34:55-08:00"
     },
     {
-      "title": "Capstacker",
-      "url": "https://www.producthunt.com/products/capstacker",
+      "title": "Deeta",
+      "url": "https://www.producthunt.com/products/deeta",
       "tagline": "",
-      "pub_date": "2026-12-02T03:03:12-08:00"
+      "pub_date": "2026-12-03T11:55:44-08:00"
     },
     {
-      "title": "Eevi",
-      "url": "https://www.producthunt.com/products/eevi",
+      "title": "sploithound",
+      "url": "https://www.producthunt.com/products/sploithound",
       "tagline": "",
-      "pub_date": "2026-12-01T08:01:00-08:00"
+      "pub_date": "2026-11-30T01:40:15-08:00"
     },
     {
-      "title": "CLIPZO",
-      "url": "https://www.producthunt.com/products/clipzo",
+      "title": "Glen",
+      "url": "https://www.producthunt.com/products/glen",
       "tagline": "",
-      "pub_date": "2026-12-02T22:56:55-08:00"
+      "pub_date": "2026-11-04T20:24:26-08:00"
     },
     {
-      "title": "AltaSec",
-      "url": "https://www.producthunt.com/products/altasec",
+      "title": "Chrupio",
+      "url": "https://www.producthunt.com/products/chrupio",
       "tagline": "",
-      "pub_date": "2026-11-02T07:19:06-08:00"
+      "pub_date": "2026-12-03T10:06:51-08:00"
     },
     {
-      "title": "VoxFusion Command Mode",
-      "url": "https://www.producthunt.com/products/voxfusion",
-      "tagline": "",
-      "pub_date": "2026-12-02T08:22:38-08:00"
-    },
-    {
-      "title": "Backdrop",
-      "url": "https://www.producthunt.com/products/backdrop",
-      "tagline": "",
-      "pub_date": "2026-12-01T18:01:16-08:00"
-    },
-    {
-      "title": "Dockito",
-      "url": "https://www.producthunt.com/products/dockito",
-      "tagline": "",
-      "pub_date": "2026-12-01T09:47:53-08:00"
-    },
-    {
-      "title": "BiteBye",
-      "url": "https://www.producthunt.com/products/bitebye",
-      "tagline": "",
-      "pub_date": "2026-06-01T13:26:38-07:00"
-    },
-    {
-      "title": "Waku Agent",
-      "url": "https://www.producthunt.com/products/waku-one",
-      "tagline": "",
-      "pub_date": "2026-12-02T12:23:15-08:00"
-    },
-    {
-      "title": "MAI Realtime 1",
+      "title": "MAI Transcribe 2.5",
       "url": "https://www.producthunt.com/products/mai-image-2-3",
       "tagline": "",
-      "pub_date": "2026-11-17T10:44:04-08:00"
+      "pub_date": "2026-12-03T09:21:40-08:00"
     },
     {
-      "title": "Lexi's World",
-      "url": "https://www.producthunt.com/products/lexi-s-world",
+      "title": "Netclicker",
+      "url": "https://www.producthunt.com/products/netclicker",
       "tagline": "",
-      "pub_date": "2026-12-02T22:08:39-08:00"
+      "pub_date": "2026-12-03T06:28:11-08:00"
     },
     {
-      "title": "SocialTap",
-      "url": "https://www.producthunt.com/products/socialtap",
+      "title": "AI Mobile Testing",
+      "url": "https://www.producthunt.com/products/qa-tech",
       "tagline": "",
-      "pub_date": "2026-11-29T11:26:01-08:00"
+      "pub_date": "2026-12-01T06:45:19-08:00"
     },
     {
-      "title": "Firmable for Developers",
-      "url": "https://www.producthunt.com/products/firmable",
+      "title": "Laravel Rust",
+      "url": "https://www.producthunt.com/products/laravel-framework",
       "tagline": "",
-      "pub_date": "2025-04-07T22:06:08-07:00"
+      "pub_date": "2026-12-02T21:10:28-08:00"
     },
     {
-      "title": "ArcDemo",
-      "url": "https://www.producthunt.com/products/arcdemo",
+      "title": "Laravel Go",
+      "url": "https://www.producthunt.com/products/laravel-framework",
       "tagline": "",
-      "pub_date": "2026-12-02T15:39:29-08:00"
+      "pub_date": "2026-12-02T20:50:52-08:00"
     },
     {
-      "title": "Orbit",
-      "url": "https://www.producthunt.com/products/orbit-413",
+      "title": "Stuck Hunt",
+      "url": "https://www.producthunt.com/products/stuck-hunt",
       "tagline": "",
-      "pub_date": "2026-12-02T00:12:25-08:00"
+      "pub_date": "2026-12-03T05:57:19-08:00"
     },
     {
-      "title": "Grok Build",
-      "url": "https://www.producthunt.com/products/grok-build",
+      "title": "Daymoon",
+      "url": "https://www.producthunt.com/products/daymoon",
       "tagline": "",
-      "pub_date": "2026-12-01T20:19:42-08:00"
+      "pub_date": "2026-12-03T04:03:12-08:00"
     },
     {
-      "title": "Shimejiko",
-      "url": "https://www.producthunt.com/products/shimejiko",
+      "title": "Duospot",
+      "url": "https://www.producthunt.com/products/duospot",
       "tagline": "",
-      "pub_date": "2026-11-24T07:05:06-08:00"
+      "pub_date": "2026-12-03T13:03:36-08:00"
+    },
+    {
+      "title": "Mikama for Stripe",
+      "url": "https://www.producthunt.com/products/mikama-for-stripe",
+      "tagline": "",
+      "pub_date": "2026-11-04T08:09:56-08:00"
+    },
+    {
+      "title": "Pictory",
+      "url": "https://www.producthunt.com/products/pictory",
+      "tagline": "",
+      "pub_date": "2026-11-27T09:12:04-08:00"
+    },
+    {
+      "title": "Loupe",
+      "url": "https://www.producthunt.com/products/loupe-7",
+      "tagline": "",
+      "pub_date": "2026-12-03T18:31:31-08:00"
+    },
+    {
+      "title": "Rho SAFEs",
+      "url": "https://www.producthunt.com/products/rho",
+      "tagline": "",
+      "pub_date": "2026-12-02T11:19:42-08:00"
+    },
+    {
+      "title": "Invio Xero MCP Connector",
+      "url": "https://www.producthunt.com/products/invio-xero-mcp-connector",
+      "tagline": "",
+      "pub_date": "2026-12-02T01:08:29-08:00"
     }
   ]
 }

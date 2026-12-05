@@ -1,237 +1,177 @@
 {
-  "generated_at": "2026-12-05T14:58:41.478Z",
+  "generated_at": "2026-12-05T23:40:13.453Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "hn_url": "https://news.ycombinator.com/item?id=50762625",
-      "points": 331,
-      "comments": 146,
-      "created_ts": 1796400199,
-      "author": "deyvium"
-    },
-    {
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://offlaneai.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50766754",
-      "points": 34,
-      "comments": 18,
-      "created_ts": 1796417892,
-      "author": "MykhailoSailor"
-    },
-    {
-      "title": "Show HN: Plastic disk force chain simulator",
-      "url": "https://forcechains.jkool.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50765469",
-      "points": 28,
-      "comments": 9,
-      "created_ts": 1796411757,
-      "author": "qtk8"
-    },
-    {
-      "title": "Show HN: My little VHS digitization project that turned into a family archive",
-      "url": "https://tapesplit.org",
-      "hn_url": "https://news.ycombinator.com/item?id=50763534",
-      "points": 25,
-      "comments": 11,
-      "created_ts": 1796403664,
-      "author": "installer"
-    },
-    {
       "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
       "url": "https://github.com/microtun/microtun-boot",
       "hn_url": "https://news.ycombinator.com/item?id=50772972",
-      "points": 16,
-      "comments": 4,
+      "points": 76,
+      "comments": 25,
       "created_ts": 1796475049,
       "author": "dpeckett"
     },
     {
-      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-      "url": "https://superdurable.io/",
-      "hn_url": "https://news.ycombinator.com/item?id=50767278",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50776426",
+      "points": 22,
+      "comments": 7,
+      "created_ts": 1796495876,
+      "author": "Bootvis"
+    },
+    {
+      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "url": "https://gitvolt.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50771404",
       "points": 13,
-      "comments": 10,
-      "created_ts": 1796420380,
-      "author": "qlong-seattle"
-    },
-    {
-      "title": "Show HN: Tacit, silent speech headphones that work without calibration",
-      "url": "https://news.ycombinator.com/item?id=50762807",
-      "hn_url": "https://news.ycombinator.com/item?id=50762807",
-      "points": 12,
-      "comments": 13,
-      "created_ts": 1796400937,
-      "author": "tbenst"
-    },
-    {
-      "title": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
-      "url": "https://pushqueue.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50764740",
-      "points": 11,
       "comments": 0,
-      "created_ts": 1796408549,
-      "author": "spidi123q"
+      "created_ts": 1796458640,
+      "author": "francislavoie"
     }
   ],
   "hn_front": [
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50762585",
-      "points": 951,
-      "comments": 639,
-      "created_ts": 1796400011,
-      "author": "cbeuw"
-    },
-    {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "hn_url": "https://news.ycombinator.com/item?id=50768834",
-      "points": 716,
-      "comments": 356,
-      "created_ts": 1796430762,
-      "author": "maplet"
-    },
-    {
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "url": "https://cleanyour.tv",
-      "hn_url": "https://news.ycombinator.com/item?id=50762368",
-      "points": 569,
-      "comments": 190,
-      "created_ts": 1796399069,
-      "author": "kls0e"
-    },
-    {
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "url": "https://blesswrong.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50764235",
-      "points": 543,
-      "comments": 397,
-      "created_ts": 1796406534,
-      "author": "rachelshu"
-    },
-    {
-      "title": "Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "hn_url": "https://news.ycombinator.com/item?id=50772169",
-      "points": 513,
-      "comments": 241,
-      "created_ts": 1796467313,
-      "author": "tornikeo"
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "hn_url": "https://news.ycombinator.com/item?id=50775641",
+      "points": 792,
+      "comments": 597,
+      "created_ts": 1796491351,
+      "author": "aghuang"
     },
     {
       "title": "Google Play Integrity locks out alternative operating systems",
       "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "hn_url": "https://news.ycombinator.com/item?id=50770970",
-      "points": 459,
-      "comments": 206,
+      "points": 787,
+      "comments": 418,
       "created_ts": 1796453059,
       "author": "DeepLogin"
     },
     {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "hn_url": "https://news.ycombinator.com/item?id=50764475",
-      "points": 384,
-      "comments": 226,
-      "created_ts": 1796407399,
-      "author": "speckx"
-    },
-    {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "hn_url": "https://news.ycombinator.com/item?id=50767789",
-      "points": 318,
-      "comments": 111,
-      "created_ts": 1796423331,
-      "author": "lumpa"
-    },
-    {
-      "title": "California to require businesses to provide customers with human support",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "hn_url": "https://news.ycombinator.com/item?id=50771319",
-      "points": 276,
-      "comments": 166,
-      "created_ts": 1796457658,
-      "author": "DeepLogin"
-    },
-    {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "hn_url": "https://news.ycombinator.com/item?id=50767519",
-      "points": 223,
-      "comments": 49,
-      "created_ts": 1796421684,
-      "author": "shinryuu"
-    },
-    {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "hn_url": "https://news.ycombinator.com/item?id=50769052",
-      "points": 194,
-      "comments": 116,
-      "created_ts": 1796432570,
-      "author": "lukaspetersson"
-    },
-    {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "url": "https://bspicesim.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50770393",
-      "points": 179,
-      "comments": 61,
-      "created_ts": 1796446369,
-      "author": "zdw"
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "hn_url": "https://news.ycombinator.com/item?id=50772977",
+      "points": 506,
+      "comments": 261,
+      "created_ts": 1796475067,
+      "author": "throw0101d"
     },
     {
       "title": "FreeHand",
       "url": "https://microsoft.github.io/FreeHand/",
       "hn_url": "https://news.ycombinator.com/item?id=50770612",
-      "points": 168,
-      "comments": 80,
+      "points": 374,
+      "comments": 175,
       "created_ts": 1796448580,
       "author": "jhack"
     },
     {
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "hn_url": "https://news.ycombinator.com/item?id=50770294",
-      "points": 165,
-      "comments": 65,
-      "created_ts": 1796445293,
-      "author": "tukHelix"
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "hn_url": "https://news.ycombinator.com/item?id=50774578",
+      "points": 288,
+      "comments": 107,
+      "created_ts": 1796485116,
+      "author": "doener"
     },
     {
-      "title": "NSA, NIST, and post-quantum cryptography",
-      "url": "https://blog.cr.yp.to/20220805-nsa.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50770896",
-      "points": 162,
-      "comments": 18,
-      "created_ts": 1796452176,
-      "author": "frostbyte64"
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "hn_url": "https://news.ycombinator.com/item?id=50777628",
+      "points": 213,
+      "comments": 142,
+      "created_ts": 1796503381,
+      "author": "eatitraw"
     },
     {
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-      "hn_url": "https://news.ycombinator.com/item?id=50772179",
-      "points": 155,
-      "comments": 78,
-      "created_ts": 1796467398,
-      "author": "siguiriya"
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "hn_url": "https://news.ycombinator.com/item?id=50773224",
+      "points": 212,
+      "comments": 202,
+      "created_ts": 1796476795,
+      "author": "ksec"
     },
     {
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "url": "https://tinybrowser.ericc.ch/",
-      "hn_url": "https://news.ycombinator.com/item?id=50769304",
-      "points": 153,
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "hn_url": "https://news.ycombinator.com/item?id=50775795",
+      "points": 176,
+      "comments": 88,
+      "created_ts": 1796492241,
+      "author": "int08h"
+    },
+    {
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "hn_url": "https://news.ycombinator.com/item?id=50778105",
+      "points": 175,
+      "comments": 72,
+      "created_ts": 1796506639,
+      "author": "DeepLogin"
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50776787",
+      "points": 136,
+      "comments": 23,
+      "created_ts": 1796497976,
+      "author": "robinpie"
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "hn_url": "https://news.ycombinator.com/item?id=50772881",
+      "points": 122,
+      "comments": 46,
+      "created_ts": 1796474241,
+      "author": "ersinesen"
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "hn_url": "https://news.ycombinator.com/item?id=50777949",
+      "points": 117,
+      "comments": 32,
+      "created_ts": 1796505656,
+      "author": "gnabgib"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "hn_url": "https://news.ycombinator.com/item?id=50773105",
+      "points": 109,
       "comments": 57,
-      "created_ts": 1796435321,
-      "author": "auraham"
+      "created_ts": 1796475968,
+      "author": "tosh"
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "hn_url": "https://news.ycombinator.com/item?id=50778049",
+      "points": 104,
+      "comments": 12,
+      "created_ts": 1796506311,
+      "author": "starkparker"
     }
   ],
   "ph_today": [
+    {
+      "title": "SHOTCOUNT",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "tagline": "",
+      "pub_date": "2026-11-29T06:37:51-08:00"
+    },
+    {
+      "title": "Automono",
+      "url": "https://www.producthunt.com/products/automono",
+      "tagline": "",
+      "pub_date": "2026-11-18T12:56:21-08:00"
+    },
     {
       "title": "DockDoor Pro",
       "url": "https://www.producthunt.com/products/dockdoor-pro",
@@ -239,10 +179,16 @@
       "pub_date": "2026-12-01T18:03:22-08:00"
     },
     {
-      "title": "still.boom",
-      "url": "https://www.producthunt.com/products/still-boom",
+      "title": "Marsell",
+      "url": "https://www.producthunt.com/products/marsell",
       "tagline": "",
-      "pub_date": "2026-11-23T12:34:49-08:00"
+      "pub_date": "2026-10-26T20:23:06-07:00"
+    },
+    {
+      "title": "Little Guard",
+      "url": "https://www.producthunt.com/products/little-guard",
+      "tagline": "",
+      "pub_date": "2026-12-03T01:03:58-08:00"
     },
     {
       "title": "Wispr Flow Canto-2",
@@ -251,16 +197,16 @@
       "pub_date": "2026-11-24T11:13:18-08:00"
     },
     {
-      "title": "Hannes Free Music Tools",
-      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+      "title": "CybeDefend Open Source",
+      "url": "https://www.producthunt.com/products/cybedefend",
       "tagline": "",
-      "pub_date": "2026-11-29T00:56:33-08:00"
+      "pub_date": "2026-11-09T06:32:43-08:00"
     },
     {
-      "title": "Naksa",
-      "url": "https://www.producthunt.com/products/naksa",
+      "title": "Clipjack",
+      "url": "https://www.producthunt.com/products/clipjack",
       "tagline": "",
-      "pub_date": "2026-12-04T08:08:04-08:00"
+      "pub_date": "2026-11-18T14:08:14-08:00"
     },
     {
       "title": "Notion Notetaker",
@@ -269,40 +215,28 @@
       "pub_date": "2026-12-01T09:14:30-08:00"
     },
     {
-      "title": "Excalideo",
-      "url": "https://www.producthunt.com/products/excalideo",
+      "title": "Toat",
+      "url": "https://www.producthunt.com/products/toat",
       "tagline": "",
-      "pub_date": "2026-11-30T15:47:54-08:00"
+      "pub_date": "2026-12-01T22:00:56-08:00"
+    },
+    {
+      "title": "Deskora",
+      "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+      "tagline": "",
+      "pub_date": "2026-12-03T08:09:41-08:00"
+    },
+    {
+      "title": "ROOTKey MCP",
+      "url": "https://www.producthunt.com/products/rootkey-mcp",
+      "tagline": "",
+      "pub_date": "2026-11-04T07:09:11-08:00"
     },
     {
       "title": "AsoX",
       "url": "https://www.producthunt.com/products/asox",
       "tagline": "",
       "pub_date": "2026-12-04T02:20:40-08:00"
-    },
-    {
-      "title": "Personae",
-      "url": "https://www.producthunt.com/products/personae-4",
-      "tagline": "",
-      "pub_date": "2026-12-03T23:59:49-08:00"
-    },
-    {
-      "title": "CybeDefend Open Source",
-      "url": "https://www.producthunt.com/products/cybedefend",
-      "tagline": "",
-      "pub_date": "2026-11-09T06:32:43-08:00"
-    },
-    {
-      "title": "posy",
-      "url": "https://www.producthunt.com/products/posy-3",
-      "tagline": "",
-      "pub_date": "2026-11-21T01:48:14-08:00"
-    },
-    {
-      "title": "Molmo 3",
-      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
-      "tagline": "",
-      "pub_date": "2026-12-03T22:31:39-08:00"
     },
     {
       "title": "Quantum Guard for Mac",
@@ -317,46 +251,40 @@
       "pub_date": "2026-11-22T02:31:32-08:00"
     },
     {
-      "title": "Marsell",
-      "url": "https://www.producthunt.com/products/marsell",
+      "title": "Personae",
+      "url": "https://www.producthunt.com/products/personae-4",
       "tagline": "",
-      "pub_date": "2026-10-26T20:23:06-07:00"
-    },
-    {
-      "title": "Clipjack",
-      "url": "https://www.producthunt.com/products/clipjack",
-      "tagline": "",
-      "pub_date": "2026-11-18T14:08:14-08:00"
-    },
-    {
-      "title": "SHOTCOUNT",
-      "url": "https://www.producthunt.com/products/shotcount",
-      "tagline": "",
-      "pub_date": "2026-11-29T06:37:51-08:00"
-    },
-    {
-      "title": "Toat",
-      "url": "https://www.producthunt.com/products/toat",
-      "tagline": "",
-      "pub_date": "2026-12-01T22:00:56-08:00"
-    },
-    {
-      "title": "Automono",
-      "url": "https://www.producthunt.com/products/automono",
-      "tagline": "",
-      "pub_date": "2026-11-18T12:56:21-08:00"
-    },
-    {
-      "title": "ROOTKey MCP",
-      "url": "https://www.producthunt.com/products/rootkey-mcp",
-      "tagline": "",
-      "pub_date": "2026-11-04T07:09:11-08:00"
+      "pub_date": "2026-12-03T23:59:49-08:00"
     },
     {
       "title": "Burrow for Mac",
       "url": "https://www.producthunt.com/products/burrow-for-mac-2",
       "tagline": "",
       "pub_date": "2026-12-01T03:45:59-08:00"
+    },
+    {
+      "title": "Molmo 3",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "tagline": "",
+      "pub_date": "2026-12-03T22:31:39-08:00"
+    },
+    {
+      "title": "posy",
+      "url": "https://www.producthunt.com/products/posy-3",
+      "tagline": "",
+      "pub_date": "2026-11-21T01:48:14-08:00"
+    },
+    {
+      "title": "Excalideo",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "tagline": "",
+      "pub_date": "2026-11-30T15:47:54-08:00"
+    },
+    {
+      "title": "still.boom",
+      "url": "https://www.producthunt.com/products/still-boom",
+      "tagline": "",
+      "pub_date": "2026-11-23T12:34:49-08:00"
     },
     {
       "title": "ccdeck",
@@ -371,16 +299,16 @@
       "pub_date": "2026-11-30T05:47:35-08:00"
     },
     {
-      "title": "Little Guard",
-      "url": "https://www.producthunt.com/products/little-guard",
+      "title": "Hannes Free Music Tools",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
       "tagline": "",
-      "pub_date": "2026-12-03T01:03:58-08:00"
+      "pub_date": "2026-11-29T00:56:33-08:00"
     },
     {
-      "title": "Deskora",
-      "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+      "title": "Naksa",
+      "url": "https://www.producthunt.com/products/naksa",
       "tagline": "",
-      "pub_date": "2026-12-03T08:09:41-08:00"
+      "pub_date": "2026-12-04T08:08:04-08:00"
     },
     {
       "title": "Writer Mode",
@@ -407,10 +335,10 @@
       "pub_date": "2026-12-04T06:42:08-08:00"
     },
     {
-      "title": "Ripply Notes",
-      "url": "https://www.producthunt.com/products/ripply-notes",
+      "title": "Mikama for Stripe",
+      "url": "https://www.producthunt.com/products/mikama-for-stripe",
       "tagline": "",
-      "pub_date": "2026-12-03T08:59:03-08:00"
+      "pub_date": "2026-11-04T08:09:56-08:00"
     }
   ]
 }

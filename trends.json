@@ -1,188 +1,260 @@
 {
-  "generated_at": "2026-12-09T08:53:23.818Z",
+  "generated_at": "2026-12-10T02:01:50.346Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "url": "https://superspl.at/scene/5a0f9818",
-      "hn_url": "https://news.ycombinator.com/item?id=50807506",
-      "points": 176,
-      "comments": 31,
-      "created_ts": 1796734069,
-      "author": "danybittel"
+      "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+      "url": "https://nearauth.ai/continuous-authentication",
+      "hn_url": "https://news.ycombinator.com/item?id=50829555",
+      "points": 33,
+      "comments": 44,
+      "created_ts": 1796853454,
+      "author": "blue2factor"
     },
     {
-      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "url": "https://github.com/riseandignite/minimail",
-      "hn_url": "https://news.ycombinator.com/item?id=50807502",
-      "points": 41,
-      "comments": 22,
-      "created_ts": 1796734056,
-      "author": "nick_wolf"
+      "title": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
+      "url": "https://twitter.com/redp314/status/2130027338125721705",
+      "hn_url": "https://news.ycombinator.com/item?id=50820622",
+      "points": 20,
+      "comments": 0,
+      "created_ts": 1796810127,
+      "author": "redp314"
     },
     {
-      "title": "Show HN: Ladybird browser engine ported to Android",
-      "url": "https://tenlux.tech/ladybird/en/",
-      "hn_url": "https://news.ycombinator.com/item?id=50807427",
+      "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
+      "url": "https://thestickerkitchen.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50823019",
+      "points": 16,
+      "comments": 20,
+      "created_ts": 1796826626,
+      "author": "darajava"
+    },
+    {
+      "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+      "url": "https://github.com/yourappspace/yourappspace-mcp",
+      "hn_url": "https://news.ycombinator.com/item?id=50822726",
       "points": 15,
+      "comments": 1,
+      "created_ts": 1796825134,
+      "author": "tim_yas"
+    },
+    {
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "hn_url": "https://news.ycombinator.com/item?id=50822260",
+      "points": 14,
       "comments": 3,
-      "created_ts": 1796733485,
-      "author": "tenlux"
+      "created_ts": 1796822482,
+      "author": "johnbacus"
+    },
+    {
+      "title": "Show HN: Trunk Dynamic CI – Only run the jobs you need",
+      "url": "https://trunk.io/dynamic-ci",
+      "hn_url": "https://news.ycombinator.com/item?id=50823127",
+      "points": 11,
+      "comments": 2,
+      "created_ts": 1796827159,
+      "author": "elischleifer"
     }
   ],
   "hn_front": [
     {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "hn_url": "https://news.ycombinator.com/item?id=50810966",
-      "points": 1036,
-      "comments": 498,
-      "created_ts": 1796749435,
-      "author": "ollin"
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "hn_url": "https://news.ycombinator.com/item?id=50826306",
+      "points": 752,
+      "comments": 266,
+      "created_ts": 1796840207,
+      "author": "charlieok"
     },
     {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "hn_url": "https://news.ycombinator.com/item?id=50809071",
-      "points": 858,
-      "comments": 565,
-      "created_ts": 1796741333,
-      "author": "encyclopedism"
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "hn_url": "https://news.ycombinator.com/item?id=50826766",
+      "points": 650,
+      "comments": 345,
+      "created_ts": 1796841830,
+      "author": "bigwheels"
     },
     {
-      "title": "Ask HN: I'm burned out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "hn_url": "https://news.ycombinator.com/item?id=50808749",
-      "points": 855,
-      "comments": 470,
-      "created_ts": 1796739902,
-      "author": "allanmacgregor"
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "hn_url": "https://news.ycombinator.com/item?id=50823377",
+      "points": 486,
+      "comments": 165,
+      "created_ts": 1796828398,
+      "author": "goatley"
     },
     {
-      "title": "The EU is sneaking Chat Control through the backdoor",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "hn_url": "https://news.ycombinator.com/item?id=50810882",
-      "points": 845,
-      "comments": 312,
-      "created_ts": 1796749181,
-      "author": "iamnothere"
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "hn_url": "https://news.ycombinator.com/item?id=50827884",
+      "points": 407,
+      "comments": 140,
+      "created_ts": 1796846107,
+      "author": "gsky"
     },
     {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "hn_url": "https://news.ycombinator.com/item?id=50807594",
-      "points": 780,
-      "comments": 333,
-      "created_ts": 1796734635,
-      "author": "Arqu"
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "hn_url": "https://news.ycombinator.com/item?id=50825254",
+      "points": 406,
+      "comments": 142,
+      "created_ts": 1796835707,
+      "author": "jbrunclik"
     },
     {
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "hn_url": "https://news.ycombinator.com/item?id=50810899",
-      "points": 449,
-      "comments": 150,
-      "created_ts": 1796749216,
-      "author": "vinhnx"
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "hn_url": "https://news.ycombinator.com/item?id=50828982",
+      "points": 362,
+      "comments": 187,
+      "created_ts": 1796851005,
+      "author": "ceejayoz"
     },
     {
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "hn_url": "https://news.ycombinator.com/item?id=50813095",
-      "points": 393,
-      "comments": 93,
-      "created_ts": 1796757550,
-      "author": "lnivlac"
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "hn_url": "https://news.ycombinator.com/item?id=50826435",
+      "points": 320,
+      "comments": 114,
+      "created_ts": 1796840652,
+      "author": "giuliomagnifico"
     },
     {
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "hn_url": "https://news.ycombinator.com/item?id=50806994",
-      "points": 357,
-      "comments": 326,
-      "created_ts": 1796730209,
-      "author": "mpweiher"
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "hn_url": "https://news.ycombinator.com/item?id=50820868",
+      "points": 262,
+      "comments": 184,
+      "created_ts": 1796812198,
+      "author": "mobiuscog"
     },
     {
-      "title": "After the Lead Detonation in Iowa",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "hn_url": "https://news.ycombinator.com/item?id=50814491",
-      "points": 344,
-      "comments": 222,
-      "created_ts": 1796763512,
-      "author": "maxall4"
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50829167",
+      "points": 219,
+      "comments": 130,
+      "created_ts": 1796851784,
+      "author": "akka47"
     },
     {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50813672",
-      "points": 339,
-      "comments": 128,
-      "created_ts": 1796759850,
-      "author": "tptacek"
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "hn_url": "https://news.ycombinator.com/item?id=50828791",
+      "points": 176,
+      "comments": 209,
+      "created_ts": 1796850142,
+      "author": "tedsanders"
     },
     {
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "hn_url": "https://news.ycombinator.com/item?id=50818064",
-      "points": 265,
-      "comments": 88,
-      "created_ts": 1796787024,
-      "author": "droidjj"
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "hn_url": "https://news.ycombinator.com/item?id=50822639",
+      "points": 175,
+      "comments": 48,
+      "created_ts": 1796824677,
+      "author": "frizlab"
     },
     {
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "hn_url": "https://news.ycombinator.com/item?id=50810573",
-      "points": 261,
-      "comments": 91,
-      "created_ts": 1796747772,
-      "author": "rafaelc"
-    },
-    {
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "hn_url": "https://news.ycombinator.com/item?id=50814250",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "hn_url": "https://news.ycombinator.com/item?id=50826406",
       "points": 172,
-      "comments": 51,
-      "created_ts": 1796762377,
-      "author": "qainsights"
+      "comments": 45,
+      "created_ts": 1796840571,
+      "author": "benrutter"
     },
     {
-      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "hn_url": "https://news.ycombinator.com/item?id=50811208",
-      "points": 164,
-      "comments": 161,
-      "created_ts": 1796750379,
-      "author": "meetpateltech"
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "hn_url": "https://news.ycombinator.com/item?id=50828924",
+      "points": 168,
+      "comments": 45,
+      "created_ts": 1796850735,
+      "author": "mikestew"
     },
     {
-      "title": "Plasma physics progress towards fusion energy",
-      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "hn_url": "https://news.ycombinator.com/item?id=50810109",
-      "points": 150,
-      "comments": 124,
-      "created_ts": 1796745897,
-      "author": "sam"
+      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "url": "https://arxiv.org/abs/2612.13694",
+      "hn_url": "https://news.ycombinator.com/item?id=50821821",
+      "points": 148,
+      "comments": 172,
+      "created_ts": 1796819653,
+      "author": "fbrusch"
     },
     {
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "hn_url": "https://news.ycombinator.com/item?id=50812260",
-      "points": 129,
-      "comments": 283,
-      "created_ts": 1796754327,
-      "author": "tosh"
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "hn_url": "https://news.ycombinator.com/item?id=50827147",
+      "points": 148,
+      "comments": 35,
+      "created_ts": 1796843135,
+      "author": "vquemener"
     }
   ],
   "ph_today": [
     {
-      "title": "Blutui",
-      "url": "https://www.producthunt.com/products/blutui",
+      "title": "Typist",
+      "url": "https://www.producthunt.com/products/typist-3",
       "tagline": "",
-      "pub_date": "2026-11-29T17:38:42-08:00"
+      "pub_date": "2026-12-07T19:56:32-08:00"
+    },
+    {
+      "title": "Cora by Canva",
+      "url": "https://www.producthunt.com/products/canva",
+      "tagline": "",
+      "pub_date": "2026-12-08T13:09:47-08:00"
+    },
+    {
+      "title": "Doan",
+      "url": "https://www.producthunt.com/products/doan",
+      "tagline": "",
+      "pub_date": "2026-12-08T04:46:42-08:00"
+    },
+    {
+      "title": "Viktor Jobs",
+      "url": "https://www.producthunt.com/products/viktor",
+      "tagline": "",
+      "pub_date": "2026-12-02T11:55:36-08:00"
+    },
+    {
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "tagline": "",
+      "pub_date": "2026-12-07T16:24:10-08:00"
+    },
+    {
+      "title": "Haiva Companion",
+      "url": "https://www.producthunt.com/products/haiva",
+      "tagline": "",
+      "pub_date": "2026-12-02T22:56:10-08:00"
+    },
+    {
+      "title": "agent-bridge",
+      "url": "https://www.producthunt.com/products/agent-bridge-3",
+      "tagline": "",
+      "pub_date": "2026-12-07T09:20:39-08:00"
+    },
+    {
+      "title": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
+      "tagline": "",
+      "pub_date": "2026-12-06T05:13:00-08:00"
+    },
+    {
+      "title": "Nekomi",
+      "url": "https://www.producthunt.com/products/nekomi",
+      "tagline": "",
+      "pub_date": "2026-12-05T22:29:38-08:00"
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://www.producthunt.com/products/nano-banana-3-6",
+      "tagline": "",
+      "pub_date": "2026-12-08T09:04:50-08:00"
     },
     {
       "title": "ForeverLink",
@@ -197,58 +269,16 @@
       "pub_date": "2026-12-04T08:04:31-08:00"
     },
     {
-      "title": "Motionmallow",
-      "url": "https://www.producthunt.com/products/motionmallow",
-      "tagline": "",
-      "pub_date": "2026-12-06T05:13:00-08:00"
-    },
-    {
       "title": "Switch AI",
       "url": "https://www.producthunt.com/products/switch-11",
       "tagline": "",
       "pub_date": "2026-11-09T11:28:51-08:00"
     },
     {
-      "title": "Canva Cora",
-      "url": "https://www.producthunt.com/products/canva",
+      "title": "StatsRaven",
+      "url": "https://www.producthunt.com/products/statsraven",
       "tagline": "",
-      "pub_date": "2026-12-08T13:09:47-08:00"
-    },
-    {
-      "title": "Solid",
-      "url": "https://www.producthunt.com/products/solid-3",
-      "tagline": "",
-      "pub_date": "2026-12-08T12:24:48-08:00"
-    },
-    {
-      "title": "E-ROE Website Check-up",
-      "url": "https://www.producthunt.com/products/e-roe-website-check-up",
-      "tagline": "",
-      "pub_date": "2026-12-08T10:56:11-08:00"
-    },
-    {
-      "title": "Termi",
-      "url": "https://www.producthunt.com/products/termi-3",
-      "tagline": "",
-      "pub_date": "2026-12-08T09:51:12-08:00"
-    },
-    {
-      "title": "Nano Banana 3 by Gemini",
-      "url": "https://www.producthunt.com/products/google",
-      "tagline": "",
-      "pub_date": "2026-12-08T09:16:03-08:00"
-    },
-    {
-      "title": "Nano Banana 3",
-      "url": "https://www.producthunt.com/products/nano-banana-3-6",
-      "tagline": "",
-      "pub_date": "2026-12-08T09:04:50-08:00"
-    },
-    {
-      "title": "Gramec",
-      "url": "https://www.producthunt.com/products/gramec",
-      "tagline": "",
-      "pub_date": "2026-12-08T08:14:38-08:00"
+      "pub_date": "2026-12-07T04:08:41-08:00"
     },
     {
       "title": "Career Visibility Report by Trove",
@@ -257,22 +287,46 @@
       "pub_date": "2026-12-08T07:24:01-08:00"
     },
     {
-      "title": "Invenio",
-      "url": "https://www.producthunt.com/products/invenio",
+      "title": "Sphere",
+      "url": "https://www.producthunt.com/products/sphere-7",
       "tagline": "",
-      "pub_date": "2026-12-08T06:18:20-08:00"
+      "pub_date": "2026-12-01T09:13:09-08:00"
     },
     {
-      "title": "Doan",
-      "url": "https://www.producthunt.com/products/doan",
+      "title": "Blutui",
+      "url": "https://www.producthunt.com/products/blutui",
       "tagline": "",
-      "pub_date": "2026-12-08T04:46:42-08:00"
+      "pub_date": "2026-11-29T17:38:42-08:00"
     },
     {
       "title": "powerlifter.tech",
       "url": "https://www.producthunt.com/products/powerlifter-tech",
       "tagline": "",
       "pub_date": "2026-12-08T03:52:21-08:00"
+    },
+    {
+      "title": "Unison",
+      "url": "https://www.producthunt.com/products/unison-3",
+      "tagline": "",
+      "pub_date": "2026-12-08T00:54:57-08:00"
+    },
+    {
+      "title": "ReleaseBase",
+      "url": "https://www.producthunt.com/products/releasebase-2",
+      "tagline": "",
+      "pub_date": "2026-12-05T07:08:51-08:00"
+    },
+    {
+      "title": "Lockwave",
+      "url": "https://www.producthunt.com/products/lockwave",
+      "tagline": "",
+      "pub_date": "2026-12-07T06:31:38-08:00"
+    },
+    {
+      "title": "Solid",
+      "url": "https://www.producthunt.com/products/solid-3",
+      "tagline": "",
+      "pub_date": "2026-12-08T12:24:48-08:00"
     },
     {
       "title": "Little Snitch 7",
@@ -287,76 +341,40 @@
       "pub_date": "2026-12-07T11:11:36-08:00"
     },
     {
-      "title": "MailManager",
-      "url": "https://www.producthunt.com/products/mailmanager",
-      "tagline": "",
-      "pub_date": "2026-12-07T05:16:26-08:00"
-    },
-    {
-      "title": "StatsRaven",
-      "url": "https://www.producthunt.com/products/statsraven",
-      "tagline": "",
-      "pub_date": "2026-12-07T04:08:41-08:00"
-    },
-    {
       "title": "Amnify",
       "url": "https://www.producthunt.com/products/amnify",
       "tagline": "",
       "pub_date": "2026-12-06T02:09:33-08:00"
     },
     {
-      "title": "ReleaseBase",
-      "url": "https://www.producthunt.com/products/releasebase-2",
+      "title": "Rowel",
+      "url": "https://www.producthunt.com/products/rowel",
       "tagline": "",
-      "pub_date": "2026-12-05T07:08:51-08:00"
+      "pub_date": "2026-12-07T11:47:08-08:00"
+    },
+    {
+      "title": "E-ROE Website Check-up",
+      "url": "https://www.producthunt.com/products/e-roe-website-check-up",
+      "tagline": "",
+      "pub_date": "2026-12-08T10:56:11-08:00"
+    },
+    {
+      "title": "Termi",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "tagline": "",
+      "pub_date": "2026-12-08T09:51:12-08:00"
+    },
+    {
+      "title": "Kindle Author Notes",
+      "url": "https://www.producthunt.com/products/kindle-2026",
+      "tagline": "",
+      "pub_date": "2026-12-07T18:09:56-08:00"
     },
     {
       "title": "Context Link",
       "url": "https://www.producthunt.com/products/context-link",
       "tagline": "",
       "pub_date": "2026-12-03T16:20:28-08:00"
-    },
-    {
-      "title": "Mistral Crashtral",
-      "url": "https://www.producthunt.com/products/mistral-7b",
-      "tagline": "",
-      "pub_date": "2026-12-03T09:38:47-08:00"
-    },
-    {
-      "title": "Haiva Companion",
-      "url": "https://www.producthunt.com/products/haiva",
-      "tagline": "",
-      "pub_date": "2026-12-02T22:56:10-08:00"
-    },
-    {
-      "title": "Viktor Jobs",
-      "url": "https://www.producthunt.com/products/viktor",
-      "tagline": "",
-      "pub_date": "2026-12-02T11:55:36-08:00"
-    },
-    {
-      "title": "kitvas",
-      "url": "https://www.producthunt.com/products/kitvas",
-      "tagline": "",
-      "pub_date": "2026-11-29T09:28:23-08:00"
-    },
-    {
-      "title": "Sphere",
-      "url": "https://www.producthunt.com/products/sphere-7",
-      "tagline": "",
-      "pub_date": "2026-12-01T09:13:09-08:00"
-    },
-    {
-      "title": "agent-bridge",
-      "url": "https://www.producthunt.com/products/agent-bridge-3",
-      "tagline": "",
-      "pub_date": "2026-12-07T09:20:39-08:00"
-    },
-    {
-      "title": "Nekomi",
-      "url": "https://www.producthunt.com/products/nekomi",
-      "tagline": "",
-      "pub_date": "2026-12-05T22:29:38-08:00"
     }
   ]
 }

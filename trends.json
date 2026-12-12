@@ -1,266 +1,377 @@
 {
-  "generated_at": "2026-12-11T13:01:51.009Z",
+  "generated_at": "2026-12-12T09:00:23.774Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-      "url": "https://seg6.space/underlay/",
-      "hn_url": "https://news.ycombinator.com/item?id=50848651",
-      "points": 83,
-      "comments": 41,
-      "created_ts": 1796963987,
-      "author": "seg6"
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50861666",
+      "points": 62,
+      "comments": 20,
+      "created_ts": 1797039276,
+      "author": "baursha"
     },
     {
-      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "url": "https://news.ycombinator.com/item?id=50840628",
-      "hn_url": "https://news.ycombinator.com/item?id=50840628",
-      "points": 77,
-      "comments": 41,
-      "created_ts": 1796921276,
-      "author": "atarus"
+      "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+      "url": "https://github-unwrapped.netlify.app",
+      "hn_url": "https://news.ycombinator.com/item?id=50854266",
+      "points": 56,
+      "comments": 34,
+      "created_ts": 1797002374,
+      "author": "nikhils4"
     },
     {
-      "title": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
-      "url": "https://muscle.fyi/",
-      "hn_url": "https://news.ycombinator.com/item?id=50837739",
-      "points": 48,
-      "comments": 16,
-      "created_ts": 1796908202,
-      "author": "kontsedal"
+      "title": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite",
+      "url": "https://harakamail.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50852850",
+      "points": 16,
+      "comments": 2,
+      "created_ts": 1796996513,
+      "author": "baudehlo"
     },
     {
-      "title": "Show HN: pistograph - Design and 3D print a pyramid relief",
-      "url": "https://pistograph.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50843268",
+      "title": "Show HN: I scored 12k stays near national parks for dark skies and quiet",
+      "url": "https://unplugstays.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50853546",
       "points": 13,
-      "comments": 10,
-      "created_ts": 1796931993,
-      "author": "TraustiThor"
+      "comments": 2,
+      "created_ts": 1796999194,
+      "author": "dubovetzky"
+    },
+    {
+      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+      "url": "https://github.com/A79-ai/ampup-memory",
+      "hn_url": "https://news.ycombinator.com/item?id=50856791",
+      "points": 12,
+      "comments": 5,
+      "created_ts": 1797012732,
+      "author": "irodov_rg"
     }
   ],
   "hn_front": [
     {
-      "title": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "hn_url": "https://news.ycombinator.com/item?id=50842081",
-      "points": 845,
-      "comments": 148,
-      "created_ts": 1796927333,
-      "author": "frownyface"
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "hn_url": "https://news.ycombinator.com/item?id=50852005",
+      "points": 1973,
+      "comments": 957,
+      "created_ts": 1796992085,
+      "author": "theorchid"
     },
     {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "hn_url": "https://news.ycombinator.com/item?id=50847856",
-      "points": 712,
-      "comments": 373,
-      "created_ts": 1796956794,
-      "author": "toss1"
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "hn_url": "https://news.ycombinator.com/item?id=50857431",
+      "points": 1406,
+      "comments": 771,
+      "created_ts": 1797015468,
+      "author": "sfkgtbor"
     },
     {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "hn_url": "https://news.ycombinator.com/item?id=50843712",
-      "points": 683,
-      "comments": 373,
-      "created_ts": 1796933586,
-      "author": "gwehrli"
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "hn_url": "https://news.ycombinator.com/item?id=50856761",
+      "points": 569,
+      "comments": 339,
+      "created_ts": 1797012585,
+      "author": "g-b-r"
     },
     {
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50843521",
-      "points": 668,
-      "comments": 222,
-      "created_ts": 1796932907,
-      "author": "nick007"
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50852427",
+      "points": 434,
+      "comments": 129,
+      "created_ts": 1796994814,
+      "author": "johnwards"
     },
     {
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50848787",
-      "points": 628,
-      "comments": 122,
-      "created_ts": 1796965221,
-      "author": "lxe"
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "hn_url": "https://news.ycombinator.com/item?id=50859326",
+      "points": 403,
+      "comments": 178,
+      "created_ts": 1797023571,
+      "author": "waximabbax"
     },
     {
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "hn_url": "https://news.ycombinator.com/item?id=50841026",
-      "points": 534,
-      "comments": 281,
-      "created_ts": 1796923054,
-      "author": "acossta"
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50859578",
+      "points": 383,
+      "comments": 160,
+      "created_ts": 1797024776,
+      "author": "tilt"
     },
     {
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "hn_url": "https://news.ycombinator.com/item?id=50844197",
-      "points": 474,
-      "comments": 450,
-      "created_ts": 1796935723,
-      "author": "speckx"
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "hn_url": "https://news.ycombinator.com/item?id=50857365",
+      "points": 370,
+      "comments": 67,
+      "created_ts": 1797015220,
+      "author": "sourdecor"
     },
     {
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "hn_url": "https://news.ycombinator.com/item?id=50843120",
-      "points": 308,
-      "comments": 26,
-      "created_ts": 1796931457,
-      "author": "shorez"
-    },
-    {
-      "title": "Visualizing code helps a lot",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "hn_url": "https://news.ycombinator.com/item?id=50843876",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "hn_url": "https://news.ycombinator.com/item?id=50859662",
       "points": 302,
-      "comments": 94,
-      "created_ts": 1796934297,
-      "author": "robimoller"
+      "comments": 57,
+      "created_ts": 1797025253,
+      "author": "RachelF"
     },
     {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "hn_url": "https://news.ycombinator.com/item?id=50847550",
-      "points": 301,
-      "comments": 180,
-      "created_ts": 1796954315,
-      "author": "hackthemack"
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "hn_url": "https://news.ycombinator.com/item?id=50853931",
+      "points": 283,
+      "comments": 195,
+      "created_ts": 1797001048,
+      "author": "soheilpro"
     },
     {
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "hn_url": "https://news.ycombinator.com/item?id=50847451",
-      "points": 204,
-      "comments": 153,
-      "created_ts": 1796953326,
-      "author": "mlmonkey"
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50860580",
+      "points": 270,
+      "comments": 62,
+      "created_ts": 1797030641,
+      "author": "rowbin"
     },
     {
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50846306",
-      "points": 203,
-      "comments": 76,
-      "created_ts": 1796945555,
-      "author": "piotrgrabowski"
-    },
-    {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "hn_url": "https://news.ycombinator.com/item?id=50849320",
-      "points": 182,
-      "comments": 94,
-      "created_ts": 1796969966,
-      "author": "kalasoo"
-    },
-    {
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "hn_url": "https://news.ycombinator.com/item?id=50846892",
-      "points": 161,
-      "comments": 56,
-      "created_ts": 1796949096,
-      "author": "lobo_tuerto"
-    },
-    {
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "hn_url": "https://news.ycombinator.com/item?id=50843159",
-      "points": 157,
-      "comments": 19,
-      "created_ts": 1796931570,
-      "author": "wondersky"
-    },
-    {
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "hn_url": "https://news.ycombinator.com/item?id=50850084",
-      "points": 142,
-      "comments": 30,
-      "created_ts": 1796977023,
-      "author": "matteason"
-    },
-    {
-      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "title": "Don McLean has died",
+      "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
       "hn_url": "https://news.ycombinator.com/item?id=50850750",
-      "points": 121,
-      "comments": 51,
+      "points": 268,
+      "comments": 169,
       "created_ts": 1796982148,
       "author": "Bluestein"
+    },
+    {
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50856699",
+      "points": 226,
+      "comments": 133,
+      "created_ts": 1797012342,
+      "author": "andreynering"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "hn_url": "https://news.ycombinator.com/item?id=50861500",
+      "points": 213,
+      "comments": 57,
+      "created_ts": 1797037744,
+      "author": "jdjxicndkso"
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "hn_url": "https://news.ycombinator.com/item?id=50854831",
+      "points": 212,
+      "comments": 102,
+      "created_ts": 1797004635,
+      "author": "Hack3r1729"
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "hn_url": "https://news.ycombinator.com/item?id=50856392",
+      "points": 210,
+      "comments": 61,
+      "created_ts": 1797010952,
+      "author": "gavinray"
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "hn_url": "https://news.ycombinator.com/item?id=50855968",
+      "points": 205,
+      "comments": 39,
+      "created_ts": 1797009176,
+      "author": "mrkn1"
+    },
+    {
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "hn_url": "https://news.ycombinator.com/item?id=50859459",
+      "points": 190,
+      "comments": 50,
+      "created_ts": 1797024204,
+      "author": "lioeters"
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50860362",
+      "points": 160,
+      "comments": 91,
+      "created_ts": 1797029160,
+      "author": "amacneil"
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "hn_url": "https://news.ycombinator.com/item?id=50860741",
+      "points": 105,
+      "comments": 25,
+      "created_ts": 1797031567,
+      "author": "bear_with_me"
     }
   ],
   "ph_today": [
     {
-      "title": "Superintendent",
-      "url": "https://www.producthunt.com/products/superintendent-app",
+      "title": "PdfMaker",
+      "url": "https://www.producthunt.com/products/pdfmaker",
       "tagline": "",
-      "pub_date": "2026-12-10T19:12:33-08:00"
+      "pub_date": "2026-12-07T15:15:06-08:00"
     },
     {
-      "title": "Hronika",
-      "url": "https://www.producthunt.com/products/hronika",
+      "title": "GPT-6.3 Astra",
+      "url": "https://www.producthunt.com/products/openai",
       "tagline": "",
-      "pub_date": "2026-12-07T02:00:43-08:00"
+      "pub_date": "2026-12-11T13:25:35-08:00"
     },
     {
-      "title": "Claude Duet",
-      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "title": "Athletica",
+      "url": "https://www.producthunt.com/products/athletica-3",
       "tagline": "",
-      "pub_date": "2026-12-10T19:40:34-08:00"
+      "pub_date": "2026-12-03T05:46:29-08:00"
     },
     {
-      "title": "Koyal TTS by Plivo",
-      "url": "https://www.producthunt.com/products/plivo",
+      "title": "Zetdva",
+      "url": "https://www.producthunt.com/products/zetdva",
       "tagline": "",
-      "pub_date": "2026-12-08T20:46:33-08:00"
+      "pub_date": "2026-12-07T07:08:51-08:00"
     },
     {
-      "title": "Solar Mini 4.5 by Upstage",
-      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
+      "title": "Roma",
+      "url": "https://www.producthunt.com/products/roma-2",
       "tagline": "",
-      "pub_date": "2026-11-30T21:08:15-08:00"
+      "pub_date": "2026-12-11T07:47:27-08:00"
     },
     {
-      "title": "Nico",
-      "url": "https://www.producthunt.com/products/nico-2",
+      "title": "Echoes",
+      "url": "https://www.producthunt.com/products/echoes-4",
       "tagline": "",
-      "pub_date": "2026-12-09T20:15:53-08:00"
+      "pub_date": "2026-12-07T13:04:51-08:00"
     },
     {
-      "title": "frugl",
-      "url": "https://www.producthunt.com/products/frugl-3",
+      "title": "Veinote",
+      "url": "https://www.producthunt.com/products/veinote",
       "tagline": "",
-      "pub_date": "2026-12-10T06:49:42-08:00"
+      "pub_date": "2026-11-24T19:48:08-08:00"
     },
     {
-      "title": "Altertable.ai",
-      "url": "https://www.producthunt.com/products/altertable",
+      "title": "Weaver",
+      "url": "https://www.producthunt.com/products/weaver-5",
       "tagline": "",
-      "pub_date": "2026-12-01T05:00:38-08:00"
+      "pub_date": "2026-12-10T17:56:00-08:00"
     },
     {
-      "title": "Texthyper",
-      "url": "https://www.producthunt.com/products/texthyper",
+      "title": "SnapDraw 2.0",
+      "url": "https://www.producthunt.com/products/snapdraw",
       "tagline": "",
-      "pub_date": "2026-12-10T08:45:30-08:00"
+      "pub_date": "2026-12-05T06:59:08-08:00"
     },
     {
-      "title": "Brandfetch for ChatGPT",
-      "url": "https://www.producthunt.com/products/brandfetch",
+      "title": "ScreenFit",
+      "url": "https://www.producthunt.com/products/screenfit",
       "tagline": "",
-      "pub_date": "2026-12-10T12:23:53-08:00"
+      "pub_date": "2026-11-16T23:43:04-08:00"
     },
     {
-      "title": "Vibe Kids",
-      "url": "https://www.producthunt.com/products/vibe-kids",
+      "title": "Tabifai",
+      "url": "https://www.producthunt.com/products/tabifai",
       "tagline": "",
-      "pub_date": "2026-12-10T12:23:41-08:00"
+      "pub_date": "2026-10-29T04:23:20-07:00"
+    },
+    {
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "tagline": "",
+      "pub_date": "2026-12-06T11:31:19-08:00"
+    },
+    {
+      "title": "Hipshot",
+      "url": "https://www.producthunt.com/products/hipshot",
+      "tagline": "",
+      "pub_date": "2026-12-06T21:59:50-08:00"
+    },
+    {
+      "title": "BugSnap",
+      "url": "https://www.producthunt.com/products/bugsnap-2",
+      "tagline": "",
+      "pub_date": "2026-12-04T21:08:14-08:00"
+    },
+    {
+      "title": "Wenya",
+      "url": "https://www.producthunt.com/products/wenya",
+      "tagline": "",
+      "pub_date": "2026-12-04T10:36:53-08:00"
+    },
+    {
+      "title": "Amazon Trainium3SR",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+      "tagline": "",
+      "pub_date": "2026-12-02T10:04:17-08:00"
+    },
+    {
+      "title": "Sonura 1.0",
+      "url": "https://www.producthunt.com/products/sonura",
+      "tagline": "",
+      "pub_date": "2026-11-26T02:32:22-08:00"
+    },
+    {
+      "title": "Tickabee",
+      "url": "https://www.producthunt.com/products/tickabee",
+      "tagline": "",
+      "pub_date": "2026-11-10T09:48:26-08:00"
+    },
+    {
+      "title": "KanaSensei",
+      "url": "https://www.producthunt.com/products/kanasensei",
+      "tagline": "",
+      "pub_date": "2026-12-03T04:34:51-08:00"
+    },
+    {
+      "title": "SidePulse",
+      "url": "https://www.producthunt.com/products/sidepulse",
+      "tagline": "",
+      "pub_date": "2026-10-16T02:12:46-07:00"
+    },
+    {
+      "title": "Plooi",
+      "url": "https://www.producthunt.com/products/plooi",
+      "tagline": "",
+      "pub_date": "2026-12-02T12:04:57-08:00"
+    },
+    {
+      "title": "Pocket Clear",
+      "url": "https://www.producthunt.com/products/pocket-clear-2",
+      "tagline": "",
+      "pub_date": "2026-12-08T10:38:47-08:00"
+    },
+    {
+      "title": "ScreenRide for Tesla",
+      "url": "https://www.producthunt.com/products/screenride-for-tesla",
+      "tagline": "",
+      "pub_date": "2026-12-07T17:59:27-08:00"
+    },
+    {
+      "title": "Tappla",
+      "url": "https://www.producthunt.com/products/tappla",
+      "tagline": "",
+      "pub_date": "2026-11-26T03:26:33-08:00"
+    },
+    {
+      "title": "horin",
+      "url": "https://www.producthunt.com/products/horin",
+      "tagline": "",
+      "pub_date": "2026-12-05T16:49:58-08:00"
     },
     {
       "title": "Claude Explore",
@@ -269,46 +380,10 @@
       "pub_date": "2026-12-09T12:23:10-08:00"
     },
     {
-      "title": "Pane",
-      "url": "https://www.producthunt.com/products/pane-3",
+      "title": "frugl",
+      "url": "https://www.producthunt.com/products/frugl-3",
       "tagline": "",
-      "pub_date": "2026-12-10T21:13:13-08:00"
-    },
-    {
-      "title": "Nitrobase",
-      "url": "https://www.producthunt.com/products/nitrobase-2",
-      "tagline": "",
-      "pub_date": "2026-12-09T18:30:25-08:00"
-    },
-    {
-      "title": "Upcycle",
-      "url": "https://www.producthunt.com/products/upcycle",
-      "tagline": "",
-      "pub_date": "2026-12-02T05:16:36-08:00"
-    },
-    {
-      "title": "TouchBar Layers",
-      "url": "https://www.producthunt.com/products/touchbar-layers",
-      "tagline": "",
-      "pub_date": "2026-12-10T00:07:31-08:00"
-    },
-    {
-      "title": "SKYWALL",
-      "url": "https://www.producthunt.com/products/skywall-2",
-      "tagline": "",
-      "pub_date": "2026-12-10T04:02:00-08:00"
-    },
-    {
-      "title": "Behavly",
-      "url": "https://www.producthunt.com/products/behavly-2",
-      "tagline": "",
-      "pub_date": "2026-12-10T09:40:36-08:00"
-    },
-    {
-      "title": "Clarify Signals",
-      "url": "https://www.producthunt.com/products/clarify-6",
-      "tagline": "",
-      "pub_date": "2026-12-10T09:42:18-08:00"
+      "pub_date": "2026-12-10T06:49:42-08:00"
     },
     {
       "title": "OpenNetMeter",
@@ -317,64 +392,16 @@
       "pub_date": "2026-12-10T02:19:53-08:00"
     },
     {
-      "title": "Tacit Headphones",
-      "url": "https://www.producthunt.com/products/tacit-headphones",
+      "title": "Behavly",
+      "url": "https://www.producthunt.com/products/behavly-2",
       "tagline": "",
-      "pub_date": "2026-12-01T09:04:55-08:00"
+      "pub_date": "2026-12-10T09:40:36-08:00"
     },
     {
-      "title": "Qwen-SVG",
-      "url": "https://www.producthunt.com/products/qwen4-max-preview",
+      "title": "Superintendent",
+      "url": "https://www.producthunt.com/products/superintendent-app",
       "tagline": "",
-      "pub_date": "2026-12-10T05:05:29-08:00"
-    },
-    {
-      "title": "Sarastus",
-      "url": "https://www.producthunt.com/products/sarastus",
-      "tagline": "",
-      "pub_date": "2026-12-08T04:01:08-08:00"
-    },
-    {
-      "title": "Lumo Code",
-      "url": "https://www.producthunt.com/products/proton-2",
-      "tagline": "",
-      "pub_date": "2026-12-10T23:10:11-08:00"
-    },
-    {
-      "title": "Exa 3.1",
-      "url": "https://www.producthunt.com/products/exa-ai",
-      "tagline": "",
-      "pub_date": "2026-12-10T11:13:47-08:00"
-    },
-    {
-      "title": "Ownfeed 2.0",
-      "url": "https://www.producthunt.com/products/ownfeed",
-      "tagline": "",
-      "pub_date": "2026-12-07T07:17:00-08:00"
-    },
-    {
-      "title": "AI Search Console by Writesonic",
-      "url": "https://www.producthunt.com/products/writesonic-2",
-      "tagline": "",
-      "pub_date": "2026-12-09T22:01:27-08:00"
-    },
-    {
-      "title": "Programmable Tooltip for Mac",
-      "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
-      "tagline": "",
-      "pub_date": "2026-12-09T18:41:47-08:00"
-    },
-    {
-      "title": "Smooth AI",
-      "url": "https://www.producthunt.com/products/smooth-ai-2",
-      "tagline": "",
-      "pub_date": "2026-11-11T18:04:38-08:00"
-    },
-    {
-      "title": "Encore",
-      "url": "https://www.producthunt.com/products/encore-3",
-      "tagline": "",
-      "pub_date": "2026-12-09T08:35:46-08:00"
+      "pub_date": "2026-12-10T19:12:33-08:00"
     }
   ]
 }

@@ -1,407 +1,308 @@
 {
-  "generated_at": "2026-12-13T03:39:00.539Z",
+  "generated_at": "2026-12-13T20:42:01.981Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "hn_url": "https://news.ycombinator.com/item?id=50864434",
-      "points": 221,
-      "comments": 130,
-      "created_ts": 1797071710,
-      "author": "plainprince"
-    },
-    {
-      "title": "Show HN: No Slop UI",
-      "url": "https://no-slop-ui.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50865101",
-      "points": 126,
-      "comments": 99,
-      "created_ts": 1797078880,
-      "author": "LeoStehlik"
-    },
-    {
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "url": "https://github.com/Azzurriii/egron",
-      "hn_url": "https://news.ycombinator.com/item?id=50865651",
-      "points": 85,
-      "comments": 33,
-      "created_ts": 1797084384,
-      "author": "azzurriii"
-    },
-    {
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50863119",
-      "points": 82,
-      "comments": 43,
-      "created_ts": 1797056585,
-      "author": "hzqtc"
-    },
-    {
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "hn_url": "https://news.ycombinator.com/item?id=50868134",
-      "points": 80,
-      "comments": 27,
-      "created_ts": 1797100546,
-      "author": "tuct"
-    },
-    {
-      "title": "Show HN: Hacker News Power Tools",
-      "url": "https://veeragoni.github.io/hackernews-powertools/",
-      "hn_url": "https://news.ycombinator.com/item?id=50867755",
-      "points": 35,
-      "comments": 22,
-      "created_ts": 1797098310,
-      "author": "veeragoni"
-    },
-    {
-      "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
-      "url": "https://github.com/ch-bas/rocketbox-threejs",
-      "hn_url": "https://news.ycombinator.com/item?id=50868786",
-      "points": 34,
-      "comments": 5,
-      "created_ts": 1797104328,
-      "author": "amigo7"
-    },
-    {
-      "title": "Show HN: Offidia – Offline Notion alternative in a single HTML file",
-      "url": "https://github.com/cr545l/offidia",
-      "hn_url": "https://news.ycombinator.com/item?id=50865776",
-      "points": 24,
-      "comments": 7,
-      "created_ts": 1797085294,
-      "author": "cr545l"
-    },
-    {
-      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
-      "url": "https://github.com/victorcarrico/oiapeda",
-      "hn_url": "https://news.ycombinator.com/item?id=50868442",
-      "points": 19,
-      "comments": 13,
-      "created_ts": 1797102424,
-      "author": "vcarrico"
-    },
-    {
-      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
-      "url": "https://cribbinsb.github.io/nanocodec/",
-      "hn_url": "https://news.ycombinator.com/item?id=50866957",
-      "points": 14,
-      "comments": 2,
-      "created_ts": 1797093409,
-      "author": "bernandocribben"
-    },
-    {
-      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-      "url": "https://www.signalandnoise.email/projects/geb-astra/",
-      "hn_url": "https://news.ycombinator.com/item?id=50862998",
-      "points": 13,
-      "comments": 9,
-      "created_ts": 1797054729,
-      "author": "synthiacipher"
-    },
-    {
-      "title": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
-      "url": "https://github.com/r3drun3/loop",
-      "hn_url": "https://news.ycombinator.com/item?id=50867299",
+      "title": "Show HN: Technomachina – A techno music generator running in the browser",
+      "url": "https://technomachina.surge.sh/",
+      "hn_url": "https://news.ycombinator.com/item?id=50877124",
       "points": 12,
+      "comments": 3,
+      "created_ts": 1797173738,
+      "author": "stagas"
+    },
+    {
+      "title": "Show HN: Local Git hook for active code review (Help needed)",
+      "url": "https://afonsopaiva.github.io/kanko/",
+      "hn_url": "https://news.ycombinator.com/item?id=50872399",
+      "points": 11,
       "comments": 0,
-      "created_ts": 1797095687,
-      "author": "zed33r"
+      "created_ts": 1797130692,
+      "author": "paiva01"
     }
   ],
   "hn_front": [
     {
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "hn_url": "https://news.ycombinator.com/item?id=50867875",
-      "points": 502,
-      "comments": 481,
-      "created_ts": 1797099074,
-      "author": "asdfologist"
-    },
-    {
       "title": "I found re-used images in Alzheimer's papers",
       "url": "https://science.caseyhandmer.com/alzheimers/",
       "hn_url": "https://news.ycombinator.com/item?id=50870018",
-      "points": 356,
-      "comments": 157,
+      "points": 684,
+      "comments": 311,
       "created_ts": 1797111888,
       "author": "momentmaker"
     },
     {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "hn_url": "https://news.ycombinator.com/item?id=50867581",
-      "points": 290,
-      "comments": 89,
-      "created_ts": 1797097367,
-      "author": "throwaway887228"
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "hn_url": "https://news.ycombinator.com/item?id=50872798",
+      "points": 535,
+      "comments": 1035,
+      "created_ts": 1797135407,
+      "author": "joddystreet"
     },
     {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "hn_url": "https://news.ycombinator.com/item?id=50867196",
-      "points": 290,
-      "comments": 58,
-      "created_ts": 1797094970,
-      "author": "coconutrandom"
-    },
-    {
-      "title": "Ask HN: What are your favorite niche books?",
-      "url": "https://news.ycombinator.com/item?id=50865757",
-      "hn_url": "https://news.ycombinator.com/item?id=50865757",
-      "points": 270,
-      "comments": 348,
-      "created_ts": 1797085154,
-      "author": "Rocka24"
-    },
-    {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "title": "The extended Riemann hypothesis",
       "url": "https://math.mit.edu/~drew/erh/",
       "hn_url": "https://news.ycombinator.com/item?id=50870672",
-      "points": 215,
-      "comments": 128,
+      "points": 458,
+      "comments": 273,
       "created_ts": 1797115726,
       "author": "pelican0"
     },
     {
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "hn_url": "https://news.ycombinator.com/item?id=50867211",
-      "points": 185,
+      "title": "Apple's password reset is offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50875702",
+      "points": 342,
+      "comments": 188,
+      "created_ts": 1797165447,
+      "author": "sandebert"
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "hn_url": "https://news.ycombinator.com/item?id=50874752",
+      "points": 325,
+      "comments": 179,
+      "created_ts": 1797158007,
+      "author": "hubraumhugo"
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "hn_url": "https://news.ycombinator.com/item?id=50873078",
+      "points": 318,
+      "comments": 220,
+      "created_ts": 1797139307,
+      "author": "rurban"
+    },
+    {
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "hn_url": "https://news.ycombinator.com/item?id=50876802",
+      "points": 272,
       "comments": 137,
-      "created_ts": 1797095095,
-      "author": "coryalthoff"
+      "created_ts": 1797172094,
+      "author": "dalvrosa"
     },
     {
-      "title": "Where we live, and where we don't",
-      "url": "https://wherewelive.bogachev.fr/",
-      "hn_url": "https://news.ycombinator.com/item?id=50866224",
-      "points": 162,
-      "comments": 66,
-      "created_ts": 1797088230,
-      "author": "jonbaer"
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "hn_url": "https://news.ycombinator.com/item?id=50876644",
+      "points": 240,
+      "comments": 113,
+      "created_ts": 1797171278,
+      "author": "kotrys_bartas"
     },
     {
-      "title": "Cat Petting Simulator",
-      "url": "https://pet-the-cat.pages.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50869171",
-      "points": 152,
-      "comments": 60,
-      "created_ts": 1797106767,
-      "author": "cainxinth"
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "hn_url": "https://news.ycombinator.com/item?id=50875205",
+      "points": 205,
+      "comments": 98,
+      "created_ts": 1797161443,
+      "author": "giuliomagnifico"
     },
     {
-      "title": "QEMU is wasting your time",
-      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-      "hn_url": "https://news.ycombinator.com/item?id=50867684",
-      "points": 151,
-      "comments": 63,
-      "created_ts": 1797097928,
-      "author": "ingve"
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "hn_url": "https://news.ycombinator.com/item?id=50876782",
+      "points": 184,
+      "comments": 31,
+      "created_ts": 1797171980,
+      "author": "thepirateface"
     },
     {
-      "title": "Show HN: No Slop UI",
-      "url": "https://no-slop-ui.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50865101",
-      "points": 126,
-      "comments": 99,
-      "created_ts": 1797078880,
-      "author": "LeoStehlik"
-    },
-    {
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "url": "https://github.com/dadanobel/ptolemy",
-      "hn_url": "https://news.ycombinator.com/item?id=50866006",
-      "points": 106,
-      "comments": 33,
-      "created_ts": 1797086773,
-      "author": "ranger_danger"
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "hn_url": "https://news.ycombinator.com/item?id=50879862",
+      "points": 136,
+      "comments": 117,
+      "created_ts": 1797188766,
+      "author": "theanonymousone"
     }
   ],
   "ph_today": [
     {
-      "title": "Wenya",
-      "url": "https://www.producthunt.com/products/wenya",
+      "title": "CabinCRM",
+      "url": "https://www.producthunt.com/products/cabincrm",
       "tagline": "",
-      "pub_date": "2026-12-04T10:36:53-08:00"
+      "pub_date": "2026-12-12T01:01:27-08:00"
     },
     {
-      "title": "horin",
-      "url": "https://www.producthunt.com/products/horin",
+      "title": "Kite",
+      "url": "https://www.producthunt.com/products/kite-14",
       "tagline": "",
-      "pub_date": "2026-12-05T16:49:58-08:00"
+      "pub_date": "2026-12-12T00:28:57-08:00"
     },
     {
-      "title": "SidePulse",
-      "url": "https://www.producthunt.com/products/sidepulse",
+      "title": "ArtifactKit",
+      "url": "https://www.producthunt.com/products/artifactkit",
       "tagline": "",
-      "pub_date": "2026-10-16T02:12:46-07:00"
+      "pub_date": "2026-12-04T03:51:13-08:00"
     },
     {
-      "title": "Tabifai",
-      "url": "https://www.producthunt.com/products/tabifai",
+      "title": "Collections",
+      "url": "https://www.producthunt.com/products/collections-2",
       "tagline": "",
-      "pub_date": "2026-10-29T04:23:20-07:00"
+      "pub_date": "2026-11-17T17:47:16-08:00"
     },
     {
-      "title": "Tickabee",
-      "url": "https://www.producthunt.com/products/tickabee",
+      "title": "Aucert",
+      "url": "https://www.producthunt.com/products/aucert",
       "tagline": "",
-      "pub_date": "2026-11-10T09:48:26-08:00"
+      "pub_date": "2026-12-11T09:21:37-08:00"
     },
     {
-      "title": "Plooi",
-      "url": "https://www.producthunt.com/products/plooi",
+      "title": "SideGlass",
+      "url": "https://www.producthunt.com/products/sideglass-2",
       "tagline": "",
-      "pub_date": "2026-12-02T12:04:57-08:00"
+      "pub_date": "2026-11-16T03:07:55-08:00"
     },
     {
-      "title": "Pocket Clear",
-      "url": "https://www.producthunt.com/products/pocket-clear-2",
+      "title": "LockView",
+      "url": "https://www.producthunt.com/products/lockview",
       "tagline": "",
-      "pub_date": "2026-12-08T10:38:47-08:00"
+      "pub_date": "2026-12-10T18:05:37-08:00"
     },
     {
-      "title": "Athletica",
-      "url": "https://www.producthunt.com/products/athletica-3",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
       "tagline": "",
-      "pub_date": "2026-12-03T05:46:29-08:00"
+      "pub_date": "2026-12-11T22:51:14-08:00"
     },
     {
-      "title": "Weaver",
-      "url": "https://www.producthunt.com/products/weaver-5",
+      "title": "Wormhole",
+      "url": "https://www.producthunt.com/products/wormhole-2",
       "tagline": "",
-      "pub_date": "2026-12-10T17:56:00-08:00"
+      "pub_date": "2026-11-12T06:18:41-08:00"
     },
     {
-      "title": "Veinote",
-      "url": "https://www.producthunt.com/products/veinote",
+      "title": "Matter Mail",
+      "url": "https://www.producthunt.com/products/matter-mail",
       "tagline": "",
-      "pub_date": "2026-11-24T19:48:08-08:00"
+      "pub_date": "2026-12-07T14:59:33-08:00"
     },
     {
-      "title": "SoloRiff",
-      "url": "https://www.producthunt.com/products/soloriff",
+      "title": "Gemini Transcribe 1 &amp; Live 1",
+      "url": "https://www.producthunt.com/products/gemini-6",
       "tagline": "",
-      "pub_date": "2026-12-11T07:43:21-08:00"
+      "pub_date": "2026-12-10T09:12:43-08:00"
     },
     {
-      "title": "Tappla",
-      "url": "https://www.producthunt.com/products/tappla",
+      "title": "DocsAlot Support Widget",
+      "url": "https://www.producthunt.com/products/docsalot-2",
       "tagline": "",
-      "pub_date": "2026-11-26T03:26:33-08:00"
+      "pub_date": "2026-12-11T14:23:47-08:00"
     },
     {
-      "title": "Hipshot",
-      "url": "https://www.producthunt.com/products/hipshot",
+      "title": "kotodayori",
+      "url": "https://www.producthunt.com/products/kotodayori",
       "tagline": "",
-      "pub_date": "2026-12-06T21:59:50-08:00"
+      "pub_date": "2026-11-16T06:57:25-08:00"
     },
     {
-      "title": "Amazon Trainium3SR",
-      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+      "title": "Trash Day",
+      "url": "https://www.producthunt.com/products/trash-day-3",
       "tagline": "",
-      "pub_date": "2026-12-02T10:04:17-08:00"
+      "pub_date": "2026-12-01T11:11:40-08:00"
     },
     {
-      "title": "Roma",
-      "url": "https://www.producthunt.com/products/roma-2",
+      "title": "Nimbra",
+      "url": "https://www.producthunt.com/products/nimbra",
       "tagline": "",
-      "pub_date": "2026-12-11T07:47:27-08:00"
+      "pub_date": "2026-11-29T05:27:41-08:00"
     },
     {
-      "title": "SnapDraw 2.0",
-      "url": "https://www.producthunt.com/products/snapdraw",
+      "title": "Treehouse",
+      "url": "https://www.producthunt.com/products/treehouse-2",
       "tagline": "",
-      "pub_date": "2026-12-05T06:59:08-08:00"
+      "pub_date": "2026-11-27T13:12:58-08:00"
     },
     {
-      "title": "Zetdva",
-      "url": "https://www.producthunt.com/products/zetdva",
+      "title": "SoftSync",
+      "url": "https://www.producthunt.com/products/softsync",
       "tagline": "",
-      "pub_date": "2026-12-07T07:08:51-08:00"
+      "pub_date": "2026-11-08T13:40:23-08:00"
     },
     {
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
+      "title": "LittlePost",
+      "url": "https://www.producthunt.com/products/littlepost",
       "tagline": "",
-      "pub_date": "2026-12-06T11:31:19-08:00"
+      "pub_date": "2026-12-12T05:58:34-08:00"
     },
     {
-      "title": "ScreenRide for Tesla",
-      "url": "https://www.producthunt.com/products/screenride-for-tesla",
+      "title": "Metroskop",
+      "url": "https://www.producthunt.com/products/metroskop",
       "tagline": "",
-      "pub_date": "2026-12-07T17:59:27-08:00"
+      "pub_date": "2026-10-16T03:52:22-07:00"
     },
     {
-      "title": "PdfMaker",
-      "url": "https://www.producthunt.com/products/pdfmaker",
+      "title": "Termphin",
+      "url": "https://www.producthunt.com/products/termphin",
       "tagline": "",
-      "pub_date": "2026-12-07T15:15:06-08:00"
+      "pub_date": "2026-11-30T12:30:25-08:00"
     },
     {
-      "title": "POKO",
-      "url": "https://www.producthunt.com/products/poko",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
       "tagline": "",
-      "pub_date": "2026-12-11T23:15:34-08:00"
+      "pub_date": "2026-12-07T17:52:30-08:00"
     },
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://www.producthunt.com/products/openai",
+      "title": "BrewPing",
+      "url": "https://www.producthunt.com/products/brewping",
       "tagline": "",
-      "pub_date": "2026-12-11T13:25:35-08:00"
+      "pub_date": "2026-12-06T22:07:32-08:00"
     },
     {
-      "title": "Sonura 1.0",
-      "url": "https://www.producthunt.com/products/sonura",
+      "title": "VORP",
+      "url": "https://www.producthunt.com/products/vorp",
       "tagline": "",
-      "pub_date": "2026-11-26T02:32:22-08:00"
+      "pub_date": "2026-12-03T21:09:52-08:00"
     },
     {
-      "title": "Echoes",
-      "url": "https://www.producthunt.com/products/echoes-4",
+      "title": "Quite Handy",
+      "url": "https://www.producthunt.com/products/quite-handy",
       "tagline": "",
-      "pub_date": "2026-12-07T13:04:51-08:00"
+      "pub_date": "2026-12-04T00:20:17-08:00"
     },
     {
-      "title": "BugSnap",
-      "url": "https://www.producthunt.com/products/bugsnap-2",
+      "title": "PATCH SHELF",
+      "url": "https://www.producthunt.com/products/patch-shelf",
       "tagline": "",
-      "pub_date": "2026-12-04T21:08:14-08:00"
+      "pub_date": "2026-12-07T21:10:59-08:00"
     },
     {
-      "title": "KanaSensei",
-      "url": "https://www.producthunt.com/products/kanasensei",
+      "title": "Google MedGemma 2",
+      "url": "https://www.producthunt.com/products/google",
       "tagline": "",
-      "pub_date": "2026-12-03T04:34:51-08:00"
+      "pub_date": "2026-12-03T09:10:40-08:00"
     },
     {
-      "title": "ScreenFit",
-      "url": "https://www.producthunt.com/products/screenfit",
+      "title": "Joynubi",
+      "url": "https://www.producthunt.com/products/joynubi",
       "tagline": "",
-      "pub_date": "2026-11-16T23:43:04-08:00"
+      "pub_date": "2026-11-17T07:29:52-08:00"
     },
     {
-      "title": "frugl",
-      "url": "https://www.producthunt.com/products/frugl-3",
+      "title": "ScrubiMail",
+      "url": "https://www.producthunt.com/products/scrubimail",
       "tagline": "",
-      "pub_date": "2026-12-10T06:49:42-08:00"
+      "pub_date": "2026-12-07T05:33:04-08:00"
     },
     {
-      "title": "SKYWALL",
-      "url": "https://www.producthunt.com/products/skywall-2",
+      "title": "LocalBrief",
+      "url": "https://www.producthunt.com/products/localbrief",
       "tagline": "",
-      "pub_date": "2026-12-10T04:02:00-08:00"
+      "pub_date": "2026-12-07T18:13:44-08:00"
     },
     {
-      "title": "Altertable.ai",
-      "url": "https://www.producthunt.com/products/altertable",
+      "title": "yPrompt",
+      "url": "https://www.producthunt.com/products/yprompt",
       "tagline": "",
-      "pub_date": "2026-12-01T05:00:38-08:00"
+      "pub_date": "2026-12-07T11:38:17-08:00"
     }
   ]
 }

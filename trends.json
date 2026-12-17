@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:07:06.750Z",
+  "generated_at": "2026-12-17T12:10:37.117Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
@@ -7,25 +7,16 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "hn_url": "https://news.ycombinator.com/item?id=50927560",
-      "points": 174,
-      "comments": 41,
+      "points": 339,
+      "comments": 86,
       "created_ts": 1797462145,
       "author": "pmandelstein"
-    },
-    {
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "hn_url": "https://news.ycombinator.com/item?id=50914988",
-      "points": 122,
-      "comments": 30,
-      "created_ts": 1797396223,
-      "author": "1sairajbalaji"
     },
     {
       "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
       "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
       "hn_url": "https://news.ycombinator.com/item?id=50919111",
-      "points": 104,
+      "points": 105,
       "comments": 6,
       "created_ts": 1797426615,
       "author": "coding-maniac"
@@ -34,28 +25,37 @@
       "title": "Show HN: A relief map you can pour water on",
       "url": "https://tactile.earth/cloudburst/",
       "hn_url": "https://news.ycombinator.com/item?id=50924255",
-      "points": 75,
-      "comments": 12,
+      "points": 87,
+      "comments": 13,
       "created_ts": 1797447669,
       "author": "andyszy"
     },
     {
-      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-      "url": "https://github.com/yazinsai/localgpt",
-      "hn_url": "https://news.ycombinator.com/item?id=50914919",
-      "points": 39,
-      "comments": 13,
-      "created_ts": 1797395752,
-      "author": "yazinsai"
+      "title": "Show HN: Math 3.0 – Math textbooks with Lean",
+      "url": "https://math3.tamnd.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50932503",
+      "points": 12,
+      "comments": 2,
+      "created_ts": 1797494516,
+      "author": "tamnd"
     },
     {
-      "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
-      "url": "https://television.wiki/",
-      "hn_url": "https://news.ycombinator.com/item?id=50916764",
-      "points": 17,
-      "comments": 17,
-      "created_ts": 1797411462,
-      "author": "albtaiuti"
+      "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "url": "https://github.com/arden-hq/arden",
+      "hn_url": "https://news.ycombinator.com/item?id=50927116",
+      "points": 12,
+      "comments": 1,
+      "created_ts": 1797459519,
+      "author": "pos1mortem"
+    },
+    {
+      "title": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)",
+      "url": "https://github.com/sohamw03/media-search",
+      "hn_url": "https://news.ycombinator.com/item?id=50923482",
+      "points": 11,
+      "comments": 1,
+      "created_ts": 1797444851,
+      "author": "sohamw03"
     }
   ],
   "hn_front": [
@@ -63,44 +63,35 @@
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
       "hn_url": "https://news.ycombinator.com/item?id=50924202",
-      "points": 2575,
-      "comments": 633,
+      "points": 3381,
+      "comments": 815,
       "created_ts": 1797447520,
       "author": "jarboot"
-    },
-    {
-      "title": "I don't want your goddamn Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "hn_url": "https://news.ycombinator.com/item?id=50927814",
-      "points": 1158,
-      "comments": 523,
-      "created_ts": 1797463720,
-      "author": "pupppet"
-    },
-    {
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "hn_url": "https://news.ycombinator.com/item?id=50925154",
-      "points": 814,
-      "comments": 247,
-      "created_ts": 1797451105,
-      "author": "todsacerdoti"
     },
     {
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": "https://news.ycombinator.com/item?id=50927980",
       "hn_url": "https://news.ycombinator.com/item?id=50927980",
-      "points": 683,
-      "comments": 272,
+      "points": 1752,
+      "comments": 674,
       "created_ts": 1797464686,
       "author": "slopinthebag"
+    },
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50925154",
+      "points": 1348,
+      "comments": 365,
+      "created_ts": 1797451105,
+      "author": "todsacerdoti"
     },
     {
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "hn_url": "https://news.ycombinator.com/item?id=50921547",
-      "points": 661,
-      "comments": 307,
+      "points": 713,
+      "comments": 327,
       "created_ts": 1797437008,
       "author": "acossta"
     },
@@ -108,327 +99,318 @@
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "hn_url": "https://news.ycombinator.com/item?id=50920909",
-      "points": 459,
-      "comments": 120,
+      "points": 534,
+      "comments": 139,
       "created_ts": 1797434346,
       "author": "alfanick"
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "hn_url": "https://news.ycombinator.com/item?id=50921788",
-      "points": 449,
-      "comments": 343,
-      "created_ts": 1797438123,
-      "author": "deroe"
-    },
-    {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "hn_url": "https://news.ycombinator.com/item?id=50920167",
-      "points": 447,
-      "comments": 207,
-      "created_ts": 1797431354,
-      "author": "frizlab"
     },
     {
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "hn_url": "https://news.ycombinator.com/item?id=50921804",
-      "points": 410,
-      "comments": 183,
+      "points": 530,
+      "comments": 219,
       "created_ts": 1797438197,
       "author": "eigenBasis"
     },
     {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "hn_url": "https://news.ycombinator.com/item?id=50924548",
-      "points": 376,
-      "comments": 103,
-      "created_ts": 1797448780,
-      "author": "MrFinch"
-    },
-    {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "hn_url": "https://news.ycombinator.com/item?id=50923985",
-      "points": 300,
-      "comments": 79,
-      "created_ts": 1797446747,
-      "author": "wondersky"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "hn_url": "https://news.ycombinator.com/item?id=50925298",
-      "points": 258,
-      "comments": 103,
-      "created_ts": 1797451645,
-      "author": "acossta"
-    },
-    {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "hn_url": "https://news.ycombinator.com/item?id=50928210",
-      "points": 189,
-      "comments": 62,
-      "created_ts": 1797465872,
-      "author": "MarcScott"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=50927560",
-      "points": 174,
-      "comments": 41,
-      "created_ts": 1797462145,
-      "author": "pmandelstein"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "hn_url": "https://news.ycombinator.com/item?id=50925121",
-      "points": 173,
-      "comments": 107,
-      "created_ts": 1797450961,
-      "author": "xd"
-    },
-    {
-      "title": "Xorg-Server 26.1.0",
-      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50925118",
-      "points": 148,
-      "comments": 69,
-      "created_ts": 1797450958,
-      "author": "marmight"
-    },
-    {
-      "title": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "hn_url": "https://news.ycombinator.com/item?id=50925648",
-      "points": 145,
-      "comments": 64,
-      "created_ts": 1797453113,
-      "author": "nthypes"
-    },
-    {
-      "title": "SDR32 – A Modern RTL-SDR Alternative",
-      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-      "hn_url": "https://news.ycombinator.com/item?id=50923155",
-      "points": 145,
-      "comments": 38,
-      "created_ts": 1797443652,
-      "author": "zdw"
-    },
-    {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50924467",
-      "points": 139,
-      "comments": 99,
-      "created_ts": 1797448505,
-      "author": "throwway262515"
-    },
-    {
-      "title": "What's using all my System Data on iOS?",
-      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-      "hn_url": "https://news.ycombinator.com/item?id=50921498",
-      "points": 137,
-      "comments": 50,
-      "created_ts": 1797436810,
-      "author": "skimberk1"
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "hn_url": "https://news.ycombinator.com/item?id=50921788",
+      "points": 510,
+      "comments": 379,
+      "created_ts": 1797438123,
+      "author": "deroe"
     },
     {
       "title": "Windscribe Is Leaving Canada",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "hn_url": "https://news.ycombinator.com/item?id=50926931",
-      "points": 134,
-      "comments": 16,
+      "points": 509,
+      "comments": 98,
       "created_ts": 1797458748,
       "author": "sdko"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "hn_url": "https://news.ycombinator.com/item?id=50924548",
+      "points": 492,
+      "comments": 136,
+      "created_ts": 1797448780,
+      "author": "MrFinch"
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "hn_url": "https://news.ycombinator.com/item?id=50920167",
+      "points": 488,
+      "comments": 234,
+      "created_ts": 1797431354,
+      "author": "frizlab"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "hn_url": "https://news.ycombinator.com/item?id=50928210",
+      "points": 470,
+      "comments": 174,
+      "created_ts": 1797465872,
+      "author": "MarcScott"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "hn_url": "https://news.ycombinator.com/item?id=50923985",
+      "points": 380,
+      "comments": 95,
+      "created_ts": 1797446747,
+      "author": "wondersky"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50927560",
+      "points": 339,
+      "comments": 86,
+      "created_ts": 1797462145,
+      "author": "pmandelstein"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "hn_url": "https://news.ycombinator.com/item?id=50925298",
+      "points": 326,
+      "comments": 121,
+      "created_ts": 1797451645,
+      "author": "acossta"
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "hn_url": "https://news.ycombinator.com/item?id=50925121",
+      "points": 303,
+      "comments": 186,
+      "created_ts": 1797450961,
+      "author": "xd"
+    },
+    {
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "hn_url": "https://news.ycombinator.com/item?id=50921498",
+      "points": 238,
+      "comments": 74,
+      "created_ts": 1797436810,
+      "author": "skimberk1"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "hn_url": "https://news.ycombinator.com/item?id=50928992",
+      "points": 212,
+      "comments": 54,
+      "created_ts": 1797469928,
+      "author": "wondersky"
+    },
+    {
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "hn_url": "https://news.ycombinator.com/item?id=50925648",
+      "points": 196,
+      "comments": 83,
+      "created_ts": 1797453113,
+      "author": "nthypes"
+    },
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "hn_url": "https://news.ycombinator.com/item?id=50933107",
+      "points": 178,
+      "comments": 84,
+      "created_ts": 1797499092,
+      "author": "busssard"
     }
   ],
   "ph_today": [
     {
-      "title": "Google Lyria 4",
+      "title": "Metergraph Fine Tuned Models",
+      "url": "https://www.producthunt.com/products/metergraph",
+      "tagline": "",
+      "pub_date": "2026-12-16T17:31:27-08:00"
+    },
+    {
+      "title": "Google Maps Driving Simulator",
+      "url": "https://www.producthunt.com/products/google-maps-driving-simulator",
+      "tagline": "",
+      "pub_date": "2026-12-16T17:04:35-08:00"
+    },
+    {
+      "title": "Mailspring 2.0",
+      "url": "https://www.producthunt.com/products/mailspring",
+      "tagline": "",
+      "pub_date": "2026-12-16T08:40:35-08:00"
+    },
+    {
+      "title": "ZPLAYER",
+      "url": "https://www.producthunt.com/products/zplayer",
+      "tagline": "",
+      "pub_date": "2026-12-16T07:28:29-08:00"
+    },
+    {
+      "title": "Asa: Calendar",
+      "url": "https://www.producthunt.com/products/asa-calendar",
+      "tagline": "",
+      "pub_date": "2026-12-16T02:11:37-08:00"
+    },
+    {
+      "title": "Bezelcut",
+      "url": "https://www.producthunt.com/products/bezelcut",
+      "tagline": "",
+      "pub_date": "2026-12-15T01:58:10-08:00"
+    },
+    {
+      "title": "Madiroom Studio",
+      "url": "https://www.producthunt.com/products/madiroom-studio",
+      "tagline": "",
+      "pub_date": "2026-12-10T19:48:42-08:00"
+    },
+    {
+      "title": "Security Testing for Replit, Claude Code",
+      "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+      "tagline": "",
+      "pub_date": "2026-12-10T09:02:46-08:00"
+    },
+    {
+      "title": "Gemini Live 1 &amp; Gemini Live Duplex 1",
       "url": "https://www.producthunt.com/products/google",
       "tagline": "",
-      "pub_date": "2026-12-15T10:02:16-08:00"
+      "pub_date": "2026-12-16T23:15:33-08:00"
     },
     {
-      "title": "Kea by Heard Labs",
-      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "title": "InferCloud",
+      "url": "https://www.producthunt.com/products/infercloud",
       "tagline": "",
-      "pub_date": "2026-12-14T22:21:12-08:00"
+      "pub_date": "2026-12-16T09:16:09-08:00"
     },
     {
-      "title": "G-MOS",
-      "url": "https://www.producthunt.com/products/g-mos",
+      "title": "LayerPx",
+      "url": "https://www.producthunt.com/products/layer-4",
       "tagline": "",
-      "pub_date": "2026-11-19T03:58:50-08:00"
+      "pub_date": "2026-12-07T07:37:19-08:00"
     },
     {
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "title": "Vocci",
+      "url": "https://www.producthunt.com/products/vocci",
       "tagline": "",
-      "pub_date": "2026-12-12T02:53:46-08:00"
+      "pub_date": "2026-12-15T19:22:52-08:00"
     },
     {
-      "title": "Geekflare Crawl API",
-      "url": "https://www.producthunt.com/products/geekflare-api",
+      "title": "Ateve",
+      "url": "https://www.producthunt.com/products/ateve",
       "tagline": "",
-      "pub_date": "2026-12-15T04:54:34-08:00"
+      "pub_date": "2026-12-15T06:12:03-08:00"
     },
     {
-      "title": "Motionmallow",
-      "url": "https://www.producthunt.com/products/motionmallow",
+      "title": "Vibe Buddy",
+      "url": "https://www.producthunt.com/products/vibe-buddy",
       "tagline": "",
-      "pub_date": "2026-12-11T11:33:04-08:00"
+      "pub_date": "2026-12-11T16:51:14-08:00"
     },
     {
-      "title": "Gleap 2",
-      "url": "https://www.producthunt.com/products/gleap",
+      "title": "SideChime",
+      "url": "https://www.producthunt.com/products/sidechime",
       "tagline": "",
-      "pub_date": "2026-12-09T01:57:00-08:00"
+      "pub_date": "2026-12-15T22:34:33-08:00"
     },
     {
-      "title": "Final Call",
-      "url": "https://www.producthunt.com/products/final-call",
+      "title": "Bug Scouts",
+      "url": "https://www.producthunt.com/products/qa-tech",
       "tagline": "",
-      "pub_date": "2026-11-21T10:17:34-08:00"
+      "pub_date": "2026-12-15T02:31:53-08:00"
     },
     {
-      "title": "AIDesigner Desktop",
-      "url": "https://www.producthunt.com/products/aidesigner",
+      "title": "Aina Ring",
+      "url": "https://www.producthunt.com/products/dune-4",
       "tagline": "",
-      "pub_date": "2026-12-09T18:28:01-08:00"
+      "pub_date": "2026-12-15T23:36:15-08:00"
     },
     {
-      "title": "Loosn",
-      "url": "https://www.producthunt.com/products/loosn",
+      "title": "Maptera",
+      "url": "https://www.producthunt.com/products/maptera",
       "tagline": "",
-      "pub_date": "2026-12-14T07:34:57-08:00"
+      "pub_date": "2026-12-15T06:01:46-08:00"
     },
     {
-      "title": "Sunflower",
-      "url": "https://www.producthunt.com/products/sunflower-3",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
       "tagline": "",
-      "pub_date": "2026-12-08T19:01:02-08:00"
+      "pub_date": "2026-12-12T03:35:50-08:00"
     },
     {
-      "title": "Solid Labs",
-      "url": "https://www.producthunt.com/products/solid-labs",
+      "title": "Plumbline",
+      "url": "https://www.producthunt.com/products/plumbline",
       "tagline": "",
-      "pub_date": "2026-12-07T09:01:44-08:00"
+      "pub_date": "2026-12-09T21:29:49-08:00"
     },
     {
-      "title": "viewtower.ai",
-      "url": "https://www.producthunt.com/products/viewtower-ai",
+      "title": "Infino for OpenSearch",
+      "url": "https://www.producthunt.com/products/infino-ai",
       "tagline": "",
-      "pub_date": "2026-12-14T08:13:36-08:00"
+      "pub_date": "2026-12-13T22:30:40-08:00"
     },
     {
-      "title": "AWS Amplify",
-      "url": "https://www.producthunt.com/products/aws",
+      "title": "Gemini Decision 2",
+      "url": "https://www.producthunt.com/products/gemini-decision-2",
       "tagline": "",
-      "pub_date": "2026-12-14T20:33:11-08:00"
+      "pub_date": "2026-12-16T04:45:34-08:00"
     },
     {
-      "title": "Zots",
-      "url": "https://www.producthunt.com/products/zots",
+      "title": "Caramel-2",
+      "url": "https://www.producthunt.com/products/caramel-2-3",
       "tagline": "",
-      "pub_date": "2026-12-14T00:23:57-08:00"
+      "pub_date": "2026-12-16T09:50:12-08:00"
     },
     {
-      "title": "Cap Table by Lovie",
-      "url": "https://www.producthunt.com/products/captable-by-lovie",
+      "title": "Tonen",
+      "url": "https://www.producthunt.com/products/tonen",
       "tagline": "",
-      "pub_date": "2026-12-12T12:06:03-08:00"
+      "pub_date": "2026-12-16T01:16:34-08:00"
     },
     {
-      "title": "Insta360 Toast",
-      "url": "https://www.producthunt.com/products/insta-360",
+      "title": "Clueso AI",
+      "url": "https://www.producthunt.com/products/clueso",
       "tagline": "",
-      "pub_date": "2026-12-15T21:07:47-08:00"
+      "pub_date": "2026-12-16T06:23:43-08:00"
     },
     {
-      "title": "RideMyPark",
-      "url": "https://www.producthunt.com/products/ridemypark",
+      "title": "Search Everything by Context.dev",
+      "url": "https://www.producthunt.com/products/context-dev",
       "tagline": "",
-      "pub_date": "2026-12-10T14:18:51-08:00"
+      "pub_date": "2026-12-16T21:10:39-08:00"
     },
     {
-      "title": "Cra",
-      "url": "https://www.producthunt.com/products/cra",
+      "title": "Keyplar",
+      "url": "https://www.producthunt.com/products/keyplar",
       "tagline": "",
-      "pub_date": "2026-12-15T06:52:58-08:00"
+      "pub_date": "2026-12-13T07:14:41-08:00"
     },
     {
-      "title": "Paradev Cloud",
-      "url": "https://www.producthunt.com/products/superset-5",
+      "title": "EvalRouter by Kimpton",
+      "url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
       "tagline": "",
-      "pub_date": "2026-12-08T16:08:54-08:00"
+      "pub_date": "2026-12-15T12:13:54-08:00"
     },
     {
-      "title": "SparrowCRM",
-      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "title": "Hermes Mobile",
+      "url": "https://www.producthunt.com/products/hermes-4",
       "tagline": "",
-      "pub_date": "2026-12-04T05:04:37-08:00"
+      "pub_date": "2026-12-16T18:43:15-08:00"
     },
     {
-      "title": "Willow Notetaker",
-      "url": "https://www.producthunt.com/products/willow-voice",
+      "title": "Graphide CI",
+      "url": "https://www.producthunt.com/products/graphide-ci",
       "tagline": "",
-      "pub_date": "2026-12-15T19:12:05-08:00"
-    },
-    {
-      "title": "Tempo",
-      "url": "https://www.producthunt.com/products/tempo-labs",
-      "tagline": "",
-      "pub_date": "2026-12-14T09:48:12-08:00"
-    },
-    {
-      "title": "Clypy Teams",
-      "url": "https://www.producthunt.com/products/clypy",
-      "tagline": "",
-      "pub_date": "2026-12-15T22:20:19-08:00"
-    },
-    {
-      "title": "Opendive",
-      "url": "https://www.producthunt.com/products/opendive-2",
-      "tagline": "",
-      "pub_date": "2026-12-15T20:42:39-08:00"
-    },
-    {
-      "title": "Anime.js Editor",
-      "url": "https://www.producthunt.com/products/anime-js-editor",
-      "tagline": "",
-      "pub_date": "2026-12-09T04:49:22-08:00"
-    },
-    {
-      "title": "Validere",
-      "url": "https://www.producthunt.com/products/validere",
-      "tagline": "",
-      "pub_date": "2026-12-15T07:01:27-08:00"
-    },
-    {
-      "title": "Blip AI for Linux",
-      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-      "tagline": "",
-      "pub_date": "2026-12-10T13:19:35-08:00"
-    },
-    {
-      "title": "Nemotron 3.5 Decision",
-      "url": "https://www.producthunt.com/products/nvidia",
-      "tagline": "",
-      "pub_date": "2026-12-15T20:39:03-08:00"
-    },
-    {
-      "title": "VILOG",
-      "url": "https://www.producthunt.com/products/vilog",
-      "tagline": "",
-      "pub_date": "2026-12-14T11:52:54-08:00"
+      "pub_date": "2026-12-13T12:37:06-08:00"
     }
   ]
 }

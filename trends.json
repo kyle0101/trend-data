@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:17:47.091Z",
+  "generated_at": "2026-12-19T16:20:40.622Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
@@ -7,19 +7,37 @@
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
       "hn_url": "https://news.ycombinator.com/item?id=50956530",
-      "points": 316,
-      "comments": 97,
+      "points": 375,
+      "comments": 108,
       "created_ts": 1797623838,
       "author": "V3sr"
+    },
+    {
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "hn_url": "https://news.ycombinator.com/item?id=50962553",
+      "points": 27,
+      "comments": 20,
+      "created_ts": 1797665136,
+      "author": "FailMore"
     },
     {
       "title": "Show HN: Femto – Pico CSS rewritten as vanilla CSS",
       "url": "https://femto.style",
       "hn_url": "https://news.ycombinator.com/item?id=50953660",
       "points": 21,
-      "comments": 2,
+      "comments": 3,
       "created_ts": 1797611892,
       "author": "xd1936"
+    },
+    {
+      "title": "Show HN: Assert – A new way to review software",
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "hn_url": "https://news.ycombinator.com/item?id=50957838",
+      "points": 11,
+      "comments": 11,
+      "created_ts": 1797630681,
+      "author": "devinplumb"
     }
   ],
   "hn_front": [
@@ -27,8 +45,8 @@
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
       "hn_url": "https://news.ycombinator.com/item?id=50955002",
-      "points": 1204,
-      "comments": 327,
+      "points": 1358,
+      "comments": 353,
       "created_ts": 1797617161,
       "author": "rendx"
     },
@@ -36,134 +54,89 @@
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "hn_url": "https://news.ycombinator.com/item?id=50953587",
-      "points": 717,
-      "comments": 582,
+      "points": 772,
+      "comments": 628,
       "created_ts": 1797611592,
       "author": "_hmj"
     },
     {
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "hn_url": "https://news.ycombinator.com/item?id=50953345",
-      "points": 681,
-      "comments": 394,
-      "created_ts": 1797610501,
-      "author": "guybedo"
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "hn_url": "https://news.ycombinator.com/item?id=50962809",
+      "points": 682,
+      "comments": 207,
+      "created_ts": 1797667499,
+      "author": "0-day"
     },
     {
       "title": "Muse Glimmer 1.5",
       "url": "https://dev.meta.ai/models/muse-glimmer",
       "hn_url": "https://news.ycombinator.com/item?id=50957517",
-      "points": 569,
-      "comments": 176,
+      "points": 670,
+      "comments": 197,
       "created_ts": 1797629094,
       "author": "giancarlostoro"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hn_url": "https://news.ycombinator.com/item?id=50960304",
-      "points": 540,
-      "comments": 567,
-      "created_ts": 1797644719,
-      "author": "surprisetalk"
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "hn_url": "https://news.ycombinator.com/item?id=50958822",
-      "points": 481,
-      "comments": 118,
-      "created_ts": 1797635844,
-      "author": "modulovalue"
     },
     {
       "title": "GTA VI Now Playable at 30 FPS on Linux",
       "url": "https://portwatch-vi.xyz/",
       "hn_url": "https://news.ycombinator.com/item?id=50957790",
-      "points": 464,
-      "comments": 416,
+      "points": 614,
+      "comments": 548,
       "created_ts": 1797630437,
       "author": "notfried"
     },
     {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "hn_url": "https://news.ycombinator.com/item?id=50953208",
-      "points": 442,
-      "comments": 201,
-      "created_ts": 1797609879,
-      "author": "ilkkao"
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "hn_url": "https://news.ycombinator.com/item?id=50958822",
+      "points": 532,
+      "comments": 139,
+      "created_ts": 1797635844,
+      "author": "modulovalue"
     },
     {
       "title": "New versions of CockroachDB are going to be closed source",
       "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
       "hn_url": "https://news.ycombinator.com/item?id=50957123",
-      "points": 362,
-      "comments": 220,
+      "points": 416,
+      "comments": 251,
       "created_ts": 1797627026,
       "author": "aghuang"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "points": 391,
+      "comments": 141,
+      "created_ts": 1797689184,
+      "author": "fauigerzigerk"
     },
     {
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
       "hn_url": "https://news.ycombinator.com/item?id=50956530",
-      "points": 316,
-      "comments": 97,
+      "points": 375,
+      "comments": 108,
       "created_ts": 1797623838,
       "author": "V3sr"
-    },
-    {
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "hn_url": "https://news.ycombinator.com/item?id=50954980",
-      "points": 304,
-      "comments": 22,
-      "created_ts": 1797617076,
-      "author": "rendx"
     },
     {
       "title": "Bongo Cat",
       "url": "https://bongo.cat/",
       "hn_url": "https://news.ycombinator.com/item?id=50956647",
-      "points": 303,
-      "comments": 56,
+      "points": 364,
+      "comments": 69,
       "created_ts": 1797624409,
       "author": "colejohnson66"
-    },
-    {
-      "title": "The Future of Libjpeg-Turbo",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "hn_url": "https://news.ycombinator.com/item?id=50951802",
-      "points": 298,
-      "comments": 130,
-      "created_ts": 1797603512,
-      "author": "Y-bar"
-    },
-    {
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "url": "https://opendingo.com/research/2026-11-popular-websites",
-      "hn_url": "https://news.ycombinator.com/item?id=50961743",
-      "points": 289,
-      "comments": 141,
-      "created_ts": 1797657430,
-      "author": "ravipatib"
-    },
-    {
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "hn_url": "https://news.ycombinator.com/item?id=50957204",
-      "points": 283,
-      "comments": 112,
-      "created_ts": 1797627416,
-      "author": "MadrasThorn"
     },
     {
       "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
       "hn_url": "https://news.ycombinator.com/item?id=50960211",
-      "points": 267,
-      "comments": 141,
+      "points": 356,
+      "comments": 219,
       "created_ts": 1797643904,
       "author": "cwaffles"
     },
@@ -171,36 +144,75 @@
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "hn_url": "https://news.ycombinator.com/item?id=50960937",
-      "points": 259,
-      "comments": 86,
+      "points": 351,
+      "comments": 123,
       "created_ts": 1797649638,
       "author": "qwertyforce"
     },
     {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "hn_url": "https://news.ycombinator.com/item?id=50952346",
-      "points": 214,
-      "comments": 43,
-      "created_ts": 1797605867,
-      "author": "xnx"
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "hn_url": "https://news.ycombinator.com/item?id=50954980",
+      "points": 331,
+      "comments": 27,
+      "created_ts": 1797617076,
+      "author": "rendx"
     },
     {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "hn_url": "https://news.ycombinator.com/item?id=50962809",
-      "points": 107,
-      "comments": 16,
-      "created_ts": 1797667499,
-      "author": "0-day"
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "hn_url": "https://news.ycombinator.com/item?id=50957204",
+      "points": 328,
+      "comments": 127,
+      "created_ts": 1797627416,
+      "author": "MadrasThorn"
+    },
+    {
+      "title": "The Wastefulness of Tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "hn_url": "https://news.ycombinator.com/item?id=50964784",
+      "points": 237,
+      "comments": 160,
+      "created_ts": 1797687002,
+      "author": "ExMachina73"
+    },
+    {
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "hn_url": "https://news.ycombinator.com/item?id=50961089",
+      "points": 220,
+      "comments": 36,
+      "created_ts": 1797651147,
+      "author": "kuahyeow"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "hn_url": "https://news.ycombinator.com/item?id=50964854",
+      "points": 126,
+      "comments": 100,
+      "created_ts": 1797687562,
+      "author": "pseudolus"
     }
   ],
   "ph_today": [
     {
-      "title": "Agentrail",
-      "url": "https://www.producthunt.com/products/agentrail-2",
+      "title": "NeedleVox",
+      "url": "https://www.producthunt.com/products/needlevox",
       "tagline": "",
-      "pub_date": "2026-12-16T06:07:16-08:00"
+      "pub_date": "2026-12-10T13:29:44-08:00"
+    },
+    {
+      "title": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "tagline": "",
+      "pub_date": "2026-12-08T09:52:40-08:00"
+    },
+    {
+      "title": "Wring 2.0",
+      "url": "https://www.producthunt.com/products/wring",
+      "tagline": "",
+      "pub_date": "2026-12-17T08:52:37-08:00"
     },
     {
       "title": "ElevenLabs Voice Changer v2",
@@ -215,40 +227,10 @@
       "pub_date": "2026-12-07T08:16:25-08:00"
     },
     {
-      "title": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "tagline": "",
-      "pub_date": "2026-11-03T22:57:55-08:00"
-    },
-    {
-      "title": "Muse Realtime Voice",
-      "url": "https://www.producthunt.com/products/meta-ai",
-      "tagline": "",
-      "pub_date": "2026-12-17T10:09:01-08:00"
-    },
-    {
-      "title": "ABBYY FineParser",
-      "url": "https://www.producthunt.com/products/abbyy-fineparser",
-      "tagline": "",
-      "pub_date": "2026-12-08T09:52:40-08:00"
-    },
-    {
       "title": "HeyGen Identity Vault",
       "url": "https://www.producthunt.com/products/heygen",
       "tagline": "",
       "pub_date": "2026-12-18T06:53:02-08:00"
-    },
-    {
-      "title": "Once UI 3.x",
-      "url": "https://www.producthunt.com/products/once-ui-for-figma",
-      "tagline": "",
-      "pub_date": "2026-12-07T14:52:51-08:00"
-    },
-    {
-      "title": "NeedleVox",
-      "url": "https://www.producthunt.com/products/needlevox",
-      "tagline": "",
-      "pub_date": "2026-12-10T13:29:44-08:00"
     },
     {
       "title": "Ginnel",
@@ -257,22 +239,16 @@
       "pub_date": "2026-12-10T01:42:49-08:00"
     },
     {
-      "title": "Wring 2.0",
-      "url": "https://www.producthunt.com/products/wring",
+      "title": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
       "tagline": "",
-      "pub_date": "2026-12-17T08:52:37-08:00"
+      "pub_date": "2026-11-03T22:57:55-08:00"
     },
     {
-      "title": "Perplexity for Engineering",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "title": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2",
       "tagline": "",
-      "pub_date": "2026-12-17T11:49:16-08:00"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "tagline": "",
-      "pub_date": "2026-12-14T04:34:12-08:00"
+      "pub_date": "2026-12-16T06:07:16-08:00"
     },
     {
       "title": "polystatus.dev",
@@ -281,46 +257,34 @@
       "pub_date": "2026-12-15T11:34:56-08:00"
     },
     {
-      "title": "Inflow AI",
-      "url": "https://www.producthunt.com/products/meridian-16",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://www.producthunt.com/products/deepseek",
       "tagline": "",
-      "pub_date": "2026-12-17T05:48:13-08:00"
+      "pub_date": "2026-12-14T04:34:12-08:00"
     },
     {
-      "title": "B8Grid",
-      "url": "https://www.producthunt.com/products/b8grid",
+      "title": "Perplexity for Engineering",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
       "tagline": "",
-      "pub_date": "2026-12-15T20:57:09-08:00"
+      "pub_date": "2026-12-17T11:49:16-08:00"
     },
     {
-      "title": "KADS",
-      "url": "https://www.producthunt.com/products/kads",
+      "title": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
       "tagline": "",
-      "pub_date": "2026-12-14T18:32:07-08:00"
+      "pub_date": "2026-12-07T14:52:51-08:00"
     },
     {
-      "title": "Infinomni",
-      "url": "https://www.producthunt.com/products/infinomni",
+      "title": "Muse Realtime Voice",
+      "url": "https://www.producthunt.com/products/meta-ai",
       "tagline": "",
-      "pub_date": "2026-12-16T13:56:57-08:00"
+      "pub_date": "2026-12-17T10:09:01-08:00"
     },
     {
-      "title": "OpenQodex",
-      "url": "https://www.producthunt.com/products/openqodex",
+      "title": "Revternal",
+      "url": "https://www.producthunt.com/products/revternal",
       "tagline": "",
-      "pub_date": "2026-12-16T23:37:07-08:00"
-    },
-    {
-      "title": "Copostr",
-      "url": "https://www.producthunt.com/products/copostr",
-      "tagline": "",
-      "pub_date": "2026-11-16T11:38:58-08:00"
-    },
-    {
-      "title": "Revolte 2.0",
-      "url": "https://www.producthunt.com/products/revolte",
-      "tagline": "",
-      "pub_date": "2026-12-17T18:10:14-08:00"
+      "pub_date": "2026-12-12T10:05:19-08:00"
     },
     {
       "title": "Snap by Brila",
@@ -329,22 +293,58 @@
       "pub_date": "2026-12-17T11:11:12-08:00"
     },
     {
-      "title": "Purrsuit",
-      "url": "https://www.producthunt.com/products/purrsuit-2",
+      "title": "Gamabl",
+      "url": "https://www.producthunt.com/products/gamabl",
       "tagline": "",
-      "pub_date": "2026-12-17T23:42:38-08:00"
+      "pub_date": "2026-12-17T20:53:45-08:00"
     },
     {
-      "title": "ulpaso",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "title": "Suzu Transcribe",
+      "url": "https://www.producthunt.com/products/suzu-transcribe",
       "tagline": "",
-      "pub_date": "2026-12-17T06:27:12-08:00"
+      "pub_date": "2026-12-17T17:10:03-08:00"
     },
     {
-      "title": "Vaultite",
-      "url": "https://www.producthunt.com/products/vaultite",
+      "title": "Proto-Mind",
+      "url": "https://www.producthunt.com/products/proto-mind",
       "tagline": "",
-      "pub_date": "2026-12-17T20:39:52-08:00"
+      "pub_date": "2026-12-16T05:59:13-08:00"
+    },
+    {
+      "title": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "tagline": "",
+      "pub_date": "2026-12-15T20:57:09-08:00"
+    },
+    {
+      "title": "StackBlaze",
+      "url": "https://www.producthunt.com/products/stackblaze",
+      "tagline": "",
+      "pub_date": "2026-12-10T18:28:44-08:00"
+    },
+    {
+      "title": "Hebbian RUA",
+      "url": "https://www.producthunt.com/products/hebbian-rua",
+      "tagline": "",
+      "pub_date": "2026-12-17T07:17:01-08:00"
+    },
+    {
+      "title": "Infinomni",
+      "url": "https://www.producthunt.com/products/infinomni",
+      "tagline": "",
+      "pub_date": "2026-12-16T13:56:57-08:00"
+    },
+    {
+      "title": "Gesit",
+      "url": "https://www.producthunt.com/products/gesit",
+      "tagline": "",
+      "pub_date": "2026-12-16T05:17:06-08:00"
+    },
+    {
+      "title": "FindMeProfit",
+      "url": "https://www.producthunt.com/products/findmeprofit",
+      "tagline": "",
+      "pub_date": "2026-12-17T19:03:11-08:00"
     },
     {
       "title": "Aura",
@@ -353,28 +353,28 @@
       "pub_date": "2026-12-17T11:59:05-08:00"
     },
     {
-      "title": "Dex Orchestration",
-      "url": "https://www.producthunt.com/products/dex-by-exmergo",
+      "title": "stepinside",
+      "url": "https://www.producthunt.com/products/stepinside",
       "tagline": "",
-      "pub_date": "2026-12-03T12:30:20-08:00"
+      "pub_date": "2026-12-17T11:22:40-08:00"
     },
     {
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
+      "title": "Drift: One Life",
+      "url": "https://www.producthunt.com/products/drift-one-life",
       "tagline": "",
-      "pub_date": "2026-12-02T22:36:02-08:00"
+      "pub_date": "2026-12-17T18:41:46-08:00"
     },
     {
-      "title": "Nabbra",
-      "url": "https://www.producthunt.com/products/nabbra",
+      "title": "FeatureTape",
+      "url": "https://www.producthunt.com/products/featuretape",
       "tagline": "",
-      "pub_date": "2026-12-15T17:09:55-08:00"
+      "pub_date": "2026-12-16T04:24:34-08:00"
     },
     {
-      "title": "Revternal",
-      "url": "https://www.producthunt.com/products/revternal",
+      "title": "Murshid Browser",
+      "url": "https://www.producthunt.com/products/murshid-browser",
       "tagline": "",
-      "pub_date": "2026-12-12T10:05:19-08:00"
+      "pub_date": "2026-12-17T00:47:04-08:00"
     }
   ]
 }

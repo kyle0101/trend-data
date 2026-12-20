@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-20T11:26:51.567Z",
+  "generated_at": "2026-12-20T16:35:52.102Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "hn_url": "https://news.ycombinator.com/item?id=50972864",
-      "points": 97,
-      "comments": 30,
-      "created_ts": 1797734583,
-      "author": "coderion"
-    },
-    {
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
       "hn_url": "https://news.ycombinator.com/item?id=50975131",
-      "points": 46,
-      "comments": 21,
+      "points": 232,
+      "comments": 119,
       "created_ts": 1797760206,
       "author": "johndamaia"
     },
     {
-      "title": "Show HN: A live map of what your agents are doing",
-      "url": "https://github.com/ktataa/patchbay",
-      "hn_url": "https://news.ycombinator.com/item?id=50964416",
-      "points": 26,
-      "comments": 8,
-      "created_ts": 1797683767,
-      "author": "bazzouka"
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "hn_url": "https://news.ycombinator.com/item?id=50972864",
+      "points": 137,
+      "comments": 45,
+      "created_ts": 1797734583,
+      "author": "coderion"
+    },
+    {
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "hn_url": "https://news.ycombinator.com/item?id=50977377",
+      "points": 38,
+      "comments": 3,
+      "created_ts": 1797777615,
+      "author": "JiachengMiao25"
     },
     {
       "title": "Show HN: Infinite Christmas Tree Zoom",
       "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
       "hn_url": "https://news.ycombinator.com/item?id=50970661",
-      "points": 16,
-      "comments": 8,
+      "points": 17,
+      "comments": 10,
       "created_ts": 1797717722,
       "author": "antoineMoPa"
     },
@@ -43,37 +43,19 @@
       "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
       "url": "https://colormatchinggame.app/",
       "hn_url": "https://news.ycombinator.com/item?id=50972852",
-      "points": 11,
-      "comments": 5,
+      "points": 15,
+      "comments": 7,
       "created_ts": 1797734467,
       "author": "zhifenzhu"
     }
   ],
   "hn_front": [
     {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "hn_url": "https://news.ycombinator.com/item?id=50965083",
-      "points": 2495,
-      "comments": 845,
-      "created_ts": 1797689184,
-      "author": "fauigerzigerk"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "hn_url": "https://news.ycombinator.com/item?id=50966598",
-      "points": 1942,
-      "comments": 450,
-      "created_ts": 1797696891,
-      "author": "grej"
-    },
-    {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "hn_url": "https://news.ycombinator.com/item?id=50968353",
-      "points": 1510,
-      "comments": 471,
+      "points": 1691,
+      "comments": 506,
       "created_ts": 1797704970,
       "author": "f6v"
     },
@@ -81,90 +63,87 @@
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "hn_url": "https://news.ycombinator.com/item?id=50971112",
-      "points": 800,
-      "comments": 368,
+      "points": 912,
+      "comments": 408,
       "created_ts": 1797720427,
       "author": "lukasschwab"
     },
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "hn_url": "https://news.ycombinator.com/item?id=50972876",
-      "points": 439,
-      "comments": 198,
-      "created_ts": 1797734661,
-      "author": "ethicsNotFound"
-    },
-    {
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50965110",
-      "points": 388,
-      "comments": 44,
-      "created_ts": 1797689405,
-      "author": "mwcampbell"
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "hn_url": "https://news.ycombinator.com/item?id=50965782",
-      "points": 383,
-      "comments": 349,
-      "created_ts": 1797693345,
-      "author": "taubek"
-    },
-    {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "hn_url": "https://news.ycombinator.com/item?id=50972693",
-      "points": 317,
-      "comments": 57,
-      "created_ts": 1797732993,
-      "author": "brian-bfz"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "hn_url": "https://news.ycombinator.com/item?id=50972208",
-      "points": 275,
-      "comments": 224,
-      "created_ts": 1797728355,
-      "author": "aghuang"
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "points": 843,
+      "comments": 370,
+      "created_ts": 1797770243,
+      "author": "ashbreaker"
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "hn_url": "https://news.ycombinator.com/item?id=50974454",
-      "points": 188,
-      "comments": 39,
+      "points": 378,
+      "comments": 97,
       "created_ts": 1797752929,
       "author": "colinmcd"
     },
     {
-      "title": "Brilliant computer chip Diné weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50967977",
-      "points": 168,
-      "comments": 19,
-      "created_ts": 1797703086,
-      "author": "todsacerdoti"
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "hn_url": "https://news.ycombinator.com/item?id=50975635",
+      "points": 371,
+      "comments": 199,
+      "created_ts": 1797765195,
+      "author": "ferfumarma"
     },
     {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50969462",
-      "points": 109,
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "hn_url": "https://news.ycombinator.com/item?id=50972208",
+      "points": 337,
+      "comments": 259,
+      "created_ts": 1797728355,
+      "author": "aghuang"
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "hn_url": "https://news.ycombinator.com/item?id=50975131",
+      "points": 232,
+      "comments": 119,
+      "created_ts": 1797760206,
+      "author": "johndamaia"
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "hn_url": "https://news.ycombinator.com/item?id=50975457",
+      "points": 224,
+      "comments": 132,
+      "created_ts": 1797763451,
+      "author": "vrganj"
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "hn_url": "https://news.ycombinator.com/item?id=50975293",
+      "points": 116,
       "comments": 8,
-      "created_ts": 1797710521,
-      "author": "embedding-shape"
+      "created_ts": 1797762000,
+      "author": "qwertox"
     }
   ],
   "ph_today": [
     {
-      "title": "NotchOne",
-      "url": "https://www.producthunt.com/products/notchone",
+      "title": "ZizkaDB",
+      "url": "https://www.producthunt.com/products/zizka-ai",
       "tagline": "",
-      "pub_date": "2026-12-15T01:01:00-08:00"
+      "pub_date": "2026-12-07T06:09:32-08:00"
+    },
+    {
+      "title": "Rebound Mixtape",
+      "url": "https://www.producthunt.com/products/rebound-mixtape",
+      "tagline": "",
+      "pub_date": "2026-12-01T04:49:47-08:00"
     },
     {
       "title": "Aureum",
@@ -173,16 +152,16 @@
       "pub_date": "2026-12-18T07:05:40-08:00"
     },
     {
-      "title": "Perch",
-      "url": "https://www.producthunt.com/products/perch-15",
-      "tagline": "",
-      "pub_date": "2026-12-13T01:17:06-08:00"
-    },
-    {
       "title": "Fish Audio Realtime1-Mini",
       "url": "https://www.producthunt.com/products/fish-speech",
       "tagline": "",
       "pub_date": "2026-12-14T09:04:11-08:00"
+    },
+    {
+      "title": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "tagline": "",
+      "pub_date": "2026-12-15T01:01:00-08:00"
     },
     {
       "title": "Hue",
@@ -191,10 +170,28 @@
       "pub_date": "2026-12-17T12:33:13-08:00"
     },
     {
+      "title": "Awake",
+      "url": "https://www.producthunt.com/products/awake-6",
+      "tagline": "",
+      "pub_date": "2026-12-15T05:07:48-08:00"
+    },
+    {
+      "title": "Boop Diary",
+      "url": "https://www.producthunt.com/products/boop-diary",
+      "tagline": "",
+      "pub_date": "2026-12-11T06:54:29-08:00"
+    },
+    {
       "title": "FolderKlick",
       "url": "https://www.producthunt.com/products/folderklick",
       "tagline": "",
       "pub_date": "2026-12-17T12:06:11-08:00"
+    },
+    {
+      "title": "Upwind",
+      "url": "https://www.producthunt.com/products/upwind",
+      "tagline": "",
+      "pub_date": "2026-12-15T23:25:39-08:00"
     },
     {
       "title": "Morgen MCP",
@@ -209,40 +206,22 @@
       "pub_date": "2026-12-14T01:28:13-08:00"
     },
     {
-      "title": "Upwind",
-      "url": "https://www.producthunt.com/products/upwind",
+      "title": "Perch",
+      "url": "https://www.producthunt.com/products/perch-15",
       "tagline": "",
-      "pub_date": "2026-12-15T23:25:39-08:00"
-    },
-    {
-      "title": "Rebound Mixtape",
-      "url": "https://www.producthunt.com/products/rebound-mixtape",
-      "tagline": "",
-      "pub_date": "2026-12-01T04:49:47-08:00"
-    },
-    {
-      "title": "ZizkaDB",
-      "url": "https://www.producthunt.com/products/zizka-ai",
-      "tagline": "",
-      "pub_date": "2026-12-07T06:09:32-08:00"
-    },
-    {
-      "title": "Awake",
-      "url": "https://www.producthunt.com/products/awake-6",
-      "tagline": "",
-      "pub_date": "2026-12-15T05:07:48-08:00"
-    },
-    {
-      "title": "Tarry",
-      "url": "https://www.producthunt.com/products/tarry",
-      "tagline": "",
-      "pub_date": "2026-12-19T22:19:19-08:00"
+      "pub_date": "2026-12-13T01:17:06-08:00"
     },
     {
       "title": "Codetik",
       "url": "https://www.producthunt.com/products/codetik",
       "tagline": "",
       "pub_date": "2026-11-06T08:50:11-08:00"
+    },
+    {
+      "title": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "tagline": "",
+      "pub_date": "2026-12-19T22:19:19-08:00"
     },
     {
       "title": "Circul",
@@ -257,52 +236,10 @@
       "pub_date": "2026-12-17T23:54:06-08:00"
     },
     {
-      "title": "Boop Diary",
-      "url": "https://www.producthunt.com/products/boop-diary",
-      "tagline": "",
-      "pub_date": "2026-12-11T06:54:29-08:00"
-    },
-    {
-      "title": "Agentrail",
-      "url": "https://www.producthunt.com/products/agentrail-2",
-      "tagline": "",
-      "pub_date": "2026-12-16T06:07:16-08:00"
-    },
-    {
       "title": "ABBYY FineParser",
       "url": "https://www.producthunt.com/products/abbyy-fineparser",
       "tagline": "",
       "pub_date": "2026-12-08T09:52:40-08:00"
-    },
-    {
-      "title": "Helix GTM",
-      "url": "https://www.producthunt.com/products/helix-gtm",
-      "tagline": "",
-      "pub_date": "2026-12-07T08:16:25-08:00"
-    },
-    {
-      "title": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "tagline": "",
-      "pub_date": "2026-11-03T22:57:55-08:00"
-    },
-    {
-      "title": "Once UI 3.x",
-      "url": "https://www.producthunt.com/products/once-ui-for-figma",
-      "tagline": "",
-      "pub_date": "2026-12-07T14:52:51-08:00"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "tagline": "",
-      "pub_date": "2026-12-14T04:34:12-08:00"
-    },
-    {
-      "title": "Ginnel",
-      "url": "https://www.producthunt.com/products/ginnel",
-      "tagline": "",
-      "pub_date": "2026-12-10T01:42:49-08:00"
     },
     {
       "title": "Perplexity for Engineering",
@@ -311,16 +248,40 @@
       "pub_date": "2026-12-17T11:49:16-08:00"
     },
     {
-      "title": "polystatus.dev",
-      "url": "https://www.producthunt.com/products/polylane",
+      "title": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
       "tagline": "",
-      "pub_date": "2026-12-15T11:34:56-08:00"
+      "pub_date": "2026-12-07T14:52:51-08:00"
     },
     {
       "title": "Wring 2.0",
       "url": "https://www.producthunt.com/products/wring",
       "tagline": "",
       "pub_date": "2026-12-17T08:52:37-08:00"
+    },
+    {
+      "title": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2",
+      "tagline": "",
+      "pub_date": "2026-12-16T06:07:16-08:00"
+    },
+    {
+      "title": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane",
+      "tagline": "",
+      "pub_date": "2026-12-15T11:34:56-08:00"
+    },
+    {
+      "title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "tagline": "",
+      "pub_date": "2026-12-18T06:53:02-08:00"
+    },
+    {
+      "title": "Ginnel",
+      "url": "https://www.producthunt.com/products/ginnel",
+      "tagline": "",
+      "pub_date": "2026-12-10T01:42:49-08:00"
     },
     {
       "title": "Muse Realtime Voice",
@@ -335,10 +296,22 @@
       "pub_date": "2026-12-10T13:29:44-08:00"
     },
     {
-      "title": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
+      "title": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
       "tagline": "",
-      "pub_date": "2026-12-18T06:53:02-08:00"
+      "pub_date": "2026-11-03T22:57:55-08:00"
+    },
+    {
+      "title": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm",
+      "tagline": "",
+      "pub_date": "2026-12-07T08:16:25-08:00"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "tagline": "",
+      "pub_date": "2026-12-14T04:34:12-08:00"
     }
   ]
 }

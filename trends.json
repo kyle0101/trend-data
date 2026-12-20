@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:45:44.617Z",
+  "generated_at": "2026-12-20T03:02:56.071Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
@@ -7,7 +7,7 @@
       "title": "Show HN: ML News – Hacker News for machine learning related content",
       "url": "https://mlnews.fyi/",
       "hn_url": "https://news.ycombinator.com/item?id=50962553",
-      "points": 32,
+      "points": 33,
       "comments": 26,
       "created_ts": 1797665136,
       "author": "FailMore"
@@ -16,28 +16,19 @@
       "title": "Show HN: A live map of what your agents are doing",
       "url": "https://github.com/ktataa/patchbay",
       "hn_url": "https://news.ycombinator.com/item?id=50964416",
-      "points": 19,
-      "comments": 6,
+      "points": 22,
+      "comments": 7,
       "created_ts": 1797683767,
       "author": "bazzouka"
     },
     {
-      "title": "Show HN: Assert – A new way to review software",
-      "url": "https://news.ycombinator.com/item?id=50957838",
-      "hn_url": "https://news.ycombinator.com/item?id=50957838",
+      "title": "Show HN: Voxel Car Game (WebGL)",
+      "url": "https://nergal.se",
+      "hn_url": "https://news.ycombinator.com/item?id=50963595",
       "points": 11,
       "comments": 11,
-      "created_ts": 1797630681,
-      "author": "devinplumb"
-    },
-    {
-      "title": "Show HN: Bigboard.games – Turn phones into one game board",
-      "url": "https://bigboard.games/",
-      "hn_url": "https://news.ycombinator.com/item?id=50968089",
-      "points": 11,
-      "comments": 1,
-      "created_ts": 1797703557,
-      "author": "andrewstetsenko"
+      "created_ts": 1797675454,
+      "author": "nergal"
     }
   ],
   "hn_front": [
@@ -45,8 +36,8 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "hn_url": "https://news.ycombinator.com/item?id=50965083",
-      "points": 1429,
-      "comments": 571,
+      "points": 2097,
+      "comments": 732,
       "created_ts": 1797689184,
       "author": "fauigerzigerk"
     },
@@ -54,157 +45,76 @@
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
       "hn_url": "https://news.ycombinator.com/item?id=50966598",
-      "points": 1254,
-      "comments": 342,
+      "points": 1720,
+      "comments": 414,
       "created_ts": 1797696891,
       "author": "grej"
     },
     {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "hn_url": "https://news.ycombinator.com/item?id=50962809",
-      "points": 947,
-      "comments": 284,
-      "created_ts": 1797667499,
-      "author": "0-day"
-    },
-    {
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "hn_url": "https://news.ycombinator.com/item?id=50957517",
-      "points": 728,
-      "comments": 217,
-      "created_ts": 1797629094,
-      "author": "giancarlostoro"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hn_url": "https://news.ycombinator.com/item?id=50960304",
-      "points": 701,
-      "comments": 735,
-      "created_ts": 1797644719,
-      "author": "surprisetalk"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "hn_url": "https://news.ycombinator.com/item?id=50968353",
-      "points": 446,
-      "comments": 176,
+      "points": 1158,
+      "comments": 380,
       "created_ts": 1797704970,
       "author": "f6v"
     },
     {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50960211",
-      "points": 407,
-      "comments": 247,
-      "created_ts": 1797643904,
-      "author": "cwaffles"
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50971112",
+      "points": 485,
+      "comments": 224,
+      "created_ts": 1797720427,
+      "author": "lukasschwab"
     },
     {
-      "title": "The wastefulness of tech",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "hn_url": "https://news.ycombinator.com/item?id=50964784",
-      "points": 380,
-      "comments": 250,
-      "created_ts": 1797687002,
-      "author": "ExMachina73"
-    },
-    {
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "hn_url": "https://news.ycombinator.com/item?id=50961089",
-      "points": 280,
-      "comments": 40,
-      "created_ts": 1797651147,
-      "author": "kuahyeow"
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "hn_url": "https://news.ycombinator.com/item?id=50966333",
-      "points": 220,
-      "comments": 65,
-      "created_ts": 1797695913,
-      "author": "ohy"
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "hn_url": "https://news.ycombinator.com/item?id=50968901",
+      "points": 466,
+      "comments": 87,
+      "created_ts": 1797707901,
+      "author": "neya"
     },
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "hn_url": "https://news.ycombinator.com/item?id=50965782",
-      "points": 132,
-      "comments": 127,
+      "points": 290,
+      "comments": 265,
       "created_ts": 1797693345,
       "author": "taubek"
     },
     {
-      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-      "hn_url": "https://news.ycombinator.com/item?id=50967791",
-      "points": 108,
-      "comments": 16,
-      "created_ts": 1797702109,
-      "author": "aghuang"
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50965110",
+      "points": 240,
+      "comments": 38,
+      "created_ts": 1797689405,
+      "author": "mwcampbell"
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "hn_url": "https://news.ycombinator.com/item?id=50961166",
+      "points": 211,
+      "comments": 113,
+      "created_ts": 1797652115,
+      "author": "thunderbong"
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50967977",
+      "points": 143,
+      "comments": 19,
+      "created_ts": 1797703086,
+      "author": "todsacerdoti"
     }
   ],
   "ph_today": [
-    {
-      "title": "Muse Realtime Voice",
-      "url": "https://www.producthunt.com/products/meta-ai",
-      "tagline": "",
-      "pub_date": "2026-12-17T10:09:01-08:00"
-    },
-    {
-      "title": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "tagline": "",
-      "pub_date": "2026-11-03T22:57:55-08:00"
-    },
-    {
-      "title": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
-      "tagline": "",
-      "pub_date": "2026-12-18T06:53:02-08:00"
-    },
-    {
-      "title": "polystatus.dev",
-      "url": "https://www.producthunt.com/products/polylane",
-      "tagline": "",
-      "pub_date": "2026-12-15T11:34:56-08:00"
-    },
-    {
-      "title": "Wring 2.0",
-      "url": "https://www.producthunt.com/products/wring",
-      "tagline": "",
-      "pub_date": "2026-12-17T08:52:37-08:00"
-    },
-    {
-      "title": "Once UI 3.x",
-      "url": "https://www.producthunt.com/products/once-ui-for-figma",
-      "tagline": "",
-      "pub_date": "2026-12-07T14:52:51-08:00"
-    },
-    {
-      "title": "NeedleVox",
-      "url": "https://www.producthunt.com/products/needlevox",
-      "tagline": "",
-      "pub_date": "2026-12-10T13:29:44-08:00"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "tagline": "",
-      "pub_date": "2026-12-14T04:34:12-08:00"
-    },
-    {
-      "title": "Perplexity for Engineering",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
-      "tagline": "",
-      "pub_date": "2026-12-17T11:49:16-08:00"
-    },
     {
       "title": "ElevenLabs Voice Changer v2",
       "url": "https://www.producthunt.com/products/elevenlabs",
@@ -212,22 +122,10 @@
       "pub_date": "2026-12-17T03:50:31-08:00"
     },
     {
-      "title": "ABBYY FineParser",
-      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "title": "Muse Realtime Voice",
+      "url": "https://www.producthunt.com/products/meta-ai",
       "tagline": "",
-      "pub_date": "2026-12-08T09:52:40-08:00"
-    },
-    {
-      "title": "Helix GTM",
-      "url": "https://www.producthunt.com/products/helix-gtm",
-      "tagline": "",
-      "pub_date": "2026-12-07T08:16:25-08:00"
-    },
-    {
-      "title": "Ginnel",
-      "url": "https://www.producthunt.com/products/ginnel",
-      "tagline": "",
-      "pub_date": "2026-12-10T01:42:49-08:00"
+      "pub_date": "2026-12-17T10:09:01-08:00"
     },
     {
       "title": "Agentrail",
@@ -236,22 +134,94 @@
       "pub_date": "2026-12-16T06:07:16-08:00"
     },
     {
-      "title": "Snap by Brila",
-      "url": "https://www.producthunt.com/products/snap-by-brila",
+      "title": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm",
       "tagline": "",
-      "pub_date": "2026-12-17T11:11:12-08:00"
+      "pub_date": "2026-12-07T08:16:25-08:00"
     },
     {
-      "title": "FindMeProfit",
-      "url": "https://www.producthunt.com/products/findmeprofit",
+      "title": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
       "tagline": "",
-      "pub_date": "2026-12-17T19:03:11-08:00"
+      "pub_date": "2026-11-03T22:57:55-08:00"
     },
     {
-      "title": "Proto-Mind",
-      "url": "https://www.producthunt.com/products/proto-mind",
+      "title": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane",
       "tagline": "",
-      "pub_date": "2026-12-16T05:59:13-08:00"
+      "pub_date": "2026-12-15T11:34:56-08:00"
+    },
+    {
+      "title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "tagline": "",
+      "pub_date": "2026-12-18T06:53:02-08:00"
+    },
+    {
+      "title": "NeedleVox",
+      "url": "https://www.producthunt.com/products/needlevox",
+      "tagline": "",
+      "pub_date": "2026-12-10T13:29:44-08:00"
+    },
+    {
+      "title": "Wring 2.0",
+      "url": "https://www.producthunt.com/products/wring",
+      "tagline": "",
+      "pub_date": "2026-12-17T08:52:37-08:00"
+    },
+    {
+      "title": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "tagline": "",
+      "pub_date": "2026-12-08T09:52:40-08:00"
+    },
+    {
+      "title": "Ginnel",
+      "url": "https://www.producthunt.com/products/ginnel",
+      "tagline": "",
+      "pub_date": "2026-12-10T01:42:49-08:00"
+    },
+    {
+      "title": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
+      "tagline": "",
+      "pub_date": "2026-12-07T14:52:51-08:00"
+    },
+    {
+      "title": "Perplexity for Engineering",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "tagline": "",
+      "pub_date": "2026-12-17T11:49:16-08:00"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "tagline": "",
+      "pub_date": "2026-12-14T04:34:12-08:00"
+    },
+    {
+      "title": "tinytoken",
+      "url": "https://www.producthunt.com/products/tinytoken",
+      "tagline": "",
+      "pub_date": "2026-12-17T16:45:21-08:00"
+    },
+    {
+      "title": "KADS",
+      "url": "https://www.producthunt.com/products/kads",
+      "tagline": "",
+      "pub_date": "2026-12-14T18:32:07-08:00"
+    },
+    {
+      "title": "StackBlaze",
+      "url": "https://www.producthunt.com/products/stackblaze",
+      "tagline": "",
+      "pub_date": "2026-12-10T18:28:44-08:00"
+    },
+    {
+      "title": "NanoCorp",
+      "url": "https://www.producthunt.com/products/nanocorp",
+      "tagline": "",
+      "pub_date": "2026-12-17T10:31:26-08:00"
     },
     {
       "title": "Radiq",
@@ -260,16 +230,16 @@
       "pub_date": "2026-12-17T20:11:10-08:00"
     },
     {
-      "title": "OpenQodex",
-      "url": "https://www.producthunt.com/products/openqodex",
+      "title": "Aura",
+      "url": "https://www.producthunt.com/products/aura-50",
       "tagline": "",
-      "pub_date": "2026-12-16T23:37:07-08:00"
+      "pub_date": "2026-12-17T11:59:05-08:00"
     },
     {
-      "title": "Ichi Go",
-      "url": "https://www.producthunt.com/products/ichi-go",
+      "title": "Swytchcode Agent Policies",
+      "url": "https://www.producthunt.com/products/swytchcode",
       "tagline": "",
-      "pub_date": "2026-12-17T20:14:56-08:00"
+      "pub_date": "2026-12-05T07:35:12-08:00"
     },
     {
       "title": "Wandeo",
@@ -278,40 +248,40 @@
       "pub_date": "2026-12-14T18:46:41-08:00"
     },
     {
-      "title": "Cubicles",
-      "url": "https://www.producthunt.com/products/cubicles-lol",
-      "tagline": "",
-      "pub_date": "2026-12-17T14:35:20-08:00"
-    },
-    {
-      "title": "Suzu Transcribe",
-      "url": "https://www.producthunt.com/products/suzu-transcribe",
-      "tagline": "",
-      "pub_date": "2026-12-17T17:10:03-08:00"
-    },
-    {
       "title": "Revolte 2.0",
       "url": "https://www.producthunt.com/products/revolte",
       "tagline": "",
       "pub_date": "2026-12-17T18:10:14-08:00"
     },
     {
-      "title": "ulpaso",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "title": "Revternal",
+      "url": "https://www.producthunt.com/products/revternal",
       "tagline": "",
-      "pub_date": "2026-12-17T06:27:12-08:00"
+      "pub_date": "2026-12-12T10:05:19-08:00"
     },
     {
-      "title": "B8Grid",
-      "url": "https://www.producthunt.com/products/b8grid",
+      "title": "stepinside",
+      "url": "https://www.producthunt.com/products/stepinside",
       "tagline": "",
-      "pub_date": "2026-12-15T20:57:09-08:00"
+      "pub_date": "2026-12-17T11:22:40-08:00"
     },
     {
-      "title": "Inflow AI",
-      "url": "https://www.producthunt.com/products/meridian-16",
+      "title": "Gesit",
+      "url": "https://www.producthunt.com/products/gesit",
       "tagline": "",
-      "pub_date": "2026-12-17T05:48:13-08:00"
+      "pub_date": "2026-12-16T05:17:06-08:00"
+    },
+    {
+      "title": "Habit Spatial",
+      "url": "https://www.producthunt.com/products/rtrvr-ai",
+      "tagline": "",
+      "pub_date": "2026-12-16T14:02:53-08:00"
+    },
+    {
+      "title": "Nabbra",
+      "url": "https://www.producthunt.com/products/nabbra",
+      "tagline": "",
+      "pub_date": "2026-12-15T17:09:55-08:00"
     },
     {
       "title": "Hebbian RUA",
@@ -320,16 +290,10 @@
       "pub_date": "2026-12-17T07:17:01-08:00"
     },
     {
-      "title": "Hintora",
-      "url": "https://www.producthunt.com/products/hintora",
+      "title": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16",
       "tagline": "",
-      "pub_date": "2026-12-02T21:42:35-08:00"
-    },
-    {
-      "title": "NanoCorp",
-      "url": "https://www.producthunt.com/products/nanocorp",
-      "tagline": "",
-      "pub_date": "2026-12-17T10:31:26-08:00"
+      "pub_date": "2026-12-17T05:48:13-08:00"
     }
   ]
 }

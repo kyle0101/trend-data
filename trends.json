@@ -1,233 +1,143 @@
 {
-  "generated_at": "2026-12-21T13:55:36.931Z",
+  "generated_at": "2026-12-21T23:56:48.471Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "hn_url": "https://news.ycombinator.com/item?id=50977377",
-      "points": 150,
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "url": "https://abixb.github.io/hindsight/",
+      "hn_url": "https://news.ycombinator.com/item?id=50983680",
+      "points": 22,
       "comments": 14,
-      "created_ts": 1797777615,
-      "author": "JiachengMiao25"
-    },
-    {
-      "title": "Show HN: Vespin – a Slack style workspace for coding agents",
-      "url": "https://vespin.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50978303",
-      "points": 14,
-      "comments": 16,
-      "created_ts": 1797782779,
-      "author": "dean_stratakos"
+      "created_ts": 1797813836,
+      "author": "abixb"
     }
   ],
   "hn_front": [
     {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "hn_url": "https://news.ycombinator.com/item?id=50983207",
-      "points": 1564,
-      "comments": 790,
-      "created_ts": 1797810636,
-      "author": "v_e_r_n_e"
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "hn_url": "https://news.ycombinator.com/item?id=50995718",
+      "points": 875,
+      "comments": 1013,
+      "created_ts": 1797881762,
+      "author": "_hmj"
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "hn_url": "https://news.ycombinator.com/item?id=50980867",
-      "points": 816,
-      "comments": 217,
-      "created_ts": 1797796325,
-      "author": "sdko"
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "hn_url": "https://news.ycombinator.com/item?id=50993391",
+      "points": 639,
+      "comments": 190,
+      "created_ts": 1797872756,
+      "author": "warthog"
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "hn_url": "https://news.ycombinator.com/item?id=50977627",
-      "points": 670,
-      "comments": 1378,
-      "created_ts": 1797779161,
-      "author": "csomar"
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "hn_url": "https://news.ycombinator.com/item?id=50990681",
+      "points": 507,
+      "comments": 375,
+      "created_ts": 1797861481,
+      "author": "thm"
     },
     {
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "hn_url": "https://news.ycombinator.com/item?id=50988103",
-      "points": 657,
-      "comments": 262,
-      "created_ts": 1797845554,
-      "author": "matthieu_bl"
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "hn_url": "https://news.ycombinator.com/item?id=50997088",
+      "points": 457,
+      "comments": 118,
+      "created_ts": 1797885925,
+      "author": "davidyli"
     },
     {
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "hn_url": "https://news.ycombinator.com/item?id=50982847",
-      "points": 439,
-      "comments": 453,
-      "created_ts": 1797807607,
-      "author": "hatgfx"
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "hn_url": "https://news.ycombinator.com/item?id=50994007",
+      "points": 330,
+      "comments": 115,
+      "created_ts": 1797875294,
+      "author": "xnx"
     },
     {
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "hn_url": "https://news.ycombinator.com/item?id=50983461",
-      "points": 245,
-      "comments": 100,
-      "created_ts": 1797812536,
-      "author": "tomclancy"
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "hn_url": "https://news.ycombinator.com/item?id=50990663",
+      "points": 316,
+      "comments": 148,
+      "created_ts": 1797861381,
+      "author": "chaos_emergent"
     },
     {
-      "title": "A 17 year old macOS bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "hn_url": "https://news.ycombinator.com/item?id=50979750",
-      "points": 235,
-      "comments": 29,
-      "created_ts": 1797790276,
-      "author": "todsacerdoti"
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "hn_url": "https://news.ycombinator.com/item?id=50989948",
+      "points": 309,
+      "comments": 118,
+      "created_ts": 1797857686,
+      "author": "frostbyte7"
     },
     {
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "hn_url": "https://news.ycombinator.com/item?id=50988234",
-      "points": 215,
-      "comments": 57,
-      "created_ts": 1797846448,
-      "author": "robin_reala"
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50996047",
+      "points": 274,
+      "comments": 36,
+      "created_ts": 1797882757,
+      "author": "MonLiH"
     },
     {
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "hn_url": "https://news.ycombinator.com/item?id=50982646",
-      "points": 145,
-      "comments": 7,
-      "created_ts": 1797806223,
-      "author": "frozenseven"
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hn_url": "https://news.ycombinator.com/item?id=50992330",
+      "points": 256,
+      "comments": 84,
+      "created_ts": 1797868202,
+      "author": "acossta"
     },
     {
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "hn_url": "https://news.ycombinator.com/item?id=50984976",
-      "points": 138,
-      "comments": 108,
-      "created_ts": 1797822884,
-      "author": "el_io"
+      "title": "Darktable 5.8",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "hn_url": "https://news.ycombinator.com/item?id=50991037",
+      "points": 256,
+      "comments": 63,
+      "created_ts": 1797863154,
+      "author": "xiaoyu2006"
     },
     {
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "hn_url": "https://news.ycombinator.com/item?id=50984249",
-      "points": 132,
-      "comments": 27,
-      "created_ts": 1797818369,
-      "author": "todsacerdoti"
+      "title": "A protein-folding expert would like a word with mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "hn_url": "https://news.ycombinator.com/item?id=50991112",
+      "points": 206,
+      "comments": 129,
+      "created_ts": 1797863494,
+      "author": "ourmandave"
     },
     {
-      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
-      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
-      "hn_url": "https://news.ycombinator.com/item?id=50987861",
-      "points": 101,
-      "comments": 40,
-      "created_ts": 1797843761,
-      "author": "xbmcuser"
+      "title": "Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "hn_url": "https://news.ycombinator.com/item?id=50997451",
+      "points": 189,
+      "comments": 69,
+      "created_ts": 1797887434,
+      "author": "runningmike"
+    },
+    {
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "url": "https://www.cgd.pt/",
+      "hn_url": "https://news.ycombinator.com/item?id=50997270",
+      "points": 162,
+      "comments": 76,
+      "created_ts": 1797886647,
+      "author": "pranshuchittora"
     }
   ],
   "ph_today": [
-    {
-      "title": "CodeRabbit Secure",
-      "url": "https://www.producthunt.com/products/coderabbit",
-      "tagline": "",
-      "pub_date": "2026-11-03T09:12:56-08:00"
-    },
-    {
-      "title": "A1152 Mouse Performance",
-      "url": "https://www.producthunt.com/products/a1152-mouse-performance",
-      "tagline": "",
-      "pub_date": "2026-12-20T20:19:55-08:00"
-    },
-    {
-      "title": "Cape",
-      "url": "https://www.producthunt.com/products/cape-2",
-      "tagline": "",
-      "pub_date": "2026-12-20T13:28:27-08:00"
-    },
-    {
-      "title": "WhatsUp",
-      "url": "https://www.producthunt.com/products/whatsup",
-      "tagline": "",
-      "pub_date": "2026-12-20T12:03:32-08:00"
-    },
-    {
-      "title": "Descript Expand Frame &amp; Erase",
-      "url": "https://www.producthunt.com/products/descript",
-      "tagline": "",
-      "pub_date": "2026-12-20T09:57:35-08:00"
-    },
-    {
-      "title": "Add to Sheets for Chrome",
-      "url": "https://www.producthunt.com/products/add-to-sheets",
-      "tagline": "",
-      "pub_date": "2026-12-20T07:19:18-08:00"
-    },
-    {
-      "title": "AgentWeb",
-      "url": "https://www.producthunt.com/products/agentweb-3",
-      "tagline": "",
-      "pub_date": "2026-12-19T06:15:11-08:00"
-    },
-    {
-      "title": "Lake Browser",
-      "url": "https://www.producthunt.com/products/lake-browser",
-      "tagline": "",
-      "pub_date": "2026-12-16T21:21:22-08:00"
-    },
-    {
-      "title": "Pitch MCP",
-      "url": "https://www.producthunt.com/products/pitch",
-      "tagline": "",
-      "pub_date": "2026-11-20T04:07:42-08:00"
-    },
-    {
-      "title": "Foremerge",
-      "url": "https://www.producthunt.com/products/foremerge",
-      "tagline": "",
-      "pub_date": "2026-10-19T14:42:00-07:00"
-    },
-    {
-      "title": "SEO MCP by Screpy",
-      "url": "https://www.producthunt.com/products/screpy",
-      "tagline": "",
-      "pub_date": "2026-12-20T06:19:48-08:00"
-    },
     {
       "title": "Raycast Agents",
       "url": "https://www.producthunt.com/products/raycast",
       "tagline": "",
       "pub_date": "2026-12-20T10:44:55-08:00"
-    },
-    {
-      "title": "Take Take Take",
-      "url": "https://www.producthunt.com/products/take-take-take",
-      "tagline": "",
-      "pub_date": "2026-12-07T05:24:00-08:00"
-    },
-    {
-      "title": "OpenWaka",
-      "url": "https://www.producthunt.com/products/openwaka",
-      "tagline": "",
-      "pub_date": "2026-12-15T23:33:33-08:00"
-    },
-    {
-      "title": "Boski",
-      "url": "https://www.producthunt.com/products/boski",
-      "tagline": "",
-      "pub_date": "2026-12-15T06:00:11-08:00"
-    },
-    {
-      "title": "Suno Spin",
-      "url": "https://www.producthunt.com/products/suno",
-      "tagline": "",
-      "pub_date": "2026-12-20T19:57:32-08:00"
     },
     {
       "title": "Elyx",
@@ -236,16 +146,28 @@
       "pub_date": "2026-12-17T11:05:13-08:00"
     },
     {
-      "title": "Tembo Bots",
-      "url": "https://www.producthunt.com/products/tembo-bots",
+      "title": "Descript Expand Frame &amp; Erase",
+      "url": "https://www.producthunt.com/products/descript",
       "tagline": "",
-      "pub_date": "2026-12-15T10:10:22-08:00"
+      "pub_date": "2026-12-20T09:57:35-08:00"
     },
     {
-      "title": "Lomra",
-      "url": "https://www.producthunt.com/products/lomra",
+      "title": "Cape",
+      "url": "https://www.producthunt.com/products/cape-2",
       "tagline": "",
-      "pub_date": "2026-12-20T11:49:21-08:00"
+      "pub_date": "2026-12-20T13:28:27-08:00"
+    },
+    {
+      "title": "OpenWaka",
+      "url": "https://www.producthunt.com/products/openwaka",
+      "tagline": "",
+      "pub_date": "2026-12-15T23:33:33-08:00"
+    },
+    {
+      "title": "AgentWeb",
+      "url": "https://www.producthunt.com/products/agentweb-3",
+      "tagline": "",
+      "pub_date": "2026-12-19T06:15:11-08:00"
     },
     {
       "title": "Gemini Helium",
@@ -254,10 +176,46 @@
       "pub_date": "2026-12-18T08:08:47-08:00"
     },
     {
-      "title": "Koji",
-      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "title": "Tembo Bots",
+      "url": "https://www.producthunt.com/products/tembo-bots",
       "tagline": "",
-      "pub_date": "2026-12-07T23:37:47-08:00"
+      "pub_date": "2026-12-15T10:10:22-08:00"
+    },
+    {
+      "title": "Year of Travel",
+      "url": "https://www.producthunt.com/products/year-of-travel",
+      "tagline": "",
+      "pub_date": "2026-12-19T18:30:17-08:00"
+    },
+    {
+      "title": "SEO MCP by Screpy",
+      "url": "https://www.producthunt.com/products/screpy",
+      "tagline": "",
+      "pub_date": "2026-12-20T06:19:48-08:00"
+    },
+    {
+      "title": "Add to Sheets for Chrome",
+      "url": "https://www.producthunt.com/products/add-to-sheets",
+      "tagline": "",
+      "pub_date": "2026-12-20T07:19:18-08:00"
+    },
+    {
+      "title": "WhatsUp",
+      "url": "https://www.producthunt.com/products/whatsup",
+      "tagline": "",
+      "pub_date": "2026-12-20T12:03:32-08:00"
+    },
+    {
+      "title": "Boski",
+      "url": "https://www.producthunt.com/products/boski",
+      "tagline": "",
+      "pub_date": "2026-12-15T06:00:11-08:00"
+    },
+    {
+      "title": "Take Take Take",
+      "url": "https://www.producthunt.com/products/take-take-take",
+      "tagline": "",
+      "pub_date": "2026-12-07T05:24:00-08:00"
     },
     {
       "title": "Readwise Books",
@@ -266,28 +224,52 @@
       "pub_date": "2026-12-20T18:53:07-08:00"
     },
     {
-      "title": "Perch",
-      "url": "https://www.producthunt.com/products/perch-15",
+      "title": "A1152 Mouse Performance",
+      "url": "https://www.producthunt.com/products/a1152-mouse-performance",
       "tagline": "",
-      "pub_date": "2026-12-13T01:17:06-08:00"
+      "pub_date": "2026-12-20T20:19:55-08:00"
     },
     {
-      "title": "Upwind",
-      "url": "https://www.producthunt.com/products/upwind",
+      "title": "Pitch MCP",
+      "url": "https://www.producthunt.com/products/pitch",
       "tagline": "",
-      "pub_date": "2026-12-15T23:25:39-08:00"
+      "pub_date": "2026-11-20T04:07:42-08:00"
     },
     {
-      "title": "Helmo",
-      "url": "https://www.producthunt.com/products/helmo",
+      "title": "Suno Spin",
+      "url": "https://www.producthunt.com/products/suno",
       "tagline": "",
-      "pub_date": "2026-12-14T01:28:13-08:00"
+      "pub_date": "2026-12-20T19:57:32-08:00"
     },
     {
-      "title": "Circul",
-      "url": "https://www.producthunt.com/products/circul",
+      "title": "Koji",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
       "tagline": "",
-      "pub_date": "2026-12-14T06:41:28-08:00"
+      "pub_date": "2026-12-07T23:37:47-08:00"
+    },
+    {
+      "title": "CodeRabbit Secure",
+      "url": "https://www.producthunt.com/products/coderabbit",
+      "tagline": "",
+      "pub_date": "2026-11-03T09:12:56-08:00"
+    },
+    {
+      "title": "Lomra",
+      "url": "https://www.producthunt.com/products/lomra",
+      "tagline": "",
+      "pub_date": "2026-12-20T11:49:21-08:00"
+    },
+    {
+      "title": "Foremerge",
+      "url": "https://www.producthunt.com/products/foremerge",
+      "tagline": "",
+      "pub_date": "2026-10-19T14:42:00-07:00"
+    },
+    {
+      "title": "Lake Browser",
+      "url": "https://www.producthunt.com/products/lake-browser",
+      "tagline": "",
+      "pub_date": "2026-12-16T21:21:22-08:00"
     },
     {
       "title": "Fish Audio Realtime1-Mini",
@@ -296,22 +278,40 @@
       "pub_date": "2026-12-14T09:04:11-08:00"
     },
     {
-      "title": "Rocky",
-      "url": "https://www.producthunt.com/products/rocky-2",
+      "title": "Upwind",
+      "url": "https://www.producthunt.com/products/upwind",
       "tagline": "",
-      "pub_date": "2026-12-17T23:54:06-08:00"
+      "pub_date": "2026-12-15T23:25:39-08:00"
     },
     {
-      "title": "Rebound Mixtape",
-      "url": "https://www.producthunt.com/products/rebound-mixtape",
+      "title": "FolderKlick",
+      "url": "https://www.producthunt.com/products/folderklick",
       "tagline": "",
-      "pub_date": "2026-12-01T04:49:47-08:00"
+      "pub_date": "2026-12-17T12:06:11-08:00"
     },
     {
-      "title": "Boop Diary",
-      "url": "https://www.producthunt.com/products/boop-diary",
+      "title": "Circul",
+      "url": "https://www.producthunt.com/products/circul",
       "tagline": "",
-      "pub_date": "2026-12-11T06:54:29-08:00"
+      "pub_date": "2026-12-14T06:41:28-08:00"
+    },
+    {
+      "title": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "tagline": "",
+      "pub_date": "2026-12-15T01:01:00-08:00"
+    },
+    {
+      "title": "Hue",
+      "url": "https://www.producthunt.com/products/hue-5",
+      "tagline": "",
+      "pub_date": "2026-12-17T12:33:13-08:00"
+    },
+    {
+      "title": "Aureum",
+      "url": "https://www.producthunt.com/products/aureum-3",
+      "tagline": "",
+      "pub_date": "2026-12-18T07:05:40-08:00"
     }
   ]
 }

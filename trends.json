@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:29:40.654Z",
+  "generated_at": "2026-12-22T13:16:13.166Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
@@ -7,28 +7,28 @@
       "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "url": "https://mesmer.tools/free-tools/tts-generator",
       "hn_url": "https://news.ycombinator.com/item?id=51000025",
-      "points": 91,
-      "comments": 18,
+      "points": 198,
+      "comments": 42,
       "created_ts": 1797900533,
       "author": "mesmertech"
-    },
-    {
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "hn_url": "https://news.ycombinator.com/item?id=50987780",
-      "points": 53,
-      "comments": 4,
-      "created_ts": 1797843301,
-      "author": "janmo"
     },
     {
       "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
       "url": "https://github.com/day50-dev/unrefuse",
       "hn_url": "https://news.ycombinator.com/item?id=51001491",
-      "points": 17,
-      "comments": 0,
+      "points": 100,
+      "comments": 11,
       "created_ts": 1797910765,
       "author": "kristopolous"
+    },
+    {
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+      "url": "https://news.ycombinator.com/item?id=51003559",
+      "hn_url": "https://news.ycombinator.com/item?id=51003559",
+      "points": 22,
+      "comments": 6,
+      "created_ts": 1797929077,
+      "author": "jansan"
     }
   ],
   "hn_front": [
@@ -36,8 +36,8 @@
       "title": "\"I can't give you that tokenizer\"",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
-      "points": 1400,
-      "comments": 433,
+      "points": 2361,
+      "comments": 666,
       "created_ts": 1797896060,
       "author": "ubutler"
     },
@@ -45,363 +45,336 @@
       "title": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "hn_url": "https://news.ycombinator.com/item?id=50995718",
-      "points": 1087,
-      "comments": 1232,
+      "points": 1219,
+      "comments": 1306,
       "created_ts": 1797881762,
       "author": "_hmj"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "hn_url": "https://news.ycombinator.com/item?id=51002442",
+      "points": 943,
+      "comments": 252,
+      "created_ts": 1797919514,
+      "author": "hoodied"
     },
     {
       "title": "Pi Roam",
       "url": "https://pi.dev/roam",
       "hn_url": "https://news.ycombinator.com/item?id=50993391",
-      "points": 750,
-      "comments": 215,
+      "points": 863,
+      "comments": 242,
       "created_ts": 1797872756,
       "author": "warthog"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "hn_url": "https://news.ycombinator.com/item?id=50996047",
-      "points": 592,
-      "comments": 230,
-      "created_ts": 1797882757,
-      "author": "MonLiH"
-    },
-    {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "hn_url": "https://news.ycombinator.com/item?id=50990681",
-      "points": 589,
-      "comments": 401,
-      "created_ts": 1797861481,
-      "author": "thm"
-    },
-    {
-      "title": "Google Antigravity on Android and iOS",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "hn_url": "https://news.ycombinator.com/item?id=50994007",
-      "points": 432,
-      "comments": 147,
-      "created_ts": 1797875294,
-      "author": "xnx"
-    },
-    {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "hn_url": "https://news.ycombinator.com/item?id=50990663",
-      "points": 354,
-      "comments": 163,
-      "created_ts": 1797861381,
-      "author": "chaos_emergent"
-    },
-    {
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "hn_url": "https://news.ycombinator.com/item?id=51000756",
-      "points": 334,
-      "comments": 81,
-      "created_ts": 1797905443,
-      "author": "tocariimaa"
-    },
-    {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "hn_url": "https://news.ycombinator.com/item?id=50999499",
-      "points": 311,
-      "comments": 72,
-      "created_ts": 1797897540,
-      "author": "yearoftherabbit"
-    },
-    {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "hn_url": "https://news.ycombinator.com/item?id=50992330",
-      "points": 297,
-      "comments": 88,
-      "created_ts": 1797868202,
-      "author": "acossta"
-    },
-    {
-      "title": "Darktable 5.8",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "hn_url": "https://news.ycombinator.com/item?id=50991037",
-      "points": 291,
-      "comments": 70,
-      "created_ts": 1797863154,
-      "author": "xiaoyu2006"
     },
     {
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "hn_url": "https://news.ycombinator.com/item?id=51000839",
-      "points": 288,
-      "comments": 121,
+      "points": 833,
+      "comments": 404,
       "created_ts": 1797905896,
       "author": "0xbadcafebee"
     },
     {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "hn_url": "https://news.ycombinator.com/item?id=50999634",
-      "points": 244,
-      "comments": 44,
-      "created_ts": 1797898179,
-      "author": "acossta"
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50996047",
+      "points": 829,
+      "comments": 254,
+      "created_ts": 1797882757,
+      "author": "MonLiH"
     },
     {
-      "title": "Apple Container (2025)",
-      "url": "https://github.com/apple/container",
-      "hn_url": "https://news.ycombinator.com/item?id=50999318",
-      "points": 172,
-      "comments": 31,
-      "created_ts": 1797896562,
-      "author": "based2"
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "hn_url": "https://news.ycombinator.com/item?id=51000756",
+      "points": 717,
+      "comments": 138,
+      "created_ts": 1797905443,
+      "author": "tocariimaa"
     },
     {
-      "title": "Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "hn_url": "https://news.ycombinator.com/item?id=50994523",
-      "points": 169,
-      "comments": 54,
-      "created_ts": 1797877484,
-      "author": "ndr"
-    },
-    {
-      "title": "Sitting Congress members have ties to Anthropic",
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-      "hn_url": "https://news.ycombinator.com/item?id=51001448",
-      "points": 154,
-      "comments": 43,
-      "created_ts": 1797910421,
-      "author": "Lockal"
-    },
-    {
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "hn_url": "https://news.ycombinator.com/item?id=50995231",
-      "points": 148,
-      "comments": 90,
-      "created_ts": 1797880216,
-      "author": "antimora"
-    },
-    {
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "url": "https://support.apple.com/en-us/150285",
-      "hn_url": "https://news.ycombinator.com/item?id=50997263",
-      "points": 143,
-      "comments": 82,
-      "created_ts": 1797886606,
-      "author": "screenact-app"
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "hn_url": "https://news.ycombinator.com/item?id=51002983",
+      "points": 628,
+      "comments": 160,
+      "created_ts": 1797924878,
+      "author": "Can_K"
     },
     {
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "url": "https://news.ycombinator.com/item?id=51000903",
       "hn_url": "https://news.ycombinator.com/item?id=51000903",
-      "points": 135,
-      "comments": 14,
+      "points": 587,
+      "comments": 89,
       "created_ts": 1797906342,
       "author": "epsteingpt"
     },
     {
-      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "hn_url": "https://news.ycombinator.com/item?id=50994499",
-      "points": 129,
-      "comments": 47,
-      "created_ts": 1797877407,
-      "author": "benbreen"
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "points": 576,
+      "comments": 277,
+      "created_ts": 1797924088,
+      "author": "fnoef"
     },
     {
-      "title": "GNM – Google's new open-source 3D digital human head engine",
-      "url": "https://google.github.io/GNM/",
-      "hn_url": "https://news.ycombinator.com/item?id=50997015",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "hn_url": "https://news.ycombinator.com/item?id=50999634",
+      "points": 550,
+      "comments": 83,
+      "created_ts": 1797898179,
+      "author": "acossta"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "hn_url": "https://news.ycombinator.com/item?id=51004044",
+      "points": 510,
+      "comments": 207,
+      "created_ts": 1797932174,
+      "author": "pif"
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "hn_url": "https://news.ycombinator.com/item?id=50994007",
+      "points": 509,
+      "comments": 166,
+      "created_ts": 1797875294,
+      "author": "xnx"
+    },
+    {
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "hn_url": "https://news.ycombinator.com/item?id=50999318",
+      "points": 236,
+      "comments": 53,
+      "created_ts": 1797896562,
+      "author": "based2"
+    },
+    {
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "hn_url": "https://news.ycombinator.com/item?id=51000025",
+      "points": 201,
+      "comments": 42,
+      "created_ts": 1797900533,
+      "author": "mesmertech"
+    },
+    {
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "hn_url": "https://news.ycombinator.com/item?id=51002999",
+      "points": 146,
+      "comments": 127,
+      "created_ts": 1797925001,
+      "author": "felipevb"
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "hn_url": "https://news.ycombinator.com/item?id=51002321",
+      "points": 129,
+      "comments": 33,
+      "created_ts": 1797918515,
+      "author": "thelastgallon"
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "hn_url": "https://news.ycombinator.com/item?id=51001491",
       "points": 101,
-      "comments": 16,
-      "created_ts": 1797885715,
-      "author": "unitpriceindex"
+      "comments": 11,
+      "created_ts": 1797910765,
+      "author": "kristopolous"
     }
   ],
   "ph_today": [
     {
-      "title": "Readwise Books",
-      "url": "https://www.producthunt.com/products/readwise",
+      "title": "Call.md",
+      "url": "https://www.producthunt.com/products/call-md",
       "tagline": "",
-      "pub_date": "2026-12-20T18:53:07-08:00"
+      "pub_date": "2026-12-17T23:16:33-08:00"
     },
     {
-      "title": "Take Take Take",
-      "url": "https://www.producthunt.com/products/take-take-take",
+      "title": "Filix",
+      "url": "https://www.producthunt.com/products/filix",
       "tagline": "",
-      "pub_date": "2026-12-07T05:24:00-08:00"
+      "pub_date": "2026-12-16T01:23:39-08:00"
     },
     {
-      "title": "Raycast Agents",
-      "url": "https://www.producthunt.com/products/raycast",
+      "title": "String",
+      "url": "https://www.producthunt.com/products/string-3",
       "tagline": "",
-      "pub_date": "2026-12-20T10:44:55-08:00"
+      "pub_date": "2026-12-21T20:08:05-08:00"
     },
     {
-      "title": "Year of Travel",
-      "url": "https://www.producthunt.com/products/year-of-travel",
+      "title": "Rumio Assets",
+      "url": "https://www.producthunt.com/products/rumio-assets",
       "tagline": "",
-      "pub_date": "2026-12-19T18:30:17-08:00"
+      "pub_date": "2026-12-17T18:05:17-08:00"
     },
     {
-      "title": "Boski",
-      "url": "https://www.producthunt.com/products/boski",
+      "title": "Gainflow",
+      "url": "https://www.producthunt.com/products/gainflow-2",
       "tagline": "",
-      "pub_date": "2026-12-15T06:00:11-08:00"
+      "pub_date": "2026-12-10T12:30:29-08:00"
     },
     {
-      "title": "Cape",
-      "url": "https://www.producthunt.com/products/cape-2",
+      "title": "Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.producthunt.com/products/claude",
       "tagline": "",
-      "pub_date": "2026-12-20T13:28:27-08:00"
+      "pub_date": "2026-12-21T11:39:42-08:00"
     },
     {
-      "title": "Suno Spin",
-      "url": "https://www.producthunt.com/products/suno",
+      "title": "Claude Opus 5.6",
+      "url": "https://www.producthunt.com/products/claude-opus-5-6",
       "tagline": "",
-      "pub_date": "2026-12-20T19:57:32-08:00"
+      "pub_date": "2026-12-21T12:08:49-08:00"
     },
     {
-      "title": "Koji",
-      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "title": "tastelab",
+      "url": "https://www.producthunt.com/products/tastelab-2",
       "tagline": "",
-      "pub_date": "2026-12-07T23:37:47-08:00"
+      "pub_date": "2026-12-21T10:08:38-08:00"
     },
     {
-      "title": "OpenWaka",
-      "url": "https://www.producthunt.com/products/openwaka",
+      "title": "Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude",
       "tagline": "",
-      "pub_date": "2026-12-15T23:33:33-08:00"
+      "pub_date": "2026-12-21T22:55:12-08:00"
     },
     {
-      "title": "A1152 Mouse Performance",
-      "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+      "title": "Higgsfield Anime Studio",
+      "url": "https://www.producthunt.com/products/higgsfield",
       "tagline": "",
-      "pub_date": "2026-12-20T20:19:55-08:00"
+      "pub_date": "2026-12-21T10:31:03-08:00"
     },
     {
-      "title": "AgentWeb",
-      "url": "https://www.producthunt.com/products/agentweb-3",
+      "title": "Hinode",
+      "url": "https://www.producthunt.com/products/hinode",
       "tagline": "",
-      "pub_date": "2026-12-19T06:15:11-08:00"
+      "pub_date": "2026-12-18T07:43:18-08:00"
     },
     {
-      "title": "Foremerge",
-      "url": "https://www.producthunt.com/products/foremerge",
+      "title": "LFM3-DFlash2",
+      "url": "https://www.producthunt.com/products/lfm2",
       "tagline": "",
-      "pub_date": "2026-10-19T14:42:00-07:00"
+      "pub_date": "2026-12-21T11:09:53-08:00"
     },
     {
-      "title": "Tembo Bots",
-      "url": "https://www.producthunt.com/products/tembo-bots",
+      "title": "Shell",
+      "url": "https://www.producthunt.com/products/shopify",
       "tagline": "",
-      "pub_date": "2026-12-15T10:10:22-08:00"
+      "pub_date": "2026-12-21T17:27:09-08:00"
     },
     {
-      "title": "Elyx",
-      "url": "https://www.producthunt.com/products/elyx-2",
+      "title": "MotionUIKit",
+      "url": "https://www.producthunt.com/products/motionuikit",
       "tagline": "",
-      "pub_date": "2026-12-17T11:05:13-08:00"
+      "pub_date": "2026-12-17T02:20:25-08:00"
     },
     {
-      "title": "Lomra",
-      "url": "https://www.producthunt.com/products/lomra",
+      "title": "STACK",
+      "url": "https://www.producthunt.com/products/stack-10",
       "tagline": "",
-      "pub_date": "2026-12-20T11:49:21-08:00"
+      "pub_date": "2026-12-14T01:27:49-08:00"
     },
     {
-      "title": "Descript Expand Frame &amp; Erase",
-      "url": "https://www.producthunt.com/products/descript",
+      "title": "rex-chat",
+      "url": "https://www.producthunt.com/products/rex-chat",
       "tagline": "",
-      "pub_date": "2026-12-20T09:57:35-08:00"
+      "pub_date": "2026-12-13T22:50:55-08:00"
     },
     {
-      "title": "Gemini Helium",
-      "url": "https://www.producthunt.com/products/google",
+      "title": "Tinct AI",
+      "url": "https://www.producthunt.com/products/tinct-ai",
       "tagline": "",
-      "pub_date": "2026-12-18T08:08:47-08:00"
+      "pub_date": "2026-03-27T03:20:33-07:00"
     },
     {
-      "title": "SEO MCP by Screpy",
-      "url": "https://www.producthunt.com/products/screpy",
+      "title": "GPT-Ada",
+      "url": "https://www.producthunt.com/products/gpt-ada",
       "tagline": "",
-      "pub_date": "2026-12-20T06:19:48-08:00"
+      "pub_date": "2026-12-21T06:55:25-08:00"
     },
     {
-      "title": "Lake Browser",
-      "url": "https://www.producthunt.com/products/lake-browser",
+      "title": "Muse Network by Meta",
+      "url": "https://www.producthunt.com/products/muse-network-by-meta",
       "tagline": "",
-      "pub_date": "2026-12-16T21:21:22-08:00"
+      "pub_date": "2026-12-21T13:04:54-08:00"
     },
     {
-      "title": "CodeRabbit Secure",
-      "url": "https://www.producthunt.com/products/coderabbit",
+      "title": "Tidy Pane",
+      "url": "https://www.producthunt.com/products/tidy-pane",
       "tagline": "",
-      "pub_date": "2026-11-03T09:12:56-08:00"
+      "pub_date": "2026-12-18T04:57:44-08:00"
     },
     {
-      "title": "WhatsUp",
-      "url": "https://www.producthunt.com/products/whatsup",
+      "title": "Abralo",
+      "url": "https://www.producthunt.com/products/abralo",
       "tagline": "",
-      "pub_date": "2026-12-20T12:03:32-08:00"
+      "pub_date": "2026-12-15T07:46:25-08:00"
     },
     {
-      "title": "Add to Sheets for Chrome",
-      "url": "https://www.producthunt.com/products/add-to-sheets",
+      "title": "Matty",
+      "url": "https://www.producthunt.com/products/matty-2",
       "tagline": "",
-      "pub_date": "2026-12-20T07:19:18-08:00"
+      "pub_date": "2026-12-21T07:56:52-08:00"
     },
     {
-      "title": "Pitch MCP",
-      "url": "https://www.producthunt.com/products/pitch",
+      "title": "T3 Air",
+      "url": "https://www.producthunt.com/products/t3-air",
       "tagline": "",
-      "pub_date": "2026-11-20T04:07:42-08:00"
+      "pub_date": "2026-12-21T05:17:55-08:00"
     },
     {
-      "title": "Upwind",
-      "url": "https://www.producthunt.com/products/upwind",
+      "title": "Flowhow",
+      "url": "https://www.producthunt.com/products/flowhow",
       "tagline": "",
-      "pub_date": "2026-12-15T23:25:39-08:00"
+      "pub_date": "2026-12-21T03:13:39-08:00"
     },
     {
-      "title": "FolderKlick",
-      "url": "https://www.producthunt.com/products/folderklick",
+      "title": "Prohostings",
+      "url": "https://www.producthunt.com/products/prohostings",
       "tagline": "",
-      "pub_date": "2026-12-17T12:06:11-08:00"
+      "pub_date": "2026-12-21T23:25:54-08:00"
     },
     {
-      "title": "Circul",
-      "url": "https://www.producthunt.com/products/circul",
+      "title": "Recupra",
+      "url": "https://www.producthunt.com/products/recupra",
       "tagline": "",
-      "pub_date": "2026-12-14T06:41:28-08:00"
+      "pub_date": "2026-12-15T03:32:17-08:00"
     },
     {
-      "title": "Awake",
-      "url": "https://www.producthunt.com/products/awake-6",
+      "title": "monophone.app",
+      "url": "https://www.producthunt.com/products/noodle-seed",
       "tagline": "",
-      "pub_date": "2026-12-15T05:07:48-08:00"
+      "pub_date": "2026-11-26T12:14:17-08:00"
     },
     {
-      "title": "ZizkaDB",
-      "url": "https://www.producthunt.com/products/zizka-ai",
+      "title": "Google Antigravity",
+      "url": "https://www.producthunt.com/products/google-antigravity",
       "tagline": "",
-      "pub_date": "2026-12-07T06:09:32-08:00"
+      "pub_date": "2026-12-21T11:08:42-08:00"
     },
     {
-      "title": "Boop Diary",
-      "url": "https://www.producthunt.com/products/boop-diary",
+      "title": "Eleven Lipsync",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
       "tagline": "",
-      "pub_date": "2026-12-11T06:54:29-08:00"
+      "pub_date": "2026-12-21T04:58:41-08:00"
     },
     {
-      "title": "Fish Audio Realtime1-Mini",
-      "url": "https://www.producthunt.com/products/fish-speech",
+      "title": "ox",
+      "url": "https://www.producthunt.com/products/ox",
       "tagline": "",
-      "pub_date": "2026-12-14T09:04:11-08:00"
+      "pub_date": "2026-12-21T08:43:31-08:00"
     }
   ]
 }

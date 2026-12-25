@@ -1,185 +1,161 @@
 {
-  "generated_at": "2026-12-25T12:53:45.225Z",
+  "generated_at": "2026-12-25T22:20:51.175Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: BUSE – Block Devices in Userspace",
-      "url": "https://github.com/guilt/buse",
-      "hn_url": "https://news.ycombinator.com/item?id=51037202",
-      "points": 80,
-      "comments": 37,
-      "created_ts": 1798117965,
-      "author": "vkaku"
-    },
-    {
       "title": "Show HN: Open-source Pixel Art games harness",
       "url": "https://pixelart.studio/",
       "hn_url": "https://news.ycombinator.com/item?id=51048456",
-      "points": 16,
-      "comments": 9,
+      "points": 70,
+      "comments": 49,
       "created_ts": 1798198471,
       "author": "legocoder"
     },
     {
-      "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
-      "url": "https://github.com/anthod0/fast-prompt-guard",
-      "hn_url": "https://news.ycombinator.com/item?id=51039292",
-      "points": 15,
-      "comments": 3,
-      "created_ts": 1798128297,
-      "author": "ocherry6622"
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "hn_url": "https://news.ycombinator.com/item?id=51051252",
+      "points": 52,
+      "comments": 14,
+      "created_ts": 1798217368,
+      "author": "watersb1323"
+    },
+    {
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "hn_url": "https://news.ycombinator.com/item?id=51051509",
+      "points": 49,
+      "comments": 43,
+      "created_ts": 1798218956,
+      "author": "ehellman"
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "hn_url": "https://news.ycombinator.com/item?id=51051890",
+      "points": 49,
+      "comments": 6,
+      "created_ts": 1798220898,
+      "author": "johnnysilicio"
+    },
+    {
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51051388",
+      "points": 41,
+      "comments": 12,
+      "created_ts": 1798218236,
+      "author": "mighil"
+    },
+    {
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "hn_url": "https://news.ycombinator.com/item?id=51049676",
+      "points": 39,
+      "comments": 12,
+      "created_ts": 1798207349,
+      "author": "cl3m"
+    },
+    {
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "url": "https://github.com/cr0sh/leo-public",
+      "hn_url": "https://news.ycombinator.com/item?id=51050915",
+      "points": 21,
+      "comments": 5,
+      "created_ts": 1798215317,
+      "author": "namjh"
+    },
+    {
+      "title": "Show HN: Pinterest for Sideprojects",
+      "url": "https://hacklab.so",
+      "hn_url": "https://news.ycombinator.com/item?id=51050450",
+      "points": 16,
+      "comments": 1,
+      "created_ts": 1798212438,
+      "author": "mattbratos"
     }
   ],
   "hn_front": [
     {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "hn_url": "https://news.ycombinator.com/item?id=51039205",
-      "points": 1439,
-      "comments": 422,
-      "created_ts": 1798127906,
-      "author": "Bluestein"
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51049398",
+      "points": 535,
+      "comments": 179,
+      "created_ts": 1798205744,
+      "author": "tosh"
     },
     {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "hn_url": "https://news.ycombinator.com/item?id=51046440",
-      "points": 877,
-      "comments": 286,
-      "created_ts": 1798176878,
-      "author": "pr337h4m"
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "hn_url": "https://news.ycombinator.com/item?id=51050196",
+      "points": 463,
+      "comments": 363,
+      "created_ts": 1798210750,
+      "author": "aendruk"
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "hn_url": "https://news.ycombinator.com/item?id=51041924",
-      "points": 601,
-      "comments": 218,
-      "created_ts": 1798141685,
-      "author": "amlweems"
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "hn_url": "https://news.ycombinator.com/item?id=51052051",
+      "points": 460,
+      "comments": 153,
+      "created_ts": 1798221716,
+      "author": "theanonymousone"
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "hn_url": "https://news.ycombinator.com/item?id=51039008",
-      "points": 510,
-      "comments": 233,
-      "created_ts": 1798126971,
-      "author": "trollied"
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050669",
+      "points": 234,
+      "comments": 91,
+      "created_ts": 1798213794,
+      "author": "ntnsndr"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "hn_url": "https://news.ycombinator.com/item?id=51043148",
-      "points": 360,
-      "comments": 106,
-      "created_ts": 1798148551,
-      "author": "tech234a"
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "hn_url": "https://news.ycombinator.com/item?id=51050528",
+      "points": 218,
+      "comments": 153,
+      "created_ts": 1798212861,
+      "author": "dmitriisn"
     },
     {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "hn_url": "https://news.ycombinator.com/item?id=51040075",
-      "points": 269,
-      "comments": 129,
-      "created_ts": 1798131901,
-      "author": "Jimmc414"
+      "title": "Ask HN: Christmas HN Edition?",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "hn_url": "https://news.ycombinator.com/item?id=51050983",
+      "points": 123,
+      "comments": 50,
+      "created_ts": 1798215703,
+      "author": "hmokiguess"
     },
     {
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "hn_url": "https://news.ycombinator.com/item?id=51045612",
-      "points": 202,
-      "comments": 74,
-      "created_ts": 1798167534,
-      "author": "nithinbekal"
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "hn_url": "https://news.ycombinator.com/item?id=51052794",
+      "points": 107,
+      "comments": 59,
+      "created_ts": 1798226102,
+      "author": "solatic"
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "url": "https://yle.fi/a/74-20264001",
-      "hn_url": "https://news.ycombinator.com/item?id=51048515",
-      "points": 159,
-      "comments": 107,
-      "created_ts": 1798199044,
-      "author": "Sami_Lehtinen"
-    },
-    {
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "hn_url": "https://news.ycombinator.com/item?id=51042528",
-      "points": 152,
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "hn_url": "https://news.ycombinator.com/item?id=51049698",
+      "points": 105,
       "comments": 36,
-      "created_ts": 1798144816,
-      "author": "arjunbajaj"
-    },
-    {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "hn_url": "https://news.ycombinator.com/item?id=51045551",
-      "points": 140,
-      "comments": 55,
-      "created_ts": 1798166967,
-      "author": "deepspace"
-    },
-    {
-      "title": "An Ode to Header Files (2025)",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51041097",
-      "points": 134,
-      "comments": 103,
-      "created_ts": 1798137237,
-      "author": "faresahmed"
-    },
-    {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "hn_url": "https://news.ycombinator.com/item?id=51046210",
-      "points": 118,
-      "comments": 29,
-      "created_ts": 1798173814,
-      "author": "khangaroo"
-    },
-    {
-      "title": "Anacron was backdoored, what now",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "hn_url": "https://news.ycombinator.com/item?id=51045657",
-      "points": 116,
-      "comments": 82,
-      "created_ts": 1798167917,
-      "author": "todsacerdoti"
+      "created_ts": 1798207526,
+      "author": "vegetable"
     }
   ],
   "ph_today": [
     {
-      "title": "Neutrino-2",
-      "url": "https://www.producthunt.com/products/neutrino-2",
+      "title": "Hunted Space 3",
+      "url": "https://www.producthunt.com/products/hunted-space",
       "tagline": "",
-      "pub_date": "2026-12-24T19:25:06-08:00"
-    },
-    {
-      "title": "Apps in ElevenCreative",
-      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-      "tagline": "",
-      "pub_date": "2026-12-24T05:52:45-08:00"
-    },
-    {
-      "title": "LangChain raven-1",
-      "url": "https://www.producthunt.com/products/langchain",
-      "tagline": "",
-      "pub_date": "2026-12-16T09:46:47-08:00"
-    },
-    {
-      "title": "Bun 1.5",
-      "url": "https://www.producthunt.com/products/bun-4",
-      "tagline": "",
-      "pub_date": "2026-12-24T08:59:58-08:00"
-    },
-    {
-      "title": "Hey Mint",
-      "url": "https://www.producthunt.com/products/hey-mint",
-      "tagline": "",
-      "pub_date": "2026-12-24T13:16:34-08:00"
+      "pub_date": "2026-12-15T07:10:23-08:00"
     },
     {
       "title": "Creature Lab",
@@ -188,10 +164,28 @@
       "pub_date": "2026-12-08T00:01:47-08:00"
     },
     {
-      "title": "Key Weave",
-      "url": "https://www.producthunt.com/products/key-weave",
+      "title": "Apps in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
       "tagline": "",
-      "pub_date": "2026-12-17T22:16:02-08:00"
+      "pub_date": "2026-12-24T05:52:45-08:00"
+    },
+    {
+      "title": "Bun 1.5",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "tagline": "",
+      "pub_date": "2026-12-24T08:59:58-08:00"
+    },
+    {
+      "title": "Pushary for Partners",
+      "url": "https://www.producthunt.com/products/pushary",
+      "tagline": "",
+      "pub_date": "2026-12-14T06:08:15-08:00"
+    },
+    {
+      "title": "LangChain raven-1",
+      "url": "https://www.producthunt.com/products/langchain",
+      "tagline": "",
+      "pub_date": "2026-12-16T09:46:47-08:00"
     },
     {
       "title": "Comilla",
@@ -200,10 +194,22 @@
       "pub_date": "2026-12-24T08:55:54-08:00"
     },
     {
-      "title": "Vercel Drives",
-      "url": "https://www.producthunt.com/products/vercel",
+      "title": "Fixa 2.0",
+      "url": "https://www.producthunt.com/products/fixa-dev",
       "tagline": "",
-      "pub_date": "2026-12-24T08:22:47-08:00"
+      "pub_date": "2026-12-13T21:37:11-08:00"
+    },
+    {
+      "title": "HeyMint",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "tagline": "",
+      "pub_date": "2026-12-24T13:16:34-08:00"
+    },
+    {
+      "title": "Neutrino-2",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "tagline": "",
+      "pub_date": "2026-12-24T19:25:06-08:00"
     },
     {
       "title": "Airgen",
@@ -212,28 +218,22 @@
       "pub_date": "2026-12-23T02:49:38-08:00"
     },
     {
-      "title": "Fixa 2.0",
-      "url": "https://www.producthunt.com/products/fixa-dev",
+      "title": "Vercel Drives",
+      "url": "https://www.producthunt.com/products/vercel",
       "tagline": "",
-      "pub_date": "2026-12-13T21:37:11-08:00"
-    },
-    {
-      "title": "Pushary",
-      "url": "https://www.producthunt.com/products/pushary",
-      "tagline": "",
-      "pub_date": "2026-12-14T06:08:15-08:00"
-    },
-    {
-      "title": "Hunted Space 3",
-      "url": "https://www.producthunt.com/products/hunted-space",
-      "tagline": "",
-      "pub_date": "2026-12-15T07:10:23-08:00"
+      "pub_date": "2026-12-24T08:22:47-08:00"
     },
     {
       "title": "Diffkind",
       "url": "https://www.producthunt.com/products/diffkind",
       "tagline": "",
       "pub_date": "2026-12-21T07:35:16-08:00"
+    },
+    {
+      "title": "Key Weave",
+      "url": "https://www.producthunt.com/products/key-weave",
+      "tagline": "",
+      "pub_date": "2026-12-17T22:16:02-08:00"
     },
     {
       "title": "Sound Generation in ChatGPT and Codex",
@@ -254,46 +254,16 @@
       "pub_date": "2026-12-23T19:10:34-08:00"
     },
     {
-      "title": "Prismfold",
-      "url": "https://www.producthunt.com/products/prismfold",
-      "tagline": "",
-      "pub_date": "2026-12-22T21:20:00-08:00"
-    },
-    {
-      "title": "Flights by The Weather Channel",
-      "url": "https://www.producthunt.com/products/the-weather-channel",
-      "tagline": "",
-      "pub_date": "2026-12-23T10:15:22-08:00"
-    },
-    {
-      "title": "ChatGPT Dot for Meetings",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "tagline": "",
-      "pub_date": "2026-12-22T21:49:32-08:00"
-    },
-    {
-      "title": "Fastdive",
-      "url": "https://www.producthunt.com/products/fastdive",
-      "tagline": "",
-      "pub_date": "2026-12-23T12:16:52-08:00"
-    },
-    {
       "title": "n8n Werk",
       "url": "https://www.producthunt.com/products/n8n-io",
       "tagline": "",
       "pub_date": "2026-12-23T10:21:45-08:00"
     },
     {
-      "title": "Roblox Build",
-      "url": "https://www.producthunt.com/products/roblox",
+      "title": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
       "tagline": "",
-      "pub_date": "2026-12-23T09:44:23-08:00"
-    },
-    {
-      "title": "OpenSurgery",
-      "url": "https://www.producthunt.com/products/opensurgery",
-      "tagline": "",
-      "pub_date": "2026-12-23T05:19:59-08:00"
+      "pub_date": "2026-12-22T21:20:00-08:00"
     },
     {
       "title": "Railway Express",
@@ -308,10 +278,22 @@
       "pub_date": "2026-12-23T17:44:01-08:00"
     },
     {
-      "title": "Clips Collect",
-      "url": "https://www.producthunt.com/products/clips-collect",
+      "title": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery",
       "tagline": "",
-      "pub_date": "2026-12-23T12:02:40-08:00"
+      "pub_date": "2026-12-23T05:19:59-08:00"
+    },
+    {
+      "title": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox",
+      "tagline": "",
+      "pub_date": "2026-12-23T09:44:23-08:00"
+    },
+    {
+      "title": "Fastdive",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "tagline": "",
+      "pub_date": "2026-12-23T12:16:52-08:00"
     },
     {
       "title": "Stream My Drone",
@@ -320,10 +302,28 @@
       "pub_date": "2026-12-23T10:16:17-08:00"
     },
     {
+      "title": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "tagline": "",
+      "pub_date": "2026-12-23T12:02:40-08:00"
+    },
+    {
       "title": "git.gp",
       "url": "https://www.producthunt.com/products/git-gp",
       "tagline": "",
       "pub_date": "2026-12-21T10:15:49-08:00"
+    },
+    {
+      "title": "ChatGPT Dot for Meetings",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "tagline": "",
+      "pub_date": "2026-12-22T21:49:32-08:00"
+    },
+    {
+      "title": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/the-weather-channel",
+      "tagline": "",
+      "pub_date": "2026-12-23T10:15:22-08:00"
     },
     {
       "title": "MusicXML Singer",

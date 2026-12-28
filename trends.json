@@ -1,17 +1,8 @@
 {
-  "generated_at": "2026-12-27T21:44:52.332Z",
+  "generated_at": "2026-12-28T04:07:36.680Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
-    {
-      "title": "Show HN: An ESP32 Car Gauge",
-      "url": "https://github.com/zhengnanli/round-gauge",
-      "hn_url": "https://news.ycombinator.com/item?id=51069573",
-      "points": 68,
-      "comments": 30,
-      "created_ts": 1798338948,
-      "author": "subtlemuffins"
-    },
     {
       "title": "Show HN: OpenSurgery – practice surgery in your browser",
       "url": "https://www.opensurgery.com",
@@ -25,7 +16,7 @@
       "title": "Show HN: Hacker News with the missing slop button",
       "url": "https://sloppy.news",
       "hn_url": "https://news.ycombinator.com/item?id=51071355",
-      "points": 13,
+      "points": 15,
       "comments": 16,
       "created_ts": 1798355923,
       "author": "remywang"
@@ -33,11 +24,11 @@
   ],
   "hn_front": [
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "hn_url": "https://news.ycombinator.com/item?id=51074546",
-      "points": 538,
-      "comments": 226,
+      "points": 1197,
+      "comments": 542,
       "created_ts": 1798383758,
       "author": "joshstrange"
     },
@@ -45,130 +36,136 @@
       "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
       "hn_url": "https://news.ycombinator.com/item?id=51072633",
-      "points": 483,
-      "comments": 154,
+      "points": 570,
+      "comments": 175,
       "created_ts": 1798369856,
       "author": "quantumauditlab"
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "hn_url": "https://news.ycombinator.com/item?id=51072023",
-      "points": 464,
-      "comments": 237,
-      "created_ts": 1798362999,
-      "author": "DeepLogin"
-    },
-    {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "hn_url": "https://news.ycombinator.com/item?id=51072336",
-      "points": 399,
-      "comments": 166,
-      "created_ts": 1798366434,
-      "author": "hjun1052"
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
       "hn_url": "https://news.ycombinator.com/item?id=51075712",
-      "points": 344,
-      "comments": 65,
+      "points": 502,
+      "comments": 92,
       "created_ts": 1798390260,
       "author": "matthewmatthew"
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "hn_url": "https://news.ycombinator.com/item?id=51072336",
+      "points": 476,
+      "comments": 192,
+      "created_ts": 1798366434,
+      "author": "hjun1052"
     },
     {
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "hn_url": "https://news.ycombinator.com/item?id=51073598",
-      "points": 299,
-      "comments": 213,
+      "points": 375,
+      "comments": 297,
       "created_ts": 1798378164,
       "author": "acossta"
-    },
-    {
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "url": "https://news.ycombinator.com/item?id=51073273",
-      "hn_url": "https://news.ycombinator.com/item?id=51073273",
-      "points": 294,
-      "comments": 319,
-      "created_ts": 1798375719,
-      "author": "joddystreet"
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "url": "https://tinyapps.org/",
       "hn_url": "https://news.ycombinator.com/item?id=51073734",
-      "points": 266,
-      "comments": 47,
+      "points": 349,
+      "comments": 74,
       "created_ts": 1798379112,
       "author": "_mpn_"
-    },
-    {
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "hn_url": "https://news.ycombinator.com/item?id=51072509",
-      "points": 252,
-      "comments": 118,
-      "created_ts": 1798368526,
-      "author": "bryanrasmussen"
-    },
-    {
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "hn_url": "https://news.ycombinator.com/item?id=51071146",
-      "points": 245,
-      "comments": 49,
-      "created_ts": 1798354128,
-      "author": "ksec"
-    },
-    {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "hn_url": "https://news.ycombinator.com/item?id=51070087",
-      "points": 204,
-      "comments": 392,
-      "created_ts": 1798343272,
-      "author": "gmays"
-    },
-    {
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=51070142",
-      "points": 179,
-      "comments": 47,
-      "created_ts": 1798343854,
-      "author": "droidjj"
-    },
-    {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51074580",
-      "points": 175,
-      "comments": 83,
-      "created_ts": 1798383927,
-      "author": "sebastian_z"
-    },
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "hn_url": "https://news.ycombinator.com/item?id=51074534",
-      "points": 158,
-      "comments": 185,
-      "created_ts": 1798383667,
-      "author": "rbinv"
     },
     {
       "title": "New stool test detects 90% of colorectal cancer cases",
       "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "hn_url": "https://news.ycombinator.com/item?id=51076855",
-      "points": 134,
-      "comments": 48,
+      "points": 327,
+      "comments": 126,
       "created_ts": 1798397194,
       "author": "brandonb"
+    },
+    {
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "hn_url": "https://news.ycombinator.com/item?id=51072509",
+      "points": 321,
+      "comments": 170,
+      "created_ts": 1798368526,
+      "author": "bryanrasmussen"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "hn_url": "https://news.ycombinator.com/item?id=51080837",
+      "points": 301,
+      "comments": 93,
+      "created_ts": 1798425135,
+      "author": "stefan_"
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "hn_url": "https://news.ycombinator.com/item?id=51080048",
+      "points": 238,
+      "comments": 107,
+      "created_ts": 1798419404,
+      "author": "cwaffles"
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51074580",
+      "points": 236,
+      "comments": 111,
+      "created_ts": 1798383927,
+      "author": "sebastian_z"
     }
   ],
   "ph_today": [
+    {
+      "title": "Tower of HN",
+      "url": "https://www.producthunt.com/products/tower-of-hn",
+      "tagline": "",
+      "pub_date": "2026-12-26T21:57:05-08:00"
+    },
+    {
+      "title": "Canva Dream Lab",
+      "url": "https://www.producthunt.com/products/canva",
+      "tagline": "",
+      "pub_date": "2026-12-15T06:40:36-08:00"
+    },
+    {
+      "title": "KineForge Walker",
+      "url": "https://www.producthunt.com/products/kineforge-walker",
+      "tagline": "",
+      "pub_date": "2026-12-26T00:33:41-08:00"
+    },
+    {
+      "title": "T3 Code v0.1.18",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "tagline": "",
+      "pub_date": "2026-12-26T00:41:55-08:00"
+    },
+    {
+      "title": "Traversal: Remote Desktop",
+      "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+      "tagline": "",
+      "pub_date": "2026-12-26T08:39:03-08:00"
+    },
+    {
+      "title": "Reverse API Engineer",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer",
+      "tagline": "",
+      "pub_date": "2026-12-26T00:41:59-08:00"
+    },
+    {
+      "title": "Learning Loop Lab",
+      "url": "https://www.producthunt.com/products/learning-loop-lab",
+      "tagline": "",
+      "pub_date": "2026-12-26T10:28:51-08:00"
+    },
     {
       "title": "Blood Browser",
       "url": "https://www.producthunt.com/products/blood-browser",
@@ -182,46 +179,10 @@
       "pub_date": "2026-12-23T21:17:01-08:00"
     },
     {
-      "title": "Tower of HN",
-      "url": "https://www.producthunt.com/products/tower-of-hn",
-      "tagline": "",
-      "pub_date": "2026-12-26T21:57:05-08:00"
-    },
-    {
-      "title": "Reverse API Engineer",
-      "url": "https://www.producthunt.com/products/reverse-api-engineer",
-      "tagline": "",
-      "pub_date": "2026-12-26T00:41:59-08:00"
-    },
-    {
-      "title": "T3 Code v0.1.18",
-      "url": "https://www.producthunt.com/products/t3-code",
-      "tagline": "",
-      "pub_date": "2026-12-26T00:41:55-08:00"
-    },
-    {
       "title": "whatthefuck.in",
       "url": "https://www.producthunt.com/products/whatthefuck-in",
       "tagline": "",
       "pub_date": "2026-12-26T08:46:28-08:00"
-    },
-    {
-      "title": "KineForge Walker",
-      "url": "https://www.producthunt.com/products/kineforge-walker",
-      "tagline": "",
-      "pub_date": "2026-12-26T00:33:41-08:00"
-    },
-    {
-      "title": "Traversal: Remote Desktop",
-      "url": "https://www.producthunt.com/products/traversal-remote-desktop",
-      "tagline": "",
-      "pub_date": "2026-12-26T08:39:03-08:00"
-    },
-    {
-      "title": "Canva Dream Lab",
-      "url": "https://www.producthunt.com/products/canva",
-      "tagline": "",
-      "pub_date": "2026-12-15T06:40:36-08:00"
     },
     {
       "title": "ElevenLabs Voice Design v4",
@@ -230,28 +191,10 @@
       "pub_date": "2026-12-26T00:17:42-08:00"
     },
     {
-      "title": "Learning Loop Lab",
-      "url": "https://www.producthunt.com/products/learning-loop-lab",
-      "tagline": "",
-      "pub_date": "2026-12-26T10:28:51-08:00"
-    },
-    {
       "title": "Product Hunt Wrapped 2026",
       "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025",
       "tagline": "",
       "pub_date": "2026-12-04T02:05:39-08:00"
-    },
-    {
-      "title": "Vercel Racing Club",
-      "url": "https://www.producthunt.com/products/vercel",
-      "tagline": "",
-      "pub_date": "2026-12-23T11:42:12-08:00"
-    },
-    {
-      "title": "Figma for ChatGPT",
-      "url": "https://www.producthunt.com/products/figma",
-      "tagline": "",
-      "pub_date": "2026-12-15T09:55:40-08:00"
     },
     {
       "title": "GPT-6.2 Cyber",
@@ -260,28 +203,28 @@
       "pub_date": "2026-12-21T12:51:09-08:00"
     },
     {
-      "title": "ThinkRail",
-      "url": "https://www.producthunt.com/products/thinkrail",
-      "tagline": "",
-      "pub_date": "2026-10-26T03:28:19-07:00"
-    },
-    {
       "title": "Google Flow Agent",
       "url": "https://www.producthunt.com/products/google-flow",
       "tagline": "",
       "pub_date": "2026-12-25T04:39:59-08:00"
     },
     {
-      "title": "Loglane",
-      "url": "https://www.producthunt.com/products/polylane",
+      "title": "Figma for ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
       "tagline": "",
-      "pub_date": "2026-12-23T08:50:35-08:00"
+      "pub_date": "2026-12-15T09:55:40-08:00"
     },
     {
-      "title": "Google Stitch Skills",
-      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "title": "ThinkRail",
+      "url": "https://www.producthunt.com/products/thinkrail",
       "tagline": "",
-      "pub_date": "2026-12-25T11:48:52-08:00"
+      "pub_date": "2026-10-26T03:28:19-07:00"
+    },
+    {
+      "title": "Vercel Racing Club",
+      "url": "https://www.producthunt.com/products/vercel",
+      "tagline": "",
+      "pub_date": "2026-12-23T11:42:12-08:00"
     },
     {
       "title": "Second Brain for AI 4.2",
@@ -296,16 +239,28 @@
       "pub_date": "2026-12-24T20:18:39-08:00"
     },
     {
-      "title": "Airgen",
-      "url": "https://www.producthunt.com/products/airgen",
+      "title": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
       "tagline": "",
-      "pub_date": "2026-12-23T02:49:38-08:00"
+      "pub_date": "2026-12-25T11:48:52-08:00"
     },
     {
-      "title": "Pushary for Partners",
-      "url": "https://www.producthunt.com/products/pushary",
+      "title": "Loglane",
+      "url": "https://www.producthunt.com/products/polylane",
       "tagline": "",
-      "pub_date": "2026-12-14T06:08:15-08:00"
+      "pub_date": "2026-12-23T08:50:35-08:00"
+    },
+    {
+      "title": "LangChain raven-1",
+      "url": "https://www.producthunt.com/products/langchain",
+      "tagline": "",
+      "pub_date": "2026-12-16T09:46:47-08:00"
+    },
+    {
+      "title": "Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "tagline": "",
+      "pub_date": "2026-12-24T02:32:34-08:00"
     },
     {
       "title": "Hunted Space 3",
@@ -314,28 +269,10 @@
       "pub_date": "2026-12-15T07:10:23-08:00"
     },
     {
-      "title": "Apps in ElevenCreative",
-      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "title": "Pushary for Partners",
+      "url": "https://www.producthunt.com/products/pushary",
       "tagline": "",
-      "pub_date": "2026-12-24T05:52:45-08:00"
-    },
-    {
-      "title": "Diffkind",
-      "url": "https://www.producthunt.com/products/diffkind",
-      "tagline": "",
-      "pub_date": "2026-12-21T07:35:16-08:00"
-    },
-    {
-      "title": "Vercel Drives",
-      "url": "https://www.producthunt.com/products/vercel",
-      "tagline": "",
-      "pub_date": "2026-12-24T08:22:47-08:00"
-    },
-    {
-      "title": "Hey Mint",
-      "url": "https://www.producthunt.com/products/hey-mint",
-      "tagline": "",
-      "pub_date": "2026-12-24T13:16:34-08:00"
+      "pub_date": "2026-12-14T06:08:15-08:00"
     },
     {
       "title": "Bun 1.5",
@@ -344,10 +281,28 @@
       "pub_date": "2026-12-24T08:59:58-08:00"
     },
     {
-      "title": "Sound Generation in ChatGPT and Codex",
-      "url": "https://www.producthunt.com/products/chatgpt",
+      "title": "Neutrino-2",
+      "url": "https://www.producthunt.com/products/neutrino-2",
       "tagline": "",
-      "pub_date": "2026-12-24T02:32:34-08:00"
+      "pub_date": "2026-12-24T19:25:06-08:00"
+    },
+    {
+      "title": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
+      "tagline": "",
+      "pub_date": "2026-12-24T08:55:54-08:00"
+    },
+    {
+      "title": "Apps in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "tagline": "",
+      "pub_date": "2026-12-24T05:52:45-08:00"
+    },
+    {
+      "title": "Fixa 2.0",
+      "url": "https://www.producthunt.com/products/fixa-dev",
+      "tagline": "",
+      "pub_date": "2026-12-13T21:37:11-08:00"
     }
   ]
 }

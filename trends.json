@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:43:53.006Z",
+  "generated_at": "2026-12-31T22:59:54.007Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
@@ -7,70 +7,25 @@
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "url": "https://github.com/sunmodza/picgrep",
       "hn_url": "https://news.ycombinator.com/item?id=51129845",
-      "points": 94,
-      "comments": 17,
+      "points": 200,
+      "comments": 39,
       "created_ts": 1798703734,
       "author": "sunmodza"
-    },
-    {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "hn_url": "https://news.ycombinator.com/item?id=51122864",
-      "points": 69,
-      "comments": 32,
-      "created_ts": 1798658195,
-      "author": "jjeremycai"
-    },
-    {
-      "title": "Show HN: Much Faster Rust Compiles",
-      "url": "https://github.com/eisbaw/rustc-brr",
-      "hn_url": "https://news.ycombinator.com/item?id=51121230",
-      "points": 24,
-      "comments": 13,
-      "created_ts": 1798650571,
-      "author": "eisbaw"
-    },
-    {
-      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-      "url": "https://github.com/mishafyi/OpenDesign-MCP",
-      "hn_url": "https://news.ycombinator.com/item?id=51123786",
-      "points": 20,
-      "comments": 2,
-      "created_ts": 1798661897,
-      "author": "mishazero"
-    },
-    {
-      "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
-      "url": "https://news.ycombinator.com/item?id=51121498",
-      "hn_url": "https://news.ycombinator.com/item?id=51121498",
-      "points": 19,
-      "comments": 3,
-      "created_ts": 1798651949,
-      "author": "busymom0"
     },
     {
       "title": "Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist",
       "url": "https://github.com/minimaxir/qoolr",
       "hn_url": "https://news.ycombinator.com/item?id=51126393",
-      "points": 14,
-      "comments": 6,
+      "points": 15,
+      "comments": 9,
       "created_ts": 1798674775,
       "author": "minimaxir"
-    },
-    {
-      "title": "Show HN: Agnet Native Software Factory",
-      "url": "https://github.com/rpgeeganage/useless_os",
-      "hn_url": "https://news.ycombinator.com/item?id=51123734",
-      "points": 14,
-      "comments": 0,
-      "created_ts": 1798661649,
-      "author": "poc-projects"
     },
     {
       "title": "Show HN: 16MB speech recognition in web assembly",
       "url": "https://chuanqisun.github.io/warp-stt/",
       "hn_url": "https://news.ycombinator.com/item?id=51127639",
-      "points": 12,
+      "points": 15,
       "comments": 5,
       "created_ts": 1798682990,
       "author": "low_tech_punk"
@@ -78,147 +33,147 @@
   ],
   "hn_front": [
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "hn_url": "https://news.ycombinator.com/item?id=51120999",
-      "points": 1208,
-      "comments": 559,
-      "created_ts": 1798649414,
-      "author": "frabjoused"
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "hn_url": "https://news.ycombinator.com/item?id=51120884",
-      "points": 1079,
-      "comments": 230,
-      "created_ts": 1798648709,
-      "author": "jonathanhuang"
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "hn_url": "https://news.ycombinator.com/item?id=51130170",
-      "points": 661,
-      "comments": 240,
-      "created_ts": 1798707046,
-      "author": "jacquesm"
-    },
-    {
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "hn_url": "https://news.ycombinator.com/item?id=51125724",
-      "points": 634,
-      "comments": 385,
-      "created_ts": 1798670852,
-      "author": "jacobedawson"
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "hn_url": "https://news.ycombinator.com/item?id=51120843",
-      "points": 632,
-      "comments": 178,
-      "created_ts": 1798648475,
-      "author": "idempotent_"
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "hn_url": "https://news.ycombinator.com/item?id=51121362",
-      "points": 469,
-      "comments": 274,
-      "created_ts": 1798651288,
-      "author": "speckx"
-    },
-    {
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51120890",
-      "points": 431,
-      "comments": 206,
-      "created_ts": 1798648722,
-      "author": "Tomte"
-    },
-    {
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "hn_url": "https://news.ycombinator.com/item?id=51129195",
-      "points": 333,
-      "comments": 115,
-      "created_ts": 1798697135,
-      "author": "rzk"
-    },
-    {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "hn_url": "https://news.ycombinator.com/item?id=51130327",
-      "points": 295,
-      "comments": 286,
-      "created_ts": 1798708593,
-      "author": "vrganj"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "hn_url": "https://news.ycombinator.com/item?id=51133672",
+      "points": 1235,
+      "comments": 436,
+      "created_ts": 1798729285,
+      "author": "ff00rr"
     },
     {
       "title": "Tell HN: Happy New Year",
       "url": "https://news.ycombinator.com/item?id=51130763",
       "hn_url": "https://news.ycombinator.com/item?id=51130763",
-      "points": 275,
-      "comments": 96,
+      "points": 661,
+      "comments": 238,
       "created_ts": 1798711884,
       "author": "pranshuchittora"
     },
     {
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=51127216",
-      "points": 273,
-      "comments": 81,
-      "created_ts": 1798679972,
-      "author": "handfuloflight"
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hn_url": "https://news.ycombinator.com/item?id=51134890",
+      "points": 532,
+      "comments": 517,
+      "created_ts": 1798734144,
+      "author": "saaaaaam"
     },
     {
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51125212",
-      "points": 187,
-      "comments": 57,
-      "created_ts": 1798668589,
-      "author": "nickdrozd"
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "hn_url": "https://news.ycombinator.com/item?id=51138528",
+      "points": 452,
+      "comments": 329,
+      "created_ts": 1798749819,
+      "author": "jdoliner"
     },
     {
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "hn_url": "https://news.ycombinator.com/item?id=51129875",
-      "points": 143,
-      "comments": 44,
-      "created_ts": 1798704001,
-      "author": "Brajeshwar"
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "hn_url": "https://news.ycombinator.com/item?id=51136885",
+      "points": 394,
+      "comments": 84,
+      "created_ts": 1798742142,
+      "author": "jasondavies"
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51133483",
+      "points": 386,
+      "comments": 242,
+      "created_ts": 1798728493,
+      "author": "cainxinth"
+    },
+    {
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51131787",
+      "points": 287,
+      "comments": 50,
+      "created_ts": 1798719339,
+      "author": "mfrw"
     },
     {
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
       "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
       "hn_url": "https://news.ycombinator.com/item?id=51129807",
-      "points": 120,
-      "comments": 32,
+      "points": 255,
+      "comments": 79,
       "created_ts": 1798703352,
       "author": "_ZeD_"
     },
     {
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "hn_url": "https://news.ycombinator.com/item?id=51131263",
-      "points": 107,
-      "comments": 13,
-      "created_ts": 1798715460,
-      "author": "jeena"
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "hn_url": "https://news.ycombinator.com/item?id=51132881",
+      "points": 234,
+      "comments": 141,
+      "created_ts": 1798725876,
+      "author": "nwcs"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "hn_url": "https://news.ycombinator.com/item?id=51138850",
+      "points": 187,
+      "comments": 83,
+      "created_ts": 1798751555,
+      "author": "babelfish"
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "hn_url": "https://news.ycombinator.com/item?id=51133629",
+      "points": 163,
+      "comments": 74,
+      "created_ts": 1798729122,
+      "author": "ndr"
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "hn_url": "https://news.ycombinator.com/item?id=51132740",
+      "points": 149,
+      "comments": 100,
+      "created_ts": 1798725313,
+      "author": "ghuntley"
+    },
+    {
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51135159",
+      "points": 135,
+      "comments": 37,
+      "created_ts": 1798735185,
+      "author": "SJMG"
+    },
+    {
+      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "url": "https://packages.ubuntu.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51136376",
+      "points": 120,
+      "comments": 60,
+      "created_ts": 1798740280,
+      "author": "crtasm"
+    },
+    {
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "hn_url": "https://news.ycombinator.com/item?id=51132170",
+      "points": 105,
+      "comments": 61,
+      "created_ts": 1798721979,
+      "author": "speckx"
     }
   ],
   "ph_today": [
     {
-      "title": "Notion Custom Blocks",
-      "url": "https://www.producthunt.com/products/notion",
+      "title": "Stem Fission by Meta",
+      "url": "https://www.producthunt.com/products/meta",
       "tagline": "",
-      "pub_date": "2026-12-26T07:50:13-08:00"
+      "pub_date": "2026-12-30T04:14:35-08:00"
     },
     {
       "title": "Murror: Practice Care",
@@ -227,34 +182,10 @@
       "pub_date": "2026-02-25T23:18:32-08:00"
     },
     {
-      "title": "Unsloth Creative Studio",
-      "url": "https://www.producthunt.com/products/unsloth",
+      "title": "Notion Custom Blocks",
+      "url": "https://www.producthunt.com/products/notion",
       "tagline": "",
-      "pub_date": "2026-12-30T20:02:02-08:00"
-    },
-    {
-      "title": "Stem Fission by Meta",
-      "url": "https://www.producthunt.com/products/meta",
-      "tagline": "",
-      "pub_date": "2026-12-30T04:14:35-08:00"
-    },
-    {
-      "title": "Firecrawl People Search",
-      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-      "tagline": "",
-      "pub_date": "2026-12-29T10:03:33-08:00"
-    },
-    {
-      "title": "ActionMeshV2 by Meta",
-      "url": "https://www.producthunt.com/products/meta",
-      "tagline": "",
-      "pub_date": "2026-12-29T04:12:23-08:00"
-    },
-    {
-      "title": "blood-dav",
-      "url": "https://www.producthunt.com/products/blood-dav",
-      "tagline": "",
-      "pub_date": "2026-12-30T05:38:47-08:00"
+      "pub_date": "2026-12-26T07:50:13-08:00"
     },
     {
       "title": "0security",
@@ -263,28 +194,28 @@
       "pub_date": "2026-12-30T09:01:50-08:00"
     },
     {
-      "title": "AI USB Hub",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "title": "ActionMeshV2 by Meta",
+      "url": "https://www.producthunt.com/products/meta",
       "tagline": "",
-      "pub_date": "2026-12-29T21:44:16-08:00"
+      "pub_date": "2026-12-29T04:12:23-08:00"
     },
     {
-      "title": "Anvil",
-      "url": "https://www.producthunt.com/products/anvil-9",
+      "title": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth",
       "tagline": "",
-      "pub_date": "2026-12-24T22:34:55-08:00"
+      "pub_date": "2026-12-30T20:02:02-08:00"
     },
     {
-      "title": "Tencent Hy Hypa",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "title": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
       "tagline": "",
-      "pub_date": "2026-12-28T05:25:05-08:00"
+      "pub_date": "2026-12-29T10:03:33-08:00"
     },
     {
-      "title": "Tesser",
-      "url": "https://www.producthunt.com/products/tesser-2",
+      "title": "blood-dav",
+      "url": "https://www.producthunt.com/products/blood-dav",
       "tagline": "",
-      "pub_date": "2026-12-29T13:38:16-08:00"
+      "pub_date": "2026-12-30T05:38:47-08:00"
     },
     {
       "title": "Bloodmotion",
@@ -293,16 +224,94 @@
       "pub_date": "2026-12-29T13:35:14-08:00"
     },
     {
+      "title": "Left on README",
+      "url": "https://www.producthunt.com/products/left-on-readme",
+      "tagline": "",
+      "pub_date": "2026-12-29T08:17:36-08:00"
+    },
+    {
+      "title": "Wislet",
+      "url": "https://www.producthunt.com/products/wislet",
+      "tagline": "",
+      "pub_date": "2026-12-29T18:29:43-08:00"
+    },
+    {
+      "title": "Anvil",
+      "url": "https://www.producthunt.com/products/anvil-9",
+      "tagline": "",
+      "pub_date": "2026-12-24T22:34:55-08:00"
+    },
+    {
+      "title": "Remote for Aware Sessions",
+      "url": "https://www.producthunt.com/products/aware-10",
+      "tagline": "",
+      "pub_date": "2026-12-29T00:24:10-08:00"
+    },
+    {
+      "title": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "tagline": "",
+      "pub_date": "2026-12-29T01:56:25-08:00"
+    },
+    {
+      "title": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat",
+      "tagline": "",
+      "pub_date": "2026-12-07T10:50:17-08:00"
+    },
+    {
+      "title": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "tagline": "",
+      "pub_date": "2026-12-28T05:25:05-08:00"
+    },
+    {
+      "title": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "tagline": "",
+      "pub_date": "2026-12-29T21:44:16-08:00"
+    },
+    {
+      "title": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "tagline": "",
+      "pub_date": "2026-12-29T13:38:16-08:00"
+    },
+    {
+      "title": "workflou",
+      "url": "https://www.producthunt.com/products/workflou",
+      "tagline": "",
+      "pub_date": "2026-12-29T13:55:23-08:00"
+    },
+    {
+      "title": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "tagline": "",
+      "pub_date": "2026-12-29T18:56:05-08:00"
+    },
+    {
+      "title": "Fumadocs Factory",
+      "url": "https://www.producthunt.com/products/fumadocs",
+      "tagline": "",
+      "pub_date": "2026-12-23T04:59:34-08:00"
+    },
+    {
       "title": "TapeREC - Cassette Memo",
       "url": "https://www.producthunt.com/products/taperec-cassette-memo",
       "tagline": "",
       "pub_date": "2026-12-29T00:26:03-08:00"
     },
     {
-      "title": "Left on README",
-      "url": "https://www.producthunt.com/products/left-on-readme",
+      "title": "YapShelf",
+      "url": "https://www.producthunt.com/products/yapshelf",
       "tagline": "",
-      "pub_date": "2026-12-29T08:17:36-08:00"
+      "pub_date": "2026-12-28T22:23:27-08:00"
+    },
+    {
+      "title": "git-jukebox",
+      "url": "https://www.producthunt.com/products/git-jukebox",
+      "tagline": "",
+      "pub_date": "2026-12-28T11:05:54-08:00"
     },
     {
       "title": "Magic Middle Click",
@@ -317,82 +326,28 @@
       "pub_date": "2026-12-28T23:13:40-08:00"
     },
     {
-      "title": "Ideogram Canvas",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "tagline": "",
-      "pub_date": "2026-12-29T01:56:25-08:00"
-    },
-    {
-      "title": "Wislet",
-      "url": "https://www.producthunt.com/products/wislet",
-      "tagline": "",
-      "pub_date": "2026-12-29T18:29:43-08:00"
-    },
-    {
-      "title": "Dingbat",
-      "url": "https://www.producthunt.com/products/dingbat",
-      "tagline": "",
-      "pub_date": "2026-12-07T10:50:17-08:00"
-    },
-    {
       "title": "Outpost",
       "url": "https://www.producthunt.com/products/outpost-7",
       "tagline": "",
       "pub_date": "2026-12-29T19:24:33-08:00"
     },
     {
-      "title": "Remote for Aware Sessions",
-      "url": "https://www.producthunt.com/products/aware-10",
+      "title": "Dinghy Chat",
+      "url": "https://www.producthunt.com/products/dinghy-2",
       "tagline": "",
-      "pub_date": "2026-12-29T00:24:10-08:00"
+      "pub_date": "2026-12-27T05:27:04-08:00"
     },
     {
-      "title": "YapShelf",
-      "url": "https://www.producthunt.com/products/yapshelf",
+      "title": "Jife for Google TV",
+      "url": "https://www.producthunt.com/products/jife",
       "tagline": "",
-      "pub_date": "2026-12-28T22:23:27-08:00"
+      "pub_date": "2026-12-28T01:30:53-08:00"
     },
     {
-      "title": "CPM-o Desktop",
-      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "title": "Neuralis",
+      "url": "https://www.producthunt.com/products/neuralis",
       "tagline": "",
-      "pub_date": "2026-12-29T18:56:05-08:00"
-    },
-    {
-      "title": "git-jukebox",
-      "url": "https://www.producthunt.com/products/git-jukebox",
-      "tagline": "",
-      "pub_date": "2026-12-28T11:05:54-08:00"
-    },
-    {
-      "title": "workflou",
-      "url": "https://www.producthunt.com/products/workflou",
-      "tagline": "",
-      "pub_date": "2026-12-29T13:55:23-08:00"
-    },
-    {
-      "title": "Fumadocs Factory",
-      "url": "https://www.producthunt.com/products/fumadocs",
-      "tagline": "",
-      "pub_date": "2026-12-23T04:59:34-08:00"
-    },
-    {
-      "title": "Nuko",
-      "url": "https://www.producthunt.com/products/nuko",
-      "tagline": "",
-      "pub_date": "2026-12-28T22:38:25-08:00"
-    },
-    {
-      "title": "Mito Upload Your Existing Labs",
-      "url": "https://www.producthunt.com/products/mito-health",
-      "tagline": "",
-      "pub_date": "2026-12-17T16:33:55-08:00"
-    },
-    {
-      "title": "NVIDIA Open Computer Agent (NOCA)",
-      "url": "https://www.producthunt.com/products/nvidia",
-      "tagline": "",
-      "pub_date": "2026-12-28T20:33:00-08:00"
+      "pub_date": "2026-11-17T06:25:32-08:00"
     }
   ]
 }

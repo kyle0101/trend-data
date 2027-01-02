@@ -1,25 +1,25 @@
 {
-  "generated_at": "2027-01-01T23:04:39.718Z",
+  "generated_at": "2027-01-02T04:20:52.318Z",
   "window_hours": 24,
   "ph_source": "producthunt.com/feed",
   "hn_show": [
     {
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "url": "https://github.com/ianchitdas/Cadence",
-      "hn_url": "https://news.ycombinator.com/item?id=51145206",
-      "points": 106,
-      "comments": 30,
-      "created_ts": 1798800395,
-      "author": "anchit555"
-    },
-    {
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "url": "https://ooopsie.dev/",
       "hn_url": "https://news.ycombinator.com/item?id=51146566",
-      "points": 104,
-      "comments": 87,
+      "points": 192,
+      "comments": 99,
       "created_ts": 1798810159,
       "author": "mattgodbolt"
+    },
+    {
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "hn_url": "https://news.ycombinator.com/item?id=51145206",
+      "points": 110,
+      "comments": 33,
+      "created_ts": 1798800395,
+      "author": "anchit555"
     },
     {
       "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
@@ -31,6 +31,15 @@
       "author": "photofold3d"
     },
     {
+      "title": "Show HN: Big Dill – Pickleball in the browser",
+      "url": "https://playbigdill.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51148106",
+      "points": 41,
+      "comments": 14,
+      "created_ts": 1798819233,
+      "author": "zhengmingw"
+    },
+    {
       "title": "Show HN: I built a local-first typesetting studio, Manicule",
       "url": "https://vnymay.github.io/Manicule/",
       "hn_url": "https://news.ycombinator.com/item?id=51145721",
@@ -40,49 +49,40 @@
       "author": "VNyMay"
     },
     {
-      "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
-      "url": "https://off-by-some.github.io/VectorRabbit/",
-      "hn_url": "https://news.ycombinator.com/item?id=51141609",
-      "points": 27,
+      "title": "Show HN: Math Skill Trees",
+      "url": "https://mathy.game/skill-trees",
+      "hn_url": "https://news.ycombinator.com/item?id=51152027",
+      "points": 30,
+      "comments": 4,
+      "created_ts": 1798836785,
+      "author": "gmays"
+    },
+    {
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "url": "https://github.com/calebj0seph/yonder",
+      "hn_url": "https://news.ycombinator.com/item?id=51148930",
+      "points": 23,
       "comments": 3,
-      "created_ts": 1798768124,
-      "author": "off-by-some"
+      "created_ts": 1798823270,
+      "author": "calebj0seph"
     },
     {
       "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
       "url": "https://github.com/iamjackg/mi1gba",
       "hn_url": "https://news.ycombinator.com/item?id=51148773",
-      "points": 20,
+      "points": 23,
       "comments": 2,
       "created_ts": 1798822577,
       "author": "iamjackg"
     },
     {
-      "title": "Show HN: Big Dill – Pickleball in the browser",
-      "url": "https://playbigdill.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51148106",
-      "points": 16,
-      "comments": 4,
-      "created_ts": 1798819233,
-      "author": "zhengmingw"
-    },
-    {
-      "title": "Show HN: Math Skill Trees",
-      "url": "https://mathy.game/skill-trees",
-      "hn_url": "https://news.ycombinator.com/item?id=51152027",
-      "points": 15,
-      "comments": 0,
-      "created_ts": 1798836785,
-      "author": "gmays"
-    },
-    {
-      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
-      "url": "https://github.com/rubberduckmaths/octonary-cubic",
-      "hn_url": "https://news.ycombinator.com/item?id=51141439",
-      "points": 11,
-      "comments": 1,
-      "created_ts": 1798767146,
-      "author": "AnotherGoodName"
+      "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+      "url": "https://whimsy.fm/archive",
+      "hn_url": "https://news.ycombinator.com/item?id=51147606",
+      "points": 20,
+      "comments": 19,
+      "created_ts": 1798816295,
+      "author": "michaelbenko"
     }
   ],
   "hn_front": [
@@ -90,8 +90,8 @@
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "hn_url": "https://news.ycombinator.com/item?id=51146184",
-      "points": 817,
-      "comments": 184,
+      "points": 928,
+      "comments": 203,
       "created_ts": 1798807570,
       "author": "michalc"
     },
@@ -99,8 +99,8 @@
       "title": "TRELLIS.3",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "hn_url": "https://news.ycombinator.com/item?id=51148915",
-      "points": 576,
-      "comments": 187,
+      "points": 732,
+      "comments": 242,
       "created_ts": 1798823218,
       "author": "lasajar"
     },
@@ -108,8 +108,8 @@
       "title": "What if the bottleneck is software demand, not supply?",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "hn_url": "https://news.ycombinator.com/item?id=51147917",
-      "points": 389,
-      "comments": 408,
+      "points": 518,
+      "comments": 475,
       "created_ts": 1798818182,
       "author": "lokicik"
     },
@@ -117,17 +117,26 @@
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "hn_url": "https://news.ycombinator.com/item?id=51146328",
-      "points": 348,
-      "comments": 749,
+      "points": 460,
+      "comments": 942,
       "created_ts": 1798808689,
       "author": "DGAP"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "hn_url": "https://news.ycombinator.com/item?id=51147014",
+      "points": 387,
+      "comments": 347,
+      "created_ts": 1798812739,
+      "author": "newswangerd"
     },
     {
       "title": "Tell HN: Travis CI shutting down by July 2027",
       "url": "https://news.ycombinator.com/item?id=51150413",
       "hn_url": "https://news.ycombinator.com/item?id=51150413",
-      "points": 263,
-      "comments": 71,
+      "points": 356,
+      "comments": 93,
       "created_ts": 1798829315,
       "author": "smsm42"
     },
@@ -135,8 +144,8 @@
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
       "hn_url": "https://news.ycombinator.com/item?id=51147905",
-      "points": 244,
-      "comments": 163,
+      "points": 325,
+      "comments": 196,
       "created_ts": 1798818140,
       "author": "tjansen"
     },
@@ -144,8 +153,8 @@
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "hn_url": "https://news.ycombinator.com/item?id=51148557",
-      "points": 225,
-      "comments": 78,
+      "points": 279,
+      "comments": 100,
       "created_ts": 1798821510,
       "author": "ModelForge"
     },
@@ -153,8 +162,8 @@
       "title": "Chongqing on Cyberpunk 35mm",
       "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
       "hn_url": "https://news.ycombinator.com/item?id=51148479",
-      "points": 185,
-      "comments": 48,
+      "points": 215,
+      "comments": 57,
       "created_ts": 1798821133,
       "author": "zdw"
     },
@@ -162,30 +171,69 @@
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "url": "https://ooopsie.dev/",
       "hn_url": "https://news.ycombinator.com/item?id=51146566",
-      "points": 104,
-      "comments": 87,
+      "points": 192,
+      "comments": 99,
       "created_ts": 1798810159,
       "author": "mattgodbolt"
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "hn_url": "https://news.ycombinator.com/item?id=51151577",
+      "points": 181,
+      "comments": 61,
+      "created_ts": 1798834456,
+      "author": "ChrisArchitect"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "hn_url": "https://news.ycombinator.com/item?id=51152038",
+      "points": 174,
+      "comments": 31,
+      "created_ts": 1798836843,
+      "author": "freelaptops"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "hn_url": "https://news.ycombinator.com/item?id=51155182",
+      "points": 158,
+      "comments": 70,
+      "created_ts": 1798855166,
+      "author": "p-s-v"
+    },
+    {
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "hn_url": "https://news.ycombinator.com/item?id=51144935",
+      "points": 118,
+      "comments": 278,
+      "created_ts": 1798798106,
+      "author": "philbo"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51155532",
+      "points": 114,
+      "comments": 22,
+      "created_ts": 1798857753,
+      "author": "loganfrederick"
     }
   ],
   "ph_today": [
     {
-      "title": "Skope",
-      "url": "https://www.producthunt.com/products/skope-4",
+      "title": "mindmirror",
+      "url": "https://www.producthunt.com/products/mindmirror-4",
       "tagline": "",
-      "pub_date": "2026-12-31T00:56:40-08:00"
+      "pub_date": "2026-12-31T10:49:02-08:00"
     },
     {
-      "title": "Omi TeamUp",
-      "url": "https://www.producthunt.com/products/omi-teamup",
+      "title": "Convoza",
+      "url": "https://www.producthunt.com/products/convoza-2",
       "tagline": "",
-      "pub_date": "2026-12-31T06:42:42-08:00"
-    },
-    {
-      "title": "Audial Audio to MIDI",
-      "url": "https://www.producthunt.com/products/audialmusic-ai",
-      "tagline": "",
-      "pub_date": "2026-12-31T07:37:45-08:00"
+      "pub_date": "2026-12-29T12:44:26-08:00"
     },
     {
       "title": "StarVessel",
@@ -194,52 +242,16 @@
       "pub_date": "2026-12-31T06:08:46-08:00"
     },
     {
-      "title": "Lucebox",
-      "url": "https://www.producthunt.com/products/lucebox",
-      "tagline": "",
-      "pub_date": "2026-12-31T08:40:55-08:00"
-    },
-    {
-      "title": "Claude Live Translation",
-      "url": "https://www.producthunt.com/products/claude",
-      "tagline": "",
-      "pub_date": "2026-12-28T11:29:53-08:00"
-    },
-    {
       "title": "DoTell",
       "url": "https://www.producthunt.com/products/dotell",
       "tagline": "",
       "pub_date": "2026-12-31T15:26:03-08:00"
     },
     {
-      "title": "Autumn",
-      "url": "https://www.producthunt.com/products/autumn-5",
-      "tagline": "",
-      "pub_date": "2026-12-31T05:03:30-08:00"
-    },
-    {
-      "title": "VM Bridge",
-      "url": "https://www.producthunt.com/products/vm-bridge",
-      "tagline": "",
-      "pub_date": "2026-12-31T14:59:05-08:00"
-    },
-    {
       "title": "Sturdy",
       "url": "https://www.producthunt.com/products/sturdy-2",
       "tagline": "",
       "pub_date": "2026-12-29T07:30:03-08:00"
-    },
-    {
-      "title": "ZipTwig",
-      "url": "https://www.producthunt.com/products/ziptwig",
-      "tagline": "",
-      "pub_date": "2026-12-31T15:31:28-08:00"
-    },
-    {
-      "title": "Graphify",
-      "url": "https://www.producthunt.com/products/graphify-4",
-      "tagline": "",
-      "pub_date": "2026-12-31T08:40:49-08:00"
     },
     {
       "title": "Grumbo",
@@ -254,22 +266,22 @@
       "pub_date": "2026-12-29T12:27:57-08:00"
     },
     {
-      "title": "DevRevenue",
-      "url": "https://www.producthunt.com/products/devrevenue",
+      "title": "VM Bridge",
+      "url": "https://www.producthunt.com/products/vm-bridge",
       "tagline": "",
-      "pub_date": "2026-12-31T19:19:51-08:00"
+      "pub_date": "2026-12-31T14:59:05-08:00"
     },
     {
-      "title": "mindmirror",
-      "url": "https://www.producthunt.com/products/mindmirror-4",
+      "title": "Lucebox",
+      "url": "https://www.producthunt.com/products/lucebox",
       "tagline": "",
-      "pub_date": "2026-12-31T10:49:02-08:00"
+      "pub_date": "2026-12-31T08:40:55-08:00"
     },
     {
-      "title": "meadow",
-      "url": "https://www.producthunt.com/products/meadow-4",
+      "title": "Graphify",
+      "url": "https://www.producthunt.com/products/graphify-4",
       "tagline": "",
-      "pub_date": "2026-12-31T02:40:09-08:00"
+      "pub_date": "2026-12-31T08:40:49-08:00"
     },
     {
       "title": "Hum",
@@ -278,28 +290,70 @@
       "pub_date": "2026-12-31T14:43:33-08:00"
     },
     {
-      "title": "Xiaomi-Robotics-2",
-      "url": "https://www.producthunt.com/products/xiaomi",
-      "tagline": "",
-      "pub_date": "2026-12-31T12:38:58-08:00"
-    },
-    {
-      "title": "Convoza",
-      "url": "https://www.producthunt.com/products/convoza-2",
-      "tagline": "",
-      "pub_date": "2026-12-29T12:44:26-08:00"
-    },
-    {
       "title": "Blober.io",
       "url": "https://www.producthunt.com/products/blober-io",
       "tagline": "",
       "pub_date": "2026-12-30T13:22:33-08:00"
     },
     {
+      "title": "Xiaomi-Robotics-2",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "tagline": "",
+      "pub_date": "2026-12-31T12:38:58-08:00"
+    },
+    {
+      "title": "Omi TeamUp",
+      "url": "https://www.producthunt.com/products/omi-teamup",
+      "tagline": "",
+      "pub_date": "2026-12-31T06:42:42-08:00"
+    },
+    {
       "title": "Spotyum",
       "url": "https://www.producthunt.com/products/spotyum",
       "tagline": "",
       "pub_date": "2026-12-31T11:05:48-08:00"
+    },
+    {
+      "title": "meadow",
+      "url": "https://www.producthunt.com/products/meadow-4",
+      "tagline": "",
+      "pub_date": "2026-12-31T02:40:09-08:00"
+    },
+    {
+      "title": "Claude Live Translation",
+      "url": "https://www.producthunt.com/products/claude",
+      "tagline": "",
+      "pub_date": "2026-12-28T11:29:53-08:00"
+    },
+    {
+      "title": "Skope",
+      "url": "https://www.producthunt.com/products/skope-4",
+      "tagline": "",
+      "pub_date": "2026-12-31T00:56:40-08:00"
+    },
+    {
+      "title": "ZipTwig",
+      "url": "https://www.producthunt.com/products/ziptwig",
+      "tagline": "",
+      "pub_date": "2026-12-31T15:31:28-08:00"
+    },
+    {
+      "title": "DevRevenue",
+      "url": "https://www.producthunt.com/products/devrevenue",
+      "tagline": "",
+      "pub_date": "2026-12-31T19:19:51-08:00"
+    },
+    {
+      "title": "Autumn",
+      "url": "https://www.producthunt.com/products/autumn-5",
+      "tagline": "",
+      "pub_date": "2026-12-31T05:03:30-08:00"
+    },
+    {
+      "title": "Audial Audio to MIDI",
+      "url": "https://www.producthunt.com/products/audialmusic-ai",
+      "tagline": "",
+      "pub_date": "2026-12-31T07:37:45-08:00"
     },
     {
       "title": "Kelvin",
@@ -314,22 +368,16 @@
       "pub_date": "2026-12-26T07:50:13-08:00"
     },
     {
+      "title": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "tagline": "",
+      "pub_date": "2026-12-30T20:02:02-08:00"
+    },
+    {
       "title": "Stem Fission by Meta",
       "url": "https://www.producthunt.com/products/meta",
       "tagline": "",
       "pub_date": "2026-12-30T04:14:35-08:00"
-    },
-    {
-      "title": "Firecrawl People Search",
-      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-      "tagline": "",
-      "pub_date": "2026-12-29T10:03:33-08:00"
-    },
-    {
-      "title": "0security",
-      "url": "https://www.producthunt.com/products/0security",
-      "tagline": "",
-      "pub_date": "2026-12-30T09:01:50-08:00"
     },
     {
       "title": "ActionMeshV2 by Meta",
@@ -338,10 +386,16 @@
       "pub_date": "2026-12-29T04:12:23-08:00"
     },
     {
-      "title": "Murror: Practice Care",
-      "url": "https://www.producthunt.com/products/murror",
+      "title": "0security",
+      "url": "https://www.producthunt.com/products/0security",
       "tagline": "",
-      "pub_date": "2026-02-25T23:18:32-08:00"
+      "pub_date": "2026-12-30T09:01:50-08:00"
+    },
+    {
+      "title": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "tagline": "",
+      "pub_date": "2026-12-29T10:03:33-08:00"
     },
     {
       "title": "blood-dav",
